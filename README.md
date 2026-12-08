@@ -82,6 +82,21 @@ Reading **unseen number values** (new dates, codes) aloud does not generalise ye
 Full results: **[docs/RESULTS.md](docs/RESULTS.md)** (and `results/report.html` with audio) ·
 Design and parameters: **[docs/TECHNICAL.md](docs/TECHNICAL.md)**
 
+## Evaluate on held-out recordings
+
+Keep consented, manually transcribed recordings separate from the training set and outside the
+repository. Create a UTF-8 CSV with the header `id,audio,language,category,text`. Use unique clip IDs,
+audio paths relative to the CSV, languages `ta`, `hi`, or `en`, and categories `general`, `date`,
+`pin`, `currency`, `identifier`, or `measurement`. Spell numeric references in the desired output format.
+
+```bash
+python -m vaaksetu.eval.holdout /path/to/holdout.csv --versions base active
+```
+
+Results include aggregate WER and CER and exact sentence accuracy by language and category.
+The report prints aggregate metrics without individual transcripts. Use data from speakers absent
+from training before drawing conclusions about real-world accuracy.
+
 ## Quick start
 
 ```bash
