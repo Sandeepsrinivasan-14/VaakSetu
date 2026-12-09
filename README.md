@@ -7,6 +7,7 @@
 <p align="center"><b>Speech models that learn from human corrections: Tamil · Hindi · English</b></p>
 
 <p align="center">
+<a href="https://huggingface.co/spaces/Sandeep2005/VaakSetu">Live demo</a> ·
 <a href="#the-app">The app</a> ·
 <a href="#results-at-a-glance">Results</a> ·
 <a href="#quick-start">Quick start</a> ·
