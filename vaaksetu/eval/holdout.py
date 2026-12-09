@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 
 from ..config import LANGS
+from ..registry import Registry, model_dir
 from ..text import norm_for_scoring
 
 CATEGORIES = ("general", "date", "pin", "currency", "identifier", "measurement")
@@ -84,6 +85,22 @@ def evaluate(engine, clips: list[dict], versions: list[str], batch_size: int) ->
     return results
 
 
+def require_adapter_weights(versions: list[str], registry: Registry) -> None:
+    for requested in versions:
+        version = registry.active("stt") if requested == "active" else requested
+        if version == "base":
+            continue
+        if version not in registry.versions("stt"):
+            raise ValueError(f"Unknown STT version {version!r}")
+        adapter = model_dir("stt", version) / "adapter"
+        weights = ("adapter_model.safetensors", "adapter_model.bin")
+        if not any((adapter / filename).is_file() for filename in weights):
+            raise ValueError(
+                f"STT version {version!r} needs its trained adapter weights in {adapter}. "
+                "Restore the adapter from your training artifacts, or pass --versions base."
+            )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("manifest", type=Path)
@@ -94,6 +111,7 @@ def main() -> None:
         parser.error("--batch-size must be positive")
     try:
         clips = load_holdout(args.manifest)
+        require_adapter_weights(args.versions, Registry())
     except (OSError, ValueError) as error:
         parser.error(str(error))
     from ..stt.engine import STTEngine

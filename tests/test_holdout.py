@@ -4,7 +4,8 @@ import numpy as np
 import pytest
 
 from vaaksetu.audio import save_wav
-from vaaksetu.eval.holdout import COLUMNS, evaluate, load_holdout
+from vaaksetu.eval.holdout import COLUMNS, evaluate, load_holdout, require_adapter_weights
+from vaaksetu.registry import Registry
 
 
 def test_holdout_scores_alternative_versions_separately(tmp_path):
@@ -38,3 +39,19 @@ def test_holdout_rejects_audio_outside_manifest_folder(tmp_path):
     manifest.write_text("id,audio,language,category,text\nclip-1,../outside.wav,en,pin,PIN 0123\n")
     with pytest.raises(ValueError, match="outside the manifest folder"):
         load_holdout(manifest)
+
+def test_holdout_requires_weights_for_the_active_adapter(tmp_path, monkeypatch):
+    registry = Registry(tmp_path / "registry.json")
+    registry.register("stt", "v001", {})
+    registry.promote("stt", "v001")
+    monkeypatch.setattr("vaaksetu.registry.MODELS_DIR", tmp_path)
+    adapter = tmp_path / "stt" / "v001" / "adapter"
+    adapter.mkdir(parents=True)
+    (adapter / "adapter_config.json").write_text("{}")
+
+    require_adapter_weights(["base"], registry)
+    with pytest.raises(ValueError, match=r"v001.*trained adapter weights"):
+        require_adapter_weights(["active"], registry)
+
+    (adapter / "adapter_model.safetensors").touch()
+    require_adapter_weights(["base", "active"], registry)
