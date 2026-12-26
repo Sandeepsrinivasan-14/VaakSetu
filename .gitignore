@@ -1,0 +1,104 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ---------- Virtual envs / secrets ----------
+.venv/
+venv/
+env/
+.env
+.env.*
+*.pem
+*.key
+secrets*.json
+
+# ---------- OS / editor junk ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# ---------- Tool / agent state (not part of the project) ----------
+.playwright-mcp/
+.serena/
+.graphify/
+graphify-out/
+.cache/
+.gradio/
+flagged/
+
+# ---------- Temp / scratch ----------
+*.tmp
+*.bak
+*.orig
+tmp/
+temp/
+archive/
+
+# ---------- Logs ----------
+*.log
+results/*.log
+
+# ---------- Screenshots / generated docs ----------
+*.png
+!docs/**/*.png
+docs/*.pdf
+results/report.html
+
+# ---------- Large binaries & generated artifacts (regenerable / share via release) ----------
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+models/**/*.pth
+models/**/*.ckpt
+models/**/*.gguf
+data/audio/
+data/seed/audio/
+results/audio/
+results/cache/
+*.db-journal
+*.sqlite-journal
+
+# ---------- Local state / regenerable ----------
+data/vaaksetu.db
+models/stt/*/processor/
+.gradio/
+context.md
+
+# Isolated env for AI4Bharat models (transformers 4.46 conflicts with main env)
+.venv-indic/
+results/bench/**/*.wav
+.venv-nemo/
+
+# Real-speech test slice (Google FLEURS, fetched on demand by scripts/fetch_fleurs.py)
+data/real_fleurs/
+data/real_fleurs_train/
+results/stress/**/*.wav
+*.lock
+
+results/exp/**/adapter/
+results/exp/**/processor/
+results/exp/tiny-*/
+
+# Fleet-sentence variant audio (regenerable: scripts/build_fleet_audio.py)
+data/fleet/audio/
+results/fleet/**/*.wav
+data/hotel_stt/
+
+# local only
+data/snapshots/tts-ta_v008.jsonl
+data/snapshots/tts-ta_v009.jsonl
