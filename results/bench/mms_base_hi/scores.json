@@ -1,0 +1,242 @@
+[
+ {
+  "i": 0,
+  "written": "कृपया काउंटर पर ₹350 दीजिए।",
+  "spoken": "कृपया काउंटर पर तीन सौ पचास रुपये दीजिए।",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_base_hi\\00_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\00_spoken.wav",
+  "hyp_written": "के प्या काउंट और पर्चो दिदी जी",
+  "hyp_spoken": "फिपया काउंटर पर 340 रूपे दीजिए"
+ },
+ {
+  "i": 1,
+  "written": "कक्षा में 31 बच्चे हैं।",
+  "spoken": "कक्षा में इकतीस बच्चे हैं।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\01_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\01_spoken.wav",
+  "hyp_written": "कक्षा में देवजे है",
+  "hyp_spoken": "आक्षा में 31 बच्चे हैं"
+ },
+ {
+  "i": 2,
+  "written": "संदर्भ संख्या 8682 है।",
+  "spoken": "संदर्भ संख्या आठ छह आठ दो है।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\02_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\02_spoken.wav",
+  "hyp_written": "संद्रव संख्या गर्दे है",
+  "hyp_spoken": "संदर वसल क्या 86 82 है"
+ },
+ {
+  "i": 3,
+  "written": "उसे परीक्षा में 94% मिले।",
+  "spoken": "उसे परीक्षा में चौरानवे प्रतिशत मिले।",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_hi\\03_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\03_spoken.wav",
+  "hyp_written": "उसे पर एक शम है चमिये",
+  "hyp_spoken": "उसे परिक्षा में 94 परतिश्यत मिले"
+ },
+ {
+  "i": 4,
+  "written": "आज तापमान 20°C है।",
+  "spoken": "आज तापमान बीस डिग्री सेल्सियस है।",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_hi\\04_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\04_spoken.wav",
+  "hyp_written": "आज सापमान दस है",
+  "hyp_spoken": "आज तब मान 20 डिदी से lcs है"
+ },
+ {
+  "i": 5,
+  "written": "वज़न 7.9 किलोग्राम है।",
+  "spoken": "वज़न सात दशमलव नौ किलोग्राम है।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\05_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\05_spoken.wav",
+  "hyp_written": "वे सन किलो ग्राम है",
+  "hyp_spoken": "वसंद साथ बशमलव नो किलो ग्राम है"
+ },
+ {
+  "i": 6,
+  "written": "कृपया काउंटर पर ₹640 दीजिए।",
+  "spoken": "कृपया काउंटर पर छह सौ चालीस रुपये दीजिए।",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_base_hi\\06_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\06_spoken.wav",
+  "hyp_written": "कृपया काउंटर पर चत दीजिए",
+  "hyp_spoken": "ये पया काउंटर पर 640 रूपे दीजिये"
+ },
+ {
+  "i": 7,
+  "written": "कक्षा में 764 बच्चे हैं।",
+  "spoken": "कक्षा में सात सौ चौंसठ बच्चे हैं।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\07_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\07_spoken.wav",
+  "hyp_written": "कक्षा मेते बर्चे हैं",
+  "hyp_spoken": "कक्षा में 764 बच्चे हैं"
+ },
+ {
+  "i": 8,
+  "written": "मुझे 098337 पर फ़ोन कीजिए।",
+  "spoken": "मुझे शून्य नौ आठ तीन तीन सात पर फ़ोन कीजिए।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\08_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\08_spoken.wav",
+  "hyp_written": "मुझे दरश पर फोन कीजिए",
+  "hyp_spoken": "मुझे शुनिये 98337 परफों कीजिये"
+ },
+ {
+  "i": 9,
+  "written": "इस महीने उपस्थिति 28% रही।",
+  "spoken": "इस महीने उपस्थिति अट्ठाईस प्रतिशत रही।",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_hi\\09_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\09_spoken.wav",
+  "hyp_written": "इस सुमहेने उपस्थे तिदोते",
+  "hyp_spoken": "इस महीने उपस्थिती 28 प्रतिशित रही"
+ },
+ {
+  "i": 10,
+  "written": "आज सुबह रीडिंग 7°C थी।",
+  "spoken": "आज सुबह रीडिंग सात डिग्री सेल्सियस थी।",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_hi\\10_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\10_spoken.wav",
+  "hyp_written": "आज सुबह री न सी",
+  "hyp_spoken": "आज सुभार येन साथ दिक्री सेंसियत थी"
+ },
+ {
+  "i": 11,
+  "written": "लंबाई 42.98 मीटर है।",
+  "spoken": "लंबाई बयालीस दशमलव नौ आठ मीटर है।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\11_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\11_spoken.wav",
+  "hyp_written": "लंबाई कंत मीतर है",
+  "hyp_spoken": "लंद माई 42 98 मित रहे"
+ },
+ {
+  "i": 12,
+  "written": "कृपया काउंटर पर ₹680 दीजिए।",
+  "spoken": "कृपया काउंटर पर छह सौ अस्सी रुपये दीजिए।",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_base_hi\\12_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\12_spoken.wav",
+  "hyp_written": "केप्रा काउनर पर पफदीजी",
+  "hyp_spoken": "एप या काउंटर पर 680 रूप ए दीजी"
+ },
+ {
+  "i": 13,
+  "written": "उसने 5,151 किताबें खरीदीं।",
+  "spoken": "उसने पाँच हज़ार एक सौ इक्यावन किताबें खरीदीं।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\13_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\13_spoken.wav",
+  "hyp_written": "उसने डीद कीताबें खई दे",
+  "hyp_spoken": "उसने 5151 किताबे खरीदी"
+ },
+ {
+  "i": 14,
+  "written": "मेरा पिन कोड 998326 है।",
+  "spoken": "मेरा पिन कोड नौ नौ आठ तीन दो छह है।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\14_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\14_spoken.wav",
+  "hyp_written": "मेरा पिंकूर कथी है",
+  "hyp_spoken": "मेरा पिन को 998 326 है"
+ },
+ {
+  "i": 15,
+  "written": "इस महीने उपस्थिति 26% रही।",
+  "spoken": "इस महीने उपस्थिति छब्बीस प्रतिशत रही।",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_hi\\15_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\15_spoken.wav",
+  "hyp_written": "इस महीने उपर ते तिदर ही",
+  "hyp_spoken": "इस महीने उपस थी थी 26 परतिशित रही"
+ },
+ {
+  "i": 16,
+  "written": "आज सुबह रीडिंग 33°C थी।",
+  "spoken": "आज सुबह रीडिंग तैंतीस डिग्री सेल्सियस थी।",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_hi\\16_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\16_spoken.wav",
+  "hyp_written": "आज सुभारी इलिते सी",
+  "hyp_spoken": "आज सुभार 233 डिवी सेल्सीयस थी"
+ },
+ {
+  "i": 17,
+  "written": "वज़न 47.83 किलोग्राम है।",
+  "spoken": "वज़न सैंतालीस दशमलव आठ तीन किलोग्राम है।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\17_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\17_spoken.wav",
+  "hyp_written": "वजन थफ़त किलो ग्राम है",
+  "hyp_spoken": "वसन 47 83 किलो ग्राम है"
+ },
+ {
+  "i": 18,
+  "written": "कुल बिल ₹140 है।",
+  "spoken": "कुल बिल एक सौ चालीस रुपये है।",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_base_hi\\18_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\18_spoken.wav",
+  "hyp_written": "पुल बेल डिकाद है",
+  "hyp_spoken": "प्रकुल बिल 140 रोपे है"
+ },
+ {
+  "i": 19,
+  "written": "आज हमने 1,632 टिकट बेचे।",
+  "spoken": "आज हमने एक हज़ार छह सौ बत्तीस टिकट बेचे।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\19_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\19_spoken.wav",
+  "hyp_written": "आज हमने दीम के कटवे",
+  "hyp_spoken": "आज हमने 1632 की कटवे थे"
+ },
+ {
+  "i": 20,
+  "written": "संदर्भ संख्या 916302 है।",
+  "spoken": "संदर्भ संख्या नौ एक छह तीन शून्य दो है।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\20_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\20_spoken.wav",
+  "hyp_written": "संदर्व संक्या एशो दिल है",
+  "hyp_spoken": "संदर मुसम्ख्या 9 1 6 02 है"
+ },
+ {
+  "i": 21,
+  "written": "उसे परीक्षा में 46% मिले।",
+  "spoken": "उसे परीक्षा में छियालीस प्रतिशत मिले।",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_hi\\21_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\21_spoken.wav",
+  "hyp_written": "उसे पर एक शम है चमिये",
+  "hyp_spoken": "उसे पर एक्षा में 46 प्रतीश अत्मुए"
+ },
+ {
+  "i": 22,
+  "written": "आज सुबह रीडिंग 23°C थी।",
+  "spoken": "आज सुबह रीडिंग तेईस डिग्री सेल्सियस थी।",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_hi\\22_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\22_spoken.wav",
+  "hyp_written": "आज सुभार एन दिर्थी",
+  "hyp_spoken": "आज सुवार 23 डिक्री से सीय थी"
+ },
+ {
+  "i": 23,
+  "written": "लंबाई 1.7 मीटर है।",
+  "spoken": "लंबाई एक दशमलव सात मीटर है।",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_hi\\23_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_hi\\23_spoken.wav",
+  "hyp_written": "लंबाई ए मेकर है",
+  "hyp_spoken": "लंबाई एक दशमलव साथ मेकर हैं"
+ }
+]

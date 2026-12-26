@@ -1,0 +1,102 @@
+[
+ {
+  "i": 0,
+  "written": "The market was very crowded today.",
+  "spoken": "The market was very crowded today.",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_en\\00_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_en\\00_spoken.wav",
+  "hyp_written": "the market was very crowded today",
+  "hyp_spoken": "the market was very crowded today"
+ },
+ {
+  "i": 1,
+  "written": "He wrote a letter to his friend.",
+  "spoken": "He wrote a letter to his friend.",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_en\\01_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_en\\01_spoken.wav",
+  "hyp_written": "he wrote a letter to his friend",
+  "hyp_spoken": "he wrote a letter with his friend"
+ },
+ {
+  "i": 2,
+  "written": "The stars were shining in the sky at night.",
+  "spoken": "The stars were shining in the sky at night.",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_en\\02_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_en\\02_spoken.wav",
+  "hyp_written": "the stars were shining in the sky at night",
+  "hyp_spoken": "the stars were shining in the sky at night"
+ },
+ {
+  "i": 3,
+  "written": "We will go to the hills during the holidays.",
+  "spoken": "We will go to the hills during the holidays.",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_en\\03_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_en\\03_spoken.wav",
+  "hyp_written": "we will go to the hills during the holidays",
+  "hyp_spoken": "we will go to the hills during the holidays"
+ },
+ {
+  "i": 4,
+  "written": "The doctor advised him to take rest.",
+  "spoken": "The doctor advised him to take rest.",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_en\\04_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_en\\04_spoken.wav",
+  "hyp_written": "the doctor advised him to take rest",
+  "hyp_spoken": "the doctor advised him to take rest"
+ },
+ {
+  "i": 5,
+  "written": "The water in the river is very cold.",
+  "spoken": "The water in the river is very cold.",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_en\\05_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_en\\05_spoken.wav",
+  "hyp_written": "the water in the river is very cold",
+  "hyp_spoken": "the water in the river is very cold"
+ },
+ {
+  "i": 6,
+  "written": "The teacher told a new story in class.",
+  "spoken": "The teacher told a new story in class.",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_en\\06_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_en\\06_spoken.wav",
+  "hyp_written": "the teacher told a new story in class",
+  "hyp_spoken": "the teacher told a news story in class"
+ },
+ {
+  "i": 7,
+  "written": "My brother likes to play cricket.",
+  "spoken": "My brother likes to play cricket.",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_en\\07_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_en\\07_spoken.wav",
+  "hyp_written": "my brother likes to play cricket",
+  "hyp_spoken": "my brother likes to play cricket"
+ },
+ {
+  "i": 8,
+  "written": "The train will arrive a little late.",
+  "spoken": "The train will arrive a little late.",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_en\\08_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_en\\08_spoken.wav",
+  "hyp_written": "the train will arrive a little late",
+  "hyp_spoken": "the train will arrive a little late"
+ },
+ {
+  "i": 9,
+  "written": "Beautiful flowers have bloomed in the garden.",
+  "spoken": "Beautiful flowers have bloomed in the garden.",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_en\\09_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_en\\09_spoken.wav",
+  "hyp_written": "beautiful flowers have bloomed in the garden",
+  "hyp_spoken": "beautiful flowers have bloomed in the garden"
+ }
+]

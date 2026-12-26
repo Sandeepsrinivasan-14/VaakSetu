@@ -1,0 +1,194 @@
+[
+ {
+  "i": 0,
+  "written": "தயவுசெய்து கவுண்டரில் ₹465 செலுத்தவும்.",
+  "spoken": "தயவுசெய்து கவுண்டரில் நானூற்று அறுபத்தைந்து ரூபாய் செலுத்தவும்.",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_base_ta\\00_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\00_spoken.wav"
+ },
+ {
+  "i": 1,
+  "written": "அவர் 971 புத்தகங்கள் வாங்கினார்.",
+  "spoken": "அவர் தொள்ளாயிரத்து எழுபத்தொன்று புத்தகங்கள் வாங்கினார்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\01_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\01_spoken.wav"
+ },
+ {
+  "i": 2,
+  "written": "எனக்கு 1506411754 எண்ணில் அழையுங்கள்.",
+  "spoken": "எனக்கு ஒன்று ஐந்து பூஜ்ஜியம் ஆறு நான்கு ஒன்று ஒன்று ஏழு ஐந்து நான்கு எண்ணில் அழையுங்கள்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\02_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\02_spoken.wav"
+ },
+ {
+  "i": 3,
+  "written": "அவர் தேர்வில் 89% பெற்றார்.",
+  "spoken": "அவர் தேர்வில் எண்பத்தொன்பது சதவீதம் பெற்றார்.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_ta\\03_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\03_spoken.wav"
+ },
+ {
+  "i": 4,
+  "written": "இன்று வெப்பநிலை 38°C ஆகும்.",
+  "spoken": "இன்று வெப்பநிலை முப்பத்தெட்டு டிகிரி செல்சியஸ் ஆகும்.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_ta\\04_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\04_spoken.wav"
+ },
+ {
+  "i": 5,
+  "written": "எடை 93.6 கிலோகிராம்.",
+  "spoken": "எடை தொண்ணூற்து மூன்று புள்ளி ஆறு கிலோகிராம்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\05_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\05_spoken.wav"
+ },
+ {
+  "i": 6,
+  "written": "மொத்த பில் ₹430 ஆகும்.",
+  "spoken": "மொத்த பில் நானூற்று முப்பது ரூபாய் ஆகும்.",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_base_ta\\06_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\06_spoken.wav"
+ },
+ {
+  "i": 7,
+  "written": "அவர் 558 புத்தகங்கள் வாங்கினார்.",
+  "spoken": "அவர் ஐந்நூற்று ஐம்பத்தெட்டு புத்தகங்கள் வாங்கினார்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\07_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\07_spoken.wav"
+ },
+ {
+  "i": 8,
+  "written": "குறிப்பு எண் 992087 ஆகும்.",
+  "spoken": "குறிப்பு எண் ஒன்பது ஒன்பது இரண்டு பூஜ்ஜியம் எட்டு ஏழு ஆகும்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\08_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\08_spoken.wav"
+ },
+ {
+  "i": 9,
+  "written": "இந்த மாதம் வருகை 46% ஆக இருந்தது.",
+  "spoken": "இந்த மாதம் வருகை நாற்பத்தாறு சதவீதம் ஆக இருந்தது.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_ta\\09_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\09_spoken.wav"
+ },
+ {
+  "i": 10,
+  "written": "இன்று காலை அளவு 44°C காட்டியது.",
+  "spoken": "இன்று காலை அளவு நாற்பத்து நான்கு டிகிரி செல்சியஸ் காட்டியது.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_ta\\10_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\10_spoken.wav"
+ },
+ {
+  "i": 11,
+  "written": "நீளம் 14.21 மீட்டர்.",
+  "spoken": "நீளம் பதினான்கு புள்ளி இரண்டு ஒன்று மீட்டர்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\11_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\11_spoken.wav"
+ },
+ {
+  "i": 12,
+  "written": "தயவுசெய்து கவுண்டரில் ₹32,775 செலுத்தவும்.",
+  "spoken": "தயவுசெய்து கவுண்டரில் முப்பத்திரண்டு ஆயிரத்து எழுநூற்று எழுபத்தைந்து ரூபாய் செலுத்தவும்.",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_base_ta\\12_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\12_spoken.wav"
+ },
+ {
+  "i": 13,
+  "written": "அவர் 554 புத்தகங்கள் வாங்கினார்.",
+  "spoken": "அவர் ஐந்நூற்று ஐம்பத்து நான்கு புத்தகங்கள் வாங்கினார்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\13_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\13_spoken.wav"
+ },
+ {
+  "i": 14,
+  "written": "குறிப்பு எண் 3420094040 ஆகும்.",
+  "spoken": "குறிப்பு எண் மூன்று நான்கு இரண்டு பூஜ்ஜியம் பூஜ்ஜியம் ஒன்பது நான்கு பூஜ்ஜியம் நான்கு பூஜ்ஜியம் ஆகும்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\14_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\14_spoken.wav"
+ },
+ {
+  "i": 15,
+  "written": "இந்த மாதம் வருகை 11% ஆக இருந்தது.",
+  "spoken": "இந்த மாதம் வருகை பதினொன்று சதவீதம் ஆக இருந்தது.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_ta\\15_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\15_spoken.wav"
+ },
+ {
+  "i": 16,
+  "written": "இன்று காலை அளவு 16°C காட்டியது.",
+  "spoken": "இன்று காலை அளவு பதினாறு டிகிரி செல்சியஸ் காட்டியது.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_ta\\16_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\16_spoken.wav"
+ },
+ {
+  "i": 17,
+  "written": "எடை 40.13 கிலோகிராம்.",
+  "spoken": "எடை நாற்பது புள்ளி ஒன்று மூன்று கிலோகிராம்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\17_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\17_spoken.wav"
+ },
+ {
+  "i": 18,
+  "written": "மொத்த பில் ₹635 ஆகும்.",
+  "spoken": "மொத்த பில் அறுநூற்று முப்பத்தைந்து ரூபாய் ஆகும்.",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_base_ta\\18_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\18_spoken.wav"
+ },
+ {
+  "i": 19,
+  "written": "வகுப்பில் 448 மாணவர்கள் உள்ளனர்.",
+  "spoken": "வகுப்பில் நானூற்று நாற்பத்தெட்டு மாணவர்கள் உள்ளனர்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\19_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\19_spoken.wav"
+ },
+ {
+  "i": 20,
+  "written": "என் பின் கோடு 1939 ஆகும்.",
+  "spoken": "என் பின் கோடு ஒன்று ஒன்பது மூன்று ஒன்பது ஆகும்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\20_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\20_spoken.wav"
+ },
+ {
+  "i": 21,
+  "written": "இந்த மாதம் வருகை 66% ஆக இருந்தது.",
+  "spoken": "இந்த மாதம் வருகை அறுபத்தாறு சதவீதம் ஆக இருந்தது.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_ta\\21_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\21_spoken.wav"
+ },
+ {
+  "i": 22,
+  "written": "இன்று வெப்பநிலை 19°C ஆகும்.",
+  "spoken": "இன்று வெப்பநிலை பத்தொன்பது டிகிரி செல்சியஸ் ஆகும்.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_base_ta\\22_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\22_spoken.wav"
+ },
+ {
+  "i": 23,
+  "written": "எடை 61.41 கிலோகிராம்.",
+  "spoken": "எடை அறுபத்தொன்று புள்ளி நான்கு ஒன்று கிலோகிராம்.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_base_ta\\23_written.wav",
+  "spoken_wav": "results\\bench\\mms_base_ta\\23_spoken.wav"
+ }
+]

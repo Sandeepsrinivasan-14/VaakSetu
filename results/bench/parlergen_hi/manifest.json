@@ -1,0 +1,82 @@
+[
+ {
+  "i": 0,
+  "written": "बाज़ार में आज बहुत भीड़ थी।",
+  "spoken": "बाज़ार में आज बहुत भीड़ थी।",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_hi\\00_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_hi\\00_spoken.wav"
+ },
+ {
+  "i": 1,
+  "written": "उसने अपने दोस्त को पत्र लिखा।",
+  "spoken": "उसने अपने दोस्त को पत्र लिखा।",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_hi\\01_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_hi\\01_spoken.wav"
+ },
+ {
+  "i": 2,
+  "written": "रात को आसमान में तारे चमक रहे थे।",
+  "spoken": "रात को आसमान में तारे चमक रहे थे।",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_hi\\02_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_hi\\02_spoken.wav"
+ },
+ {
+  "i": 3,
+  "written": "हम छुट्टियों में पहाड़ों पर जाएँगे।",
+  "spoken": "हम छुट्टियों में पहाड़ों पर जाएँगे।",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_hi\\03_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_hi\\03_spoken.wav"
+ },
+ {
+  "i": 4,
+  "written": "डॉक्टर ने आराम करने की सलाह दी।",
+  "spoken": "डॉक्टर ने आराम करने की सलाह दी।",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_hi\\04_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_hi\\04_spoken.wav"
+ },
+ {
+  "i": 5,
+  "written": "नदी का पानी बहुत ठंडा है।",
+  "spoken": "नदी का पानी बहुत ठंडा है।",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_hi\\05_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_hi\\05_spoken.wav"
+ },
+ {
+  "i": 6,
+  "written": "शिक्षक ने कक्षा में नई कहानी सुनाई।",
+  "spoken": "शिक्षक ने कक्षा में नई कहानी सुनाई।",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_hi\\06_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_hi\\06_spoken.wav"
+ },
+ {
+  "i": 7,
+  "written": "मेरे भाई को क्रिकेट खेलना पसंद है।",
+  "spoken": "मेरे भाई को क्रिकेट खेलना पसंद है।",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_hi\\07_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_hi\\07_spoken.wav"
+ },
+ {
+  "i": 8,
+  "written": "ट्रेन थोड़ी देर से आएगी।",
+  "spoken": "ट्रेन थोड़ी देर से आएगी।",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_hi\\08_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_hi\\08_spoken.wav"
+ },
+ {
+  "i": 9,
+  "written": "बगीचे में सुंदर फूल खिले हैं।",
+  "spoken": "बगीचे में सुंदर फूल खिले हैं।",
+  "category": "general",
+  "written_wav": "results\\bench\\parlergen_hi\\09_written.wav",
+  "spoken_wav": "results\\bench\\parlergen_hi\\09_spoken.wav"
+ }
+]

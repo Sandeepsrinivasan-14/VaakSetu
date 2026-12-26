@@ -1,0 +1,65 @@
+{
+  "base_model": "C:/Users/sndps/hf_local/whisper-tamil-medium",
+  "method": "LoRA (decoder)",
+  "lora": {
+    "r": 32,
+    "alpha": 64,
+    "dropout": 0.05,
+    "target_modules": "model\\.decoder\\.layers\\.\\d+\\.((self_attn|encoder_attn)\\.(q_proj|k_proj|v_proj|out_proj)|fc1|fc2)"
+  },
+  "hyperparameters": {
+    "learning_rate": 0.0003,
+    "epochs": 6,
+    "batch_size": 4,
+    "grad_accum": 2,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "seed": 42,
+    "augment": true,
+    "replay_ratio": 0.5,
+    "distill_weight": 1.0,
+    "continue_lr_scale": 0.5,
+    "ema_decay": 0.999,
+    "balance_batches": true,
+    "lang_loss_weight": {
+      "ta": 1.4,
+      "hi": 1.0,
+      "en": 1.0
+    }
+  },
+  "trainable_params": 20447232,
+  "total_params": 784305152,
+  "frozen_params": 763857920,
+  "n_corrections": 148,
+  "n_replay_per_epoch": 74,
+  "effective_lr": 0.0003,
+  "distill_weight": 1.0,
+  "ema_decay": 0.999,
+  "lang_loss_weight": {
+    "ta": 1.4,
+    "hi": 1.0,
+    "en": 1.0
+  },
+  "balance_batches": true,
+  "batches": {
+    "round1": 72,
+    "round2": 72,
+    "import": 1,
+    "round3": 2,
+    "ui": 1
+  },
+  "steps": 324,
+  "loss_per_epoch": [
+    0.3727,
+    0.0752,
+    0.0652,
+    0.0423,
+    0.032,
+    0.0313
+  ],
+  "train_seconds": 4795.2,
+  "parent_adapter": null,
+  "device": "cuda",
+  "dtype": "torch.bfloat16"
+}

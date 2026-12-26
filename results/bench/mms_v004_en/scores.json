@@ -1,0 +1,242 @@
+[
+ {
+  "i": 0,
+  "written": "The bill is ₹13,900 only.",
+  "spoken": "The bill is thirteen thousand nine hundred rupees only.",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_v004_en\\00_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\00_spoken.wav",
+  "hyp_written": "the bill is set for an free nine of these only",
+  "hyp_spoken": "the bill is 13900 rupees only"
+ },
+ {
+  "i": 1,
+  "written": "He bought 1815 books.",
+  "spoken": "He bought one thousand eight hundred and fifteen books.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\01_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\01_spoken.wav",
+  "hyp_written": "he bought an antevarn for the boss",
+  "hyp_spoken": "he bought 1815 books"
+ },
+ {
+  "i": 2,
+  "written": "My PIN code is 3301.",
+  "spoken": "My PIN code is three three zero one.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\02_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\02_spoken.wav",
+  "hyp_written": "make in code is free free than join",
+  "hyp_spoken": "my pin card is 3301"
+ },
+ {
+  "i": 3,
+  "written": "The attendance was 17% this month.",
+  "spoken": "The attendance was seventeen percent this month.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_v004_en\\03_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\03_spoken.wav",
+  "hyp_written": "the attendance was at 19% this month",
+  "hyp_spoken": "the attendance was 17% this month"
+ },
+ {
+  "i": 4,
+  "written": "Today the temperature is 31°C.",
+  "spoken": "Today the temperature is thirty one degrees celsius.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_v004_en\\04_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\04_spoken.wav",
+  "hyp_written": "today the temperature is 31 degrees celsius",
+  "hyp_spoken": "today the temperature is 31 degrees celsius"
+ },
+ {
+  "i": 5,
+  "written": "The weight is 75.6 kilograms.",
+  "spoken": "The weight is seventy five point six kilograms.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\05_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\05_spoken.wav",
+  "hyp_written": "the weight is 756 kilograms",
+  "hyp_spoken": "the weight is 75 6 kilograms"
+ },
+ {
+  "i": 6,
+  "written": "Please pay ₹7,975 at the counter.",
+  "spoken": "Please pay seven thousand nine hundred and seventy five rupees at the counter.",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_v004_en\\06_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\06_spoken.wav",
+  "hyp_written": "please pay any of an vernoniness heard in february at the counter",
+  "hyp_spoken": "please pay 7975 rupees at the counter"
+ },
+ {
+  "i": 7,
+  "written": "There are 16 students in the class.",
+  "spoken": "There are sixteen students in the class.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\07_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\07_spoken.wav",
+  "hyp_written": "there are to see the students in the class",
+  "hyp_spoken": "there are 16 students in the class"
+ },
+ {
+  "i": 8,
+  "written": "The reference number is 418994.",
+  "spoken": "The reference number is four one eight nine nine four.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\08_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\08_spoken.wav",
+  "hyp_written": "the reference number is 4 bullet 294",
+  "hyp_spoken": "the reference number is 418994"
+ },
+ {
+  "i": 9,
+  "written": "The attendance was 36% this month.",
+  "spoken": "The attendance was thirty six percent this month.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_v004_en\\09_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\09_spoken.wav",
+  "hyp_written": "the attendance was 36% this month",
+  "hyp_spoken": "the attendance was thirty six percybismoth"
+ },
+ {
+  "i": 10,
+  "written": "Today the temperature is 19°C.",
+  "spoken": "Today the temperature is nineteen degrees celsius.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_v004_en\\10_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\10_spoken.wav",
+  "hyp_written": "today the temperature is in the 90s so",
+  "hyp_spoken": "today the temperature is 90 degrees celsius"
+ },
+ {
+  "i": 11,
+  "written": "The weight is 17.9 kilograms.",
+  "spoken": "The weight is seventeen point nine kilograms.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\11_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\11_spoken.wav",
+  "hyp_written": "the weight is one point seven thousand kilograms",
+  "hyp_spoken": "the weight is 17 9 kilograms"
+ },
+ {
+  "i": 12,
+  "written": "Please pay ₹22,075 at the counter.",
+  "spoken": "Please pay twenty two thousand seventy five rupees at the counter.",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_v004_en\\12_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\12_spoken.wav",
+  "hyp_written": "please pay to him with full of these so run from here at the counter",
+  "hyp_spoken": "please pay 22075 rupees at the counter"
+ },
+ {
+  "i": 13,
+  "written": "He bought 9,788 books.",
+  "spoken": "He bought nine thousand seven hundred and eighty eight books.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\13_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\13_spoken.wav",
+  "hyp_written": "he bought nine seventies he and the boss",
+  "hyp_spoken": "he bought 9788 books"
+ },
+ {
+  "i": 14,
+  "written": "The reference number is 159353.",
+  "spoken": "The reference number is one five nine three five three.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\14_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\14_spoken.wav",
+  "hyp_written": "the reference number is says of five nine feet five three",
+  "hyp_spoken": "the reference number is 159353"
+ },
+ {
+  "i": 15,
+  "written": "The attendance was 31% this month.",
+  "spoken": "The attendance was thirty one percent this month.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_v004_en\\15_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\15_spoken.wav",
+  "hyp_written": "the attendance was 3 of november sent this month",
+  "hyp_spoken": "the attendance was 31% this month"
+ },
+ {
+  "i": 16,
+  "written": "The reading showed 45°C this morning.",
+  "spoken": "The reading showed forty five degrees celsius this morning.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_v004_en\\16_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\16_spoken.wav",
+  "hyp_written": "the reading she afforded fedri solsk this morning",
+  "hyp_spoken": "the reading showed 45 degrees celsius this morning"
+ },
+ {
+  "i": 17,
+  "written": "The weight is 33.81 kilograms.",
+  "spoken": "The weight is thirty three point eight one kilograms.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\17_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\17_spoken.wav",
+  "hyp_written": "the weight is 34 kilograms",
+  "hyp_spoken": "the weight is 30 3 81 kg"
+ },
+ {
+  "i": 18,
+  "written": "The bill is ₹380 only.",
+  "spoken": "The bill is three hundred and eighty rupees only.",
+  "category": "currency",
+  "written_wav": "results\\bench\\mms_v004_en\\18_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\18_spoken.wav",
+  "hyp_written": "the bill is so ready to throw his own",
+  "hyp_spoken": "the bill is 380 rupees only"
+ },
+ {
+  "i": 19,
+  "written": "He bought 14,891 books.",
+  "spoken": "He bought fourteen thousand eight hundred and ninety one books.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\19_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\19_spoken.wav",
+  "hyp_written": "he bought a fork and hang on the books",
+  "hyp_spoken": "he bought 14891 boats"
+ },
+ {
+  "i": 20,
+  "written": "Call me on 814001.",
+  "spoken": "Call me on eight one four zero zero one.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\20_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\20_spoken.wav",
+  "hyp_written": "pol me i m sucked out for hedlberdon",
+  "hyp_spoken": "call me on 814001"
+ },
+ {
+  "i": 21,
+  "written": "She scored 97% in the exam.",
+  "spoken": "She scored ninety seven percent in the exam.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_v004_en\\21_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\21_spoken.wav",
+  "hyp_written": "she scored dankzip in person in the exam",
+  "hyp_spoken": "she scored 97% in the exam"
+ },
+ {
+  "i": 22,
+  "written": "The reading showed 26°C this morning.",
+  "spoken": "The reading showed twenty six degrees celsius this morning.",
+  "category": "unit",
+  "written_wav": "results\\bench\\mms_v004_en\\22_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\22_spoken.wav",
+  "hyp_written": "the reading showed twice a few solace this morning",
+  "hyp_spoken": "the reading showed 26 degrees celsius this morning"
+ },
+ {
+  "i": 23,
+  "written": "The length is 59.2 metres.",
+  "spoken": "The length is fifty nine point two metres.",
+  "category": "number",
+  "written_wav": "results\\bench\\mms_v004_en\\23_written.wav",
+  "spoken_wav": "results\\bench\\mms_v004_en\\23_spoken.wav",
+  "hyp_written": "the length is five bent for maitris",
+  "hyp_spoken": "the length is 59 2 meters"
+ }
+]

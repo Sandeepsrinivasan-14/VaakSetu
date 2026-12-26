@@ -1,0 +1,102 @@
+[
+ {
+  "i": 0,
+  "written": "बाज़ार में आज बहुत भीड़ थी।",
+  "spoken": "बाज़ार में आज बहुत भीड़ थी।",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_v003_hi\\00_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_v003_hi\\00_spoken.wav",
+  "hyp_written": "बाजार में आज बहुत भीर थी",
+  "hyp_spoken": "बाजार में आज बहुत भीर थी"
+ },
+ {
+  "i": 1,
+  "written": "उसने अपने दोस्त को पत्र लिखा।",
+  "spoken": "उसने अपने दोस्त को पत्र लिखा।",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_v003_hi\\01_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_v003_hi\\01_spoken.wav",
+  "hyp_written": "उसने अपने दोस्त को पतर लिखा",
+  "hyp_spoken": "उसने अपने दोस्त को पतर लेका"
+ },
+ {
+  "i": 2,
+  "written": "रात को आसमान में तारे चमक रहे थे।",
+  "spoken": "रात को आसमान में तारे चमक रहे थे।",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_v003_hi\\02_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_v003_hi\\02_spoken.wav",
+  "hyp_written": "तराद को आस्मान में तारे चमक है थे",
+  "hyp_spoken": "रात को आसमान में तारे चमक एह थे"
+ },
+ {
+  "i": 3,
+  "written": "हम छुट्टियों में पहाड़ों पर जाएँगे।",
+  "spoken": "हम छुट्टियों में पहाड़ों पर जाएँगे।",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_v003_hi\\03_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_v003_hi\\03_spoken.wav",
+  "hyp_written": "हम छोटियों में पहारों पर जाएंगे",
+  "hyp_spoken": "हम छुट्टियों में पहारों पर जाएंगे"
+ },
+ {
+  "i": 4,
+  "written": "डॉक्टर ने आराम करने की सलाह दी।",
+  "spoken": "डॉक्टर ने आराम करने की सलाह दी।",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_v003_hi\\04_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_v003_hi\\04_spoken.wav",
+  "hyp_written": "प्रदाब प्रणने आराम करने की सलहा दी",
+  "hyp_spoken": "प्रदाकर ने आराम करने की जलहा दी"
+ },
+ {
+  "i": 5,
+  "written": "नदी का पानी बहुत ठंडा है।",
+  "spoken": "नदी का पानी बहुत ठंडा है।",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_v003_hi\\05_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_v003_hi\\05_spoken.wav",
+  "hyp_written": "दिका पानी बहुत थला है",
+  "hyp_spoken": "निदी का पानी बहुत थंडा है"
+ },
+ {
+  "i": 6,
+  "written": "शिक्षक ने कक्षा में नई कहानी सुनाई।",
+  "spoken": "शिक्षक ने कक्षा में नई कहानी सुनाई।",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_v003_hi\\06_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_v003_hi\\06_spoken.wav",
+  "hyp_written": "शिक्षक ने कक्षा में नई कहानी सुनाई",
+  "hyp_spoken": "शिक्षक ने कक्षा में नई कहानी सुनाई"
+ },
+ {
+  "i": 7,
+  "written": "मेरे भाई को क्रिकेट खेलना पसंद है।",
+  "spoken": "मेरे भाई को क्रिकेट खेलना पसंद है।",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_v003_hi\\07_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_v003_hi\\07_spoken.wav",
+  "hyp_written": "मेरे भाई को क्रिकेट खेलना पसंद है",
+  "hyp_spoken": "मेरे भाई को क्रिके के खेलना पसंद है"
+ },
+ {
+  "i": 8,
+  "written": "ट्रेन थोड़ी देर से आएगी।",
+  "spoken": "ट्रेन थोड़ी देर से आएगी।",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_v003_hi\\08_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_v003_hi\\08_spoken.wav",
+  "hyp_written": "ठेंड थोड़ी दे से आएगी",
+  "hyp_spoken": "खेन ठोड़ी दे से राएगी"
+ },
+ {
+  "i": 9,
+  "written": "बगीचे में सुंदर फूल खिले हैं।",
+  "spoken": "बगीचे में सुंदर फूल खिले हैं।",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_v003_hi\\09_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_v003_hi\\09_spoken.wav",
+  "hyp_written": "वकीचे में सुनबर फूल के लिए हैं",
+  "hyp_spoken": "बगीचे में सुमर फूल के ले हैं"
+ }
+]

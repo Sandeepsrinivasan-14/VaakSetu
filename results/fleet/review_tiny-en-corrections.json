@@ -1,0 +1,128 @@
+[
+  {
+    "phase": "before",
+    "lang": "en",
+    "category": "name",
+    "input": "Everyone was talking about Srinivasan last week.",
+    "reference": "Everyone was talking about Srinivasan last week.",
+    "heard": "Everyone was talking about Srinivasan last week.",
+    "cer": 0.0
+  },
+  {
+    "phase": "before",
+    "lang": "en",
+    "category": "greek",
+    "input": "Students must learn about α particles before the exam.",
+    "reference": "Students must learn about alpha particles before the exam.",
+    "heard": "Students must learn about Veeve particles before the exam.",
+    "cer": 0.08771929824561403
+  },
+  {
+    "phase": "before",
+    "lang": "en",
+    "category": "currency",
+    "input": "The total bill came to ₹750.",
+    "reference": "The total bill came to seven hundred and fifty rupees.",
+    "heard": "The total bill came to go over with it.",
+    "cer": 0.4528301886792453
+  },
+  {
+    "phase": "before",
+    "lang": "en",
+    "category": "date",
+    "input": "The results will be announced on 20/12/2024.",
+    "reference": "The results will be announced on twentieth december twenty twenty four.",
+    "heard": "The results will be announced on .",
+    "cer": 0.5428571428571428
+  },
+  {
+    "phase": "before",
+    "lang": "en",
+    "category": "alnum",
+    "input": "Kindly verify the number MH12KT5678 again.",
+    "reference": "Kindly verify the number m h one two k t five six seven eight again.",
+    "heard": "Kindly verify the number Mg will look to go again.",
+    "cer": 0.417910447761194
+  },
+  {
+    "phase": "before",
+    "lang": "en",
+    "category": "unit",
+    "input": "The display is showing 42°C now.",
+    "reference": "The display is showing forty two degrees celsius now.",
+    "heard": "The display is showing up upro see now.",
+    "cer": 0.40384615384615385
+  },
+  {
+    "phase": "before",
+    "lang": "en",
+    "category": "general",
+    "input": "The market was very crowded today.",
+    "reference": "The market was very crowded today.",
+    "heard": "The market was very crowded today.",
+    "cer": 0.0
+  },
+  {
+    "phase": "after",
+    "lang": "en",
+    "category": "name",
+    "input": "Everyone was talking about Srinivasan last week.",
+    "reference": "Everyone was talking about Srinivasan last week.",
+    "heard": "Everyone was talking about Srinivasan last week.",
+    "cer": 0.0
+  },
+  {
+    "phase": "after",
+    "lang": "en",
+    "category": "greek",
+    "input": "Students must learn about α particles before the exam.",
+    "reference": "Students must learn about alpha particles before the exam.",
+    "heard": "Students must learn about Isoc particles before the exam.",
+    "cer": 0.08771929824561403
+  },
+  {
+    "phase": "after",
+    "lang": "en",
+    "category": "currency",
+    "input": "The total bill came to ₹750.",
+    "reference": "The total bill came to seven hundred and fifty rupees.",
+    "heard": "the total will came to precise direct VDS.",
+    "cer": 0.4528301886792453
+  },
+  {
+    "phase": "after",
+    "lang": "en",
+    "category": "date",
+    "input": "The results will be announced on 20/12/2024.",
+    "reference": "The results will be announced on twentieth december twenty twenty four.",
+    "heard": "The results will be announced on Tretitri-Tal-Tretit-Tal-Tretit-Tretit4.",
+    "cer": 0.4
+  },
+  {
+    "phase": "after",
+    "lang": "en",
+    "category": "alnum",
+    "input": "Kindly verify the number MH12KT5678 again.",
+    "reference": "Kindly verify the number m h one two k t five six seven eight again.",
+    "heard": "Kindly verify the number and then tell the trend says it again.",
+    "cer": 0.3880597014925373
+  },
+  {
+    "phase": "after",
+    "lang": "en",
+    "category": "unit",
+    "input": "The display is showing 42°C now.",
+    "reference": "The display is showing forty two degrees celsius now.",
+    "heard": "The display is showing for Tilted IDs now.",
+    "cer": 0.3076923076923077
+  },
+  {
+    "phase": "after",
+    "lang": "en",
+    "category": "general",
+    "input": "The market was very crowded today.",
+    "reference": "The market was very crowded today.",
+    "heard": "The market was very crowded today.",
+    "cer": 0.0
+  }
+]

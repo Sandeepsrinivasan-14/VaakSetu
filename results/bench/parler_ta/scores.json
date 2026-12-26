@@ -1,0 +1,242 @@
+[
+ {
+  "i": 0,
+  "written": "தயவுசெய்து கவுண்டரில் ₹465 செலுத்தவும்.",
+  "spoken": "தயவுசெய்து கவுண்டரில் நானூற்று அறுபத்தைந்து ரூபாய் செலுத்தவும்.",
+  "category": "currency",
+  "written_wav": "results\\bench\\parler_ta\\00_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\00_spoken.wav",
+  "hyp_written": "தயவு செய்து காண்டரில் நூறுப்பத்சி 45 செலுத்தபும்",
+  "hyp_spoken": "கைவு சேது காுன்டரில் 466 ருபை செலுத்தவும்"
+ },
+ {
+  "i": 1,
+  "written": "அவர் 971 புத்தகங்கள் வாங்கினார்.",
+  "spoken": "அவர் தொள்ளாயிரத்து எழுபத்தொன்று புத்தகங்கள் வாங்கினார்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\01_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\01_spoken.wav",
+  "hyp_written": "ஆவர் உன்றைர் ஒருத்து எலும்பத்து புத்தகங்கள் வாங்கினார்",
+  "hyp_spoken": "அவர் தொல்லாயிரத்தியுள்பத்துன்று புத்தகங்கள் வாங்கினா"
+ },
+ {
+  "i": 2,
+  "written": "எனக்கு 1506411754 எண்ணில் அழையுங்கள்.",
+  "spoken": "எனக்கு ஒன்று ஐந்து பூஜ்ஜியம் ஆறு நான்கு ஒன்று ஒன்று ஏழு ஐந்து நான்கு எண்ணில் அழையுங்கள்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\02_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\02_spoken.wav",
+  "hyp_written": "எனக்கு 6 64 1 10 8 என்னில் அழையங்கள்",
+  "hyp_spoken": "எனக்கு ஒன்று 5 போசியம் 64 ஒன்று 754 என்னில் அழையுங்கள்"
+ },
+ {
+  "i": 3,
+  "written": "அவர் தேர்வில் 89% பெற்றார்.",
+  "spoken": "அவர் தேர்வில் எண்பத்தொன்பது சதவீதம் பெற்றார்.",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_ta\\03_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\03_spoken.wav",
+  "hyp_written": "அவர் தேர்வில்கின்பருத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்து வைத்த",
+  "hyp_spoken": "அவர் தேர்வில் 99 சடவிதம் பெற்றார்"
+ },
+ {
+  "i": 4,
+  "written": "இன்று வெப்பநிலை 38°C ஆகும்.",
+  "spoken": "இன்று வெப்பநிலை முப்பத்தெட்டு டிகிரி செல்சியஸ் ஆகும்.",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_ta\\04_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\04_spoken.wav",
+  "hyp_written": "இந்து வேபனை முபத்தினிர் சியதை அகும்",
+  "hyp_spoken": "இன்று வெப்பனிலை முப்பத்தட்டு பிகிரி செல்சியேஸ் ஆகும்"
+ },
+ {
+  "i": 5,
+  "written": "எடை 93.6 கிலோகிராம்.",
+  "spoken": "எடை தொண்ணூற்து மூன்று புள்ளி ஆறு கிலோகிராம்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\05_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\05_spoken.wav",
+  "hyp_written": "7301 கிலோக்ராம்",
+  "hyp_spoken": "எடத்தன்னோரத்து மோன்று புள்ளி ஆரு கிலோகராம்"
+ },
+ {
+  "i": 6,
+  "written": "மொத்த பில் ₹430 ஆகும்.",
+  "spoken": "மொத்த பில் நானூற்று முப்பது ரூபாய் ஆகும்.",
+  "category": "currency",
+  "written_wav": "results\\bench\\parler_ta\\06_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\06_spoken.wav",
+  "hyp_written": "மொத்தப்பில் விருவைப்பே 4 3 ஆகும்",
+  "hyp_spoken": "மொத்தபில் நானைற்று முப்பது ருபை ஆகும்"
+ },
+ {
+  "i": 7,
+  "written": "அவர் 558 புத்தகங்கள் வாங்கினார்.",
+  "spoken": "அவர் ஐந்நூற்று ஐம்பத்தெட்டு புத்தகங்கள் வாங்கினார்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\07_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\07_spoken.wav",
+  "hyp_written": "அவர் 50 50 என்றுத்து எந்து புத்தகங்கள் வாங்கினார்",
+  "hyp_spoken": "அவர் 550த்து புத்தகங்கள் வாங்கினார்"
+ },
+ {
+  "i": 8,
+  "written": "குறிப்பு எண் 992087 ஆகும்.",
+  "spoken": "குறிப்பு எண் ஒன்பது ஒன்பது இரண்டு பூஜ்ஜியம் எட்டு ஏழு ஆகும்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\08_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\08_spoken.wav",
+  "hyp_written": "குரிப்பு ஏன்று நின்று ஓன்பட்ச் சிரிபத்தியன்பத்தியன்பத்தியன்பத்து அம்பத்து",
+  "hyp_spoken": "குறிப்பு என் 992 பூஜியம் எட்டு எழு ஆகும்"
+ },
+ {
+  "i": 9,
+  "written": "இந்த மாதம் வருகை 46% ஆக இருந்தது.",
+  "spoken": "இந்த மாதம் வருகை நாற்பத்தாறு சதவீதம் ஆக இருந்தது.",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_ta\\09_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\09_spoken.wav",
+  "hyp_written": "எந்த மாதம் வருகை நாட்பத்து ஜார்த்தவி இருந்துபாக இருந்தது",
+  "hyp_spoken": "இந்த மாதம் வருகை நாட்பத்தாரு சதவித மாக இருந்தது"
+ },
+ {
+  "i": 10,
+  "written": "இன்று காலை அளவு 44°C காட்டியது.",
+  "spoken": "இன்று காலை அளவு நாற்பத்து நான்கு டிகிரி செல்சியஸ் காட்டியது.",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_ta\\10_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\10_spoken.wav",
+  "hyp_written": "இன்று காலை எழவு நான்பன் யுக்கினி இறுத்து காட்டியது",
+  "hyp_spoken": "இன்று காலை அழவு 414 ல்சியஸ் காட்டியது"
+ },
+ {
+  "i": 11,
+  "written": "நீளம் 14.21 மீட்டர்.",
+  "spoken": "நீளம் பதினான்கு புள்ளி இரண்டு ஒன்று மீட்டர்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\11_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\11_spoken.wav",
+  "hyp_written": "நீல் மதினாருக்கும் 21 மேட்டேர்",
+  "hyp_spoken": "நேலம் 14 பொள்ளி 2 1 மீடர்"
+ },
+ {
+  "i": 12,
+  "written": "தயவுசெய்து கவுண்டரில் ₹32,775 செலுத்தவும்.",
+  "spoken": "தயவுசெய்து கவுண்டரில் முப்பத்திரண்டு ஆயிரத்து எழுநூற்று எழுபத்தைந்து ரூபாய் செலுத்தவும்.",
+  "category": "currency",
+  "written_wav": "results\\bench\\parler_ta\\12_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\12_spoken.wav",
+  "hyp_written": "தயவு செய்து கோன்டரு 07 3 4 8 செலுத்தவும்",
+  "hyp_spoken": "தயவு செய்து கோன்டரில் 32 775 ரூபாய் சிலுத்தவும்"
+ },
+ {
+  "i": 13,
+  "written": "அவர் 554 புத்தகங்கள் வாங்கினார்.",
+  "spoken": "அவர் ஐந்நூற்று ஐம்பத்து நான்கு புத்தகங்கள் வாங்கினார்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\13_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\13_spoken.wav",
+  "hyp_written": "அவர் 55 4 புத்தகங்கள் வாங்கினார்",
+  "hyp_spoken": "ஆவர் 554 புத்தகங்கள் வாங்கினார்"
+ },
+ {
+  "i": 14,
+  "written": "குறிப்பு எண் 3420094040 ஆகும்.",
+  "spoken": "குறிப்பு எண் மூன்று நான்கு இரண்டு பூஜ்ஜியம் பூஜ்ஜியம் ஒன்பது நான்கு பூஜ்ஜியம் நான்கு பூஜ்ஜியம் ஆகும்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\14_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\14_spoken.wav",
+  "hyp_written": "குறிப்பு என் 342 94 4 ஆகும்",
+  "hyp_spoken": "குறிப்போயின் 342 போசியம் போசியம் 94 போசியம் 4 போசியம் ஆகும்"
+ },
+ {
+  "i": 15,
+  "written": "இந்த மாதம் வருகை 11% ஆக இருந்தது.",
+  "spoken": "இந்த மாதம் வருகை பதினொன்று சதவீதம் ஆக இருந்தது.",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_ta\\15_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\15_spoken.wav",
+  "hyp_written": "இந்தமாதம் வருகை அவர்த்தன் விற்றமாக இருந்தது",
+  "hyp_spoken": "இந்த மாதம் வருகைப் பதினும்டு சதவித மாக இருந்தது"
+ },
+ {
+  "i": 16,
+  "written": "இன்று காலை அளவு 16°C காட்டியது.",
+  "spoken": "இன்று காலை அளவு பதினாறு டிகிரி செல்சியஸ் காட்டியது.",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_ta\\16_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\16_spoken.wav",
+  "hyp_written": "இன்று காலையழவு ஐரனது இருசிக் காட்டியது",
+  "hyp_spoken": "இன்று காலை அழவு 14 திகிரி செல்சியேஸ் காட்டியது"
+ },
+ {
+  "i": 17,
+  "written": "எடை 40.13 கிலோகிராம்.",
+  "spoken": "எடை நாற்பது புள்ளி ஒன்று மூன்று கிலோகிராம்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\17_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\17_spoken.wav",
+  "hyp_written": "எடை நான் பிரத்த ஹன்னில் கிலோக்ராம்",
+  "hyp_spoken": "எடை நாற்ப்பது புள்ளி ஒன்று முன்று கிலோக்காம்"
+ },
+ {
+  "i": 18,
+  "written": "மொத்த பில் ₹635 ஆகும்.",
+  "spoken": "மொத்த பில் அறுநூற்று முப்பத்தைந்து ரூபாய் ஆகும்.",
+  "category": "currency",
+  "written_wav": "results\\bench\\parler_ta\\18_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\18_spoken.wav",
+  "hyp_written": "मत्त पिल जो पच्चिये 6 वित्ते 5 आगुम्",
+  "hyp_spoken": "மொத்தபில் 633 ருபாயி ஆகும்"
+ },
+ {
+  "i": 19,
+  "written": "வகுப்பில் 448 மாணவர்கள் உள்ளனர்.",
+  "spoken": "வகுப்பில் நானூற்று நாற்பத்தெட்டு மாணவர்கள் உள்ளனர்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\19_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\19_spoken.wav",
+  "hyp_written": "வகுப்பில் நார்ப்ப நாகர்த்தினோ மானவர்கள் உள்ளனேர்",
+  "hyp_spoken": "வகுப்பில் 448 மானவர்கள் புள்ளன"
+ },
+ {
+  "i": 20,
+  "written": "என் பின் கோடு 1939 ஆகும்.",
+  "spoken": "என் பின் கோடு ஒன்று ஒன்பது மூன்று ஒன்பது ஆகும்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\20_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\20_spoken.wav",
+  "hyp_written": "என் பின் கோடு ஐரத்து தலாரத்து தொம்பட்டு பொன்பத்து ஆகும்",
+  "hyp_spoken": "என்பின் கோடு ஒன்று 93 ஒன்படு ஆகும்"
+ },
+ {
+  "i": 21,
+  "written": "இந்த மாதம் வருகை 66% ஆக இருந்தது.",
+  "spoken": "இந்த மாதம் வருகை அறுபத்தாறு சதவீதம் ஆக இருந்தது.",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_ta\\21_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\21_spoken.wav",
+  "hyp_written": "இந்த மாதம் வருகையி 60 60்துத்தும் ஆகை இருந்தது",
+  "hyp_spoken": "இந்த மாதம் வருகையர்பட்டாரு சத வேதம் ஆக இருந்தது"
+ },
+ {
+  "i": 22,
+  "written": "இன்று வெப்பநிலை 19°C ஆகும்.",
+  "spoken": "இன்று வெப்பநிலை பத்தொன்பது டிகிரி செல்சியஸ் ஆகும்.",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_ta\\22_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\22_spoken.wav",
+  "hyp_written": "என்று வெப்பனிலை ஆயிரத்தத் தொள்ளதி நீக்ரேசி ஆகும்",
+  "hyp_spoken": "என்று வெப்பனிலை பத்தன்பது திகரி செல்சியஸ் ஆகும்"
+ },
+ {
+  "i": 23,
+  "written": "எடை 61.41 கிலோகிராம்.",
+  "spoken": "எடை அறுபத்தொன்று புள்ளி நான்கு ஒன்று கிலோகிராம்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta\\23_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta\\23_spoken.wav",
+  "hyp_written": "எடை 69 அன்பர்த்திக்குள்கு ஓகுடா",
+  "hyp_spoken": "எடை அருவத்தும் புள்ளி நான்கு ஒன்று கிலோகுராம்"
+ }
+]

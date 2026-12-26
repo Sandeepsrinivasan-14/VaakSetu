@@ -1,0 +1,345 @@
+{
+  "key": "tts-ta",
+  "version": "v008",
+  "parent": "v007",
+  "promoted": true,
+  "gate": [
+    "general cer -0.011 (tolerance +0.03, bootstrap 5th pct -0.034)",
+    "round1_train cer +0.117 (tolerance +0.03, bootstrap 5th pct -0.058)",
+    "round1_test cer +0.030 (tolerance +0.03, bootstrap 5th pct +0.000)",
+    "round2_train cer +0.045 (tolerance +0.03, bootstrap 5th pct -0.285)",
+    "round2_test cer +0.557 (tolerance +0.03, bootstrap 5th pct -0.055)",
+    "round3_train cer -0.069 (tolerance +0.03, bootstrap 5th pct -0.069)",
+    "round3_test cer -0.069 (tolerance +0.03, bootstrap 5th pct -0.069)"
+  ],
+  "summary": {
+    "round1_train": {
+      "all": {
+        "n": 21,
+        "wer": 1.1579,
+        "cer": 0.7723
+      },
+      "ta": {
+        "n": 21,
+        "wer": 1.1579,
+        "cer": 0.7723,
+        "by_category": {
+          "greek": {
+            "n": 9,
+            "wer": 0.6222,
+            "cer": 0.1859
+          },
+          "currency": {
+            "n": 12,
+            "wer": 1.5072,
+            "cer": 1.1501
+          }
+        }
+      }
+    },
+    "round1_test": {
+      "all": {
+        "n": 10,
+        "wer": 0.6912,
+        "cer": 0.253
+      },
+      "ta": {
+        "n": 10,
+        "wer": 0.6912,
+        "cer": 0.253,
+        "by_category": {
+          "greek": {
+            "n": 6,
+            "wer": 0.5333,
+            "cer": 0.1358
+          },
+          "currency": {
+            "n": 4,
+            "wer": 1.0,
+            "cer": 0.5128
+          }
+        }
+      }
+    },
+    "round2_train": {
+      "all": {
+        "n": 36,
+        "wer": 1.1109,
+        "cer": 0.8234
+      },
+      "ta": {
+        "n": 36,
+        "wer": 1.1109,
+        "cer": 0.8234,
+        "by_category": {
+          "date": {
+            "n": 12,
+            "wer": 0.9688,
+            "cer": 0.7639
+          },
+          "alnum": {
+            "n": 12,
+            "wer": 1.1373,
+            "cer": 0.6945
+          },
+          "unit": {
+            "n": 12,
+            "wer": 1.8085,
+            "cer": 1.0949
+          }
+        }
+      }
+    },
+    "round2_test": {
+      "all": {
+        "n": 12,
+        "wer": 1.3551,
+        "cer": 1.1563
+      },
+      "ta": {
+        "n": 12,
+        "wer": 1.3551,
+        "cer": 1.1563,
+        "by_category": {
+          "date": {
+            "n": 4,
+            "wer": 2.1944,
+            "cer": 2.4317
+          },
+          "alnum": {
+            "n": 4,
+            "wer": 0.9778,
+            "cer": 0.648
+          },
+          "unit": {
+            "n": 4,
+            "wer": 0.8462,
+            "cer": 0.3972
+          }
+        }
+      }
+    },
+    "round3_train": {
+      "all": {
+        "n": 1,
+        "wer": 1.6667,
+        "cer": 0.9655
+      },
+      "ta": {
+        "n": 1,
+        "wer": 1.6667,
+        "cer": 0.9655,
+        "by_category": {
+          "fleet_alert": {
+            "n": 1,
+            "wer": 1.6667,
+            "cer": 0.9655
+          }
+        }
+      }
+    },
+    "round3_test": {
+      "all": {
+        "n": 1,
+        "wer": 1.6667,
+        "cer": 0.9655
+      },
+      "ta": {
+        "n": 1,
+        "wer": 1.6667,
+        "cer": 0.9655,
+        "by_category": {
+          "fleet_alert": {
+            "n": 1,
+            "wer": 1.6667,
+            "cer": 0.9655
+          }
+        }
+      }
+    },
+    "general": {
+      "all": {
+        "n": 10,
+        "wer": 0.6818,
+        "cer": 0.1733
+      },
+      "ta": {
+        "n": 10,
+        "wer": 0.6818,
+        "cer": 0.1733,
+        "by_category": {
+          "general": {
+            "n": 10,
+            "wer": 0.6818,
+            "cer": 0.1733
+          }
+        }
+      }
+    }
+  },
+  "parent_summary": {
+    "round1_train": {
+      "all": {
+        "n": 21,
+        "wer": 1.1053,
+        "cer": 0.6554
+      },
+      "ta": {
+        "n": 21,
+        "wer": 1.1053,
+        "cer": 0.6554,
+        "by_category": {
+          "greek": {
+            "n": 9,
+            "wer": 0.6,
+            "cer": 0.144
+          },
+          "currency": {
+            "n": 12,
+            "wer": 1.4348,
+            "cer": 0.9848
+          }
+        }
+      }
+    },
+    "round1_test": {
+      "all": {
+        "n": 10,
+        "wer": 0.6471,
+        "cer": 0.2231
+      },
+      "ta": {
+        "n": 10,
+        "wer": 0.6471,
+        "cer": 0.2231,
+        "by_category": {
+          "greek": {
+            "n": 6,
+            "wer": 0.4667,
+            "cer": 0.1243
+          },
+          "currency": {
+            "n": 4,
+            "wer": 1.0,
+            "cer": 0.4423
+          }
+        }
+      }
+    },
+    "round2_train": {
+      "all": {
+        "n": 36,
+        "wer": 0.9527,
+        "cer": 0.7781
+      },
+      "ta": {
+        "n": 36,
+        "wer": 0.9527,
+        "cer": 0.7781,
+        "by_category": {
+          "date": {
+            "n": 12,
+            "wer": 0.9688,
+            "cer": 0.7693
+          },
+          "alnum": {
+            "n": 12,
+            "wer": 1.0882,
+            "cer": 0.6453
+          },
+          "unit": {
+            "n": 12,
+            "wer": 0.7234,
+            "cer": 0.9299
+          }
+        }
+      }
+    },
+    "round2_test": {
+      "all": {
+        "n": 12,
+        "wer": 0.9065,
+        "cer": 0.5991
+      },
+      "ta": {
+        "n": 12,
+        "wer": 0.9065,
+        "cer": 0.5991,
+        "by_category": {
+          "date": {
+            "n": 4,
+            "wer": 0.9167,
+            "cer": 0.7974
+          },
+          "alnum": {
+            "n": 4,
+            "wer": 0.9333,
+            "cer": 0.6
+          },
+          "unit": {
+            "n": 4,
+            "wer": 0.8462,
+            "cer": 0.3879
+          }
+        }
+      }
+    },
+    "round3_train": {
+      "all": {
+        "n": 1,
+        "wer": 1.6667,
+        "cer": 1.0345
+      },
+      "ta": {
+        "n": 1,
+        "wer": 1.6667,
+        "cer": 1.0345,
+        "by_category": {
+          "fleet_alert": {
+            "n": 1,
+            "wer": 1.6667,
+            "cer": 1.0345
+          }
+        }
+      }
+    },
+    "round3_test": {
+      "all": {
+        "n": 1,
+        "wer": 1.6667,
+        "cer": 1.0345
+      },
+      "ta": {
+        "n": 1,
+        "wer": 1.6667,
+        "cer": 1.0345,
+        "by_category": {
+          "fleet_alert": {
+            "n": 1,
+            "wer": 1.6667,
+            "cer": 1.0345
+          }
+        }
+      }
+    },
+    "general": {
+      "all": {
+        "n": 10,
+        "wer": 0.6364,
+        "cer": 0.184
+      },
+      "ta": {
+        "n": 10,
+        "wer": 0.6364,
+        "cer": 0.184,
+        "by_category": {
+          "general": {
+            "n": 10,
+            "wer": 0.6364,
+            "cer": 0.184
+          }
+        }
+      }
+    }
+  }
+}

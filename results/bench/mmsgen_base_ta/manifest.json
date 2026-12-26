@@ -1,0 +1,82 @@
+[
+ {
+  "i": 0,
+  "written": "இன்று சந்தையில் அதிக கூட்டம் இருந்தது.",
+  "spoken": "இன்று சந்தையில் அதிக கூட்டம் இருந்தது.",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_base_ta\\00_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_base_ta\\00_spoken.wav"
+ },
+ {
+  "i": 1,
+  "written": "அவன் தன் நண்பனுக்கு கடிதம் எழுதினான்.",
+  "spoken": "அவன் தன் நண்பனுக்கு கடிதம் எழுதினான்.",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_base_ta\\01_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_base_ta\\01_spoken.wav"
+ },
+ {
+  "i": 2,
+  "written": "இரவில் வானத்தில் நட்சத்திரங்கள் மின்னின.",
+  "spoken": "இரவில் வானத்தில் நட்சத்திரங்கள் மின்னின.",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_base_ta\\02_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_base_ta\\02_spoken.wav"
+ },
+ {
+  "i": 3,
+  "written": "விடுமுறையில் நாங்கள் மலைக்கு செல்வோம்.",
+  "spoken": "விடுமுறையில் நாங்கள் மலைக்கு செல்வோம்.",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_base_ta\\03_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_base_ta\\03_spoken.wav"
+ },
+ {
+  "i": 4,
+  "written": "மருத்துவர் ஓய்வெடுக்க அறிவுறுத்தினார்.",
+  "spoken": "மருத்துவர் ஓய்வெடுக்க அறிவுறுத்தினார்.",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_base_ta\\04_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_base_ta\\04_spoken.wav"
+ },
+ {
+  "i": 5,
+  "written": "ஆற்றின் தண்ணீர் மிகவும் குளிர்ச்சியாக உள்ளது.",
+  "spoken": "ஆற்றின் தண்ணீர் மிகவும் குளிர்ச்சியாக உள்ளது.",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_base_ta\\05_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_base_ta\\05_spoken.wav"
+ },
+ {
+  "i": 6,
+  "written": "ஆசிரியர் வகுப்பில் புதிய கதை சொன்னார்.",
+  "spoken": "ஆசிரியர் வகுப்பில் புதிய கதை சொன்னார்.",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_base_ta\\06_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_base_ta\\06_spoken.wav"
+ },
+ {
+  "i": 7,
+  "written": "என் சகோதரனுக்கு கிரிக்கெட் விளையாட பிடிக்கும்.",
+  "spoken": "என் சகோதரனுக்கு கிரிக்கெட் விளையாட பிடிக்கும்.",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_base_ta\\07_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_base_ta\\07_spoken.wav"
+ },
+ {
+  "i": 8,
+  "written": "ரயில் சற்று தாமதமாக வரும்.",
+  "spoken": "ரயில் சற்று தாமதமாக வரும்.",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_base_ta\\08_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_base_ta\\08_spoken.wav"
+ },
+ {
+  "i": 9,
+  "written": "தோட்டத்தில் அழகான பூக்கள் மலர்ந்துள்ளன.",
+  "spoken": "தோட்டத்தில் அழகான பூக்கள் மலர்ந்துள்ளன.",
+  "category": "general",
+  "written_wav": "results\\bench\\mmsgen_base_ta\\09_written.wav",
+  "spoken_wav": "results\\bench\\mmsgen_base_ta\\09_spoken.wav"
+ }
+]

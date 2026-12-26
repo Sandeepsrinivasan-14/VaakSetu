@@ -1,0 +1,194 @@
+[
+ {
+  "i": 0,
+  "written": "कृपया काउंटर पर ₹350 दीजिए।",
+  "spoken": "कृपया काउंटर पर तीन सौ पचास रुपये दीजिए।",
+  "category": "currency",
+  "written_wav": "results\\bench\\parler_hi\\00_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\00_spoken.wav"
+ },
+ {
+  "i": 1,
+  "written": "कक्षा में 31 बच्चे हैं।",
+  "spoken": "कक्षा में इकतीस बच्चे हैं।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\01_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\01_spoken.wav"
+ },
+ {
+  "i": 2,
+  "written": "संदर्भ संख्या 8682 है।",
+  "spoken": "संदर्भ संख्या आठ छह आठ दो है।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\02_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\02_spoken.wav"
+ },
+ {
+  "i": 3,
+  "written": "उसे परीक्षा में 94% मिले।",
+  "spoken": "उसे परीक्षा में चौरानवे प्रतिशत मिले।",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_hi\\03_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\03_spoken.wav"
+ },
+ {
+  "i": 4,
+  "written": "आज तापमान 20°C है।",
+  "spoken": "आज तापमान बीस डिग्री सेल्सियस है।",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_hi\\04_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\04_spoken.wav"
+ },
+ {
+  "i": 5,
+  "written": "वज़न 7.9 किलोग्राम है।",
+  "spoken": "वज़न सात दशमलव नौ किलोग्राम है।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\05_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\05_spoken.wav"
+ },
+ {
+  "i": 6,
+  "written": "कृपया काउंटर पर ₹640 दीजिए।",
+  "spoken": "कृपया काउंटर पर छह सौ चालीस रुपये दीजिए।",
+  "category": "currency",
+  "written_wav": "results\\bench\\parler_hi\\06_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\06_spoken.wav"
+ },
+ {
+  "i": 7,
+  "written": "कक्षा में 764 बच्चे हैं।",
+  "spoken": "कक्षा में सात सौ चौंसठ बच्चे हैं।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\07_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\07_spoken.wav"
+ },
+ {
+  "i": 8,
+  "written": "मुझे 098337 पर फ़ोन कीजिए।",
+  "spoken": "मुझे शून्य नौ आठ तीन तीन सात पर फ़ोन कीजिए।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\08_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\08_spoken.wav"
+ },
+ {
+  "i": 9,
+  "written": "इस महीने उपस्थिति 28% रही।",
+  "spoken": "इस महीने उपस्थिति अट्ठाईस प्रतिशत रही।",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_hi\\09_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\09_spoken.wav"
+ },
+ {
+  "i": 10,
+  "written": "आज सुबह रीडिंग 7°C थी।",
+  "spoken": "आज सुबह रीडिंग सात डिग्री सेल्सियस थी।",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_hi\\10_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\10_spoken.wav"
+ },
+ {
+  "i": 11,
+  "written": "लंबाई 42.98 मीटर है।",
+  "spoken": "लंबाई बयालीस दशमलव नौ आठ मीटर है।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\11_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\11_spoken.wav"
+ },
+ {
+  "i": 12,
+  "written": "कृपया काउंटर पर ₹680 दीजिए।",
+  "spoken": "कृपया काउंटर पर छह सौ अस्सी रुपये दीजिए।",
+  "category": "currency",
+  "written_wav": "results\\bench\\parler_hi\\12_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\12_spoken.wav"
+ },
+ {
+  "i": 13,
+  "written": "उसने 5,151 किताबें खरीदीं।",
+  "spoken": "उसने पाँच हज़ार एक सौ इक्यावन किताबें खरीदीं।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\13_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\13_spoken.wav"
+ },
+ {
+  "i": 14,
+  "written": "मेरा पिन कोड 998326 है।",
+  "spoken": "मेरा पिन कोड नौ नौ आठ तीन दो छह है।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\14_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\14_spoken.wav"
+ },
+ {
+  "i": 15,
+  "written": "इस महीने उपस्थिति 26% रही।",
+  "spoken": "इस महीने उपस्थिति छब्बीस प्रतिशत रही।",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_hi\\15_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\15_spoken.wav"
+ },
+ {
+  "i": 16,
+  "written": "आज सुबह रीडिंग 33°C थी।",
+  "spoken": "आज सुबह रीडिंग तैंतीस डिग्री सेल्सियस थी।",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_hi\\16_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\16_spoken.wav"
+ },
+ {
+  "i": 17,
+  "written": "वज़न 47.83 किलोग्राम है।",
+  "spoken": "वज़न सैंतालीस दशमलव आठ तीन किलोग्राम है।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\17_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\17_spoken.wav"
+ },
+ {
+  "i": 18,
+  "written": "कुल बिल ₹140 है।",
+  "spoken": "कुल बिल एक सौ चालीस रुपये है।",
+  "category": "currency",
+  "written_wav": "results\\bench\\parler_hi\\18_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\18_spoken.wav"
+ },
+ {
+  "i": 19,
+  "written": "आज हमने 1,632 टिकट बेचे।",
+  "spoken": "आज हमने एक हज़ार छह सौ बत्तीस टिकट बेचे।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\19_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\19_spoken.wav"
+ },
+ {
+  "i": 20,
+  "written": "संदर्भ संख्या 916302 है।",
+  "spoken": "संदर्भ संख्या नौ एक छह तीन शून्य दो है।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\20_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\20_spoken.wav"
+ },
+ {
+  "i": 21,
+  "written": "उसे परीक्षा में 46% मिले।",
+  "spoken": "उसे परीक्षा में छियालीस प्रतिशत मिले।",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_hi\\21_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\21_spoken.wav"
+ },
+ {
+  "i": 22,
+  "written": "आज सुबह रीडिंग 23°C थी।",
+  "spoken": "आज सुबह रीडिंग तेईस डिग्री सेल्सियस थी।",
+  "category": "unit",
+  "written_wav": "results\\bench\\parler_hi\\22_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\22_spoken.wav"
+ },
+ {
+  "i": 23,
+  "written": "लंबाई 1.7 मीटर है।",
+  "spoken": "लंबाई एक दशमलव सात मीटर है।",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_hi\\23_written.wav",
+  "spoken_wav": "results\\bench\\parler_hi\\23_spoken.wav"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "i": 0,
+  "written": "தயவுசெய்து கவுண்டரில் ₹465 செலுத்தவும்.",
+  "spoken": "தயவுசெய்து கவுண்டரில் நானூற்று அறுபத்தைந்து ரூபாய் செலுத்தவும்.",
+  "category": "currency",
+  "written_wav": "results\\bench\\parler_ta_smoke\\00_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta_smoke\\00_spoken.wav"
+ },
+ {
+  "i": 1,
+  "written": "அவர் 971 புத்தகங்கள் வாங்கினார்.",
+  "spoken": "அவர் தொள்ளாயிரத்து எழுபத்தொன்று புத்தகங்கள் வாங்கினார்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta_smoke\\01_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta_smoke\\01_spoken.wav"
+ },
+ {
+  "i": 2,
+  "written": "எனக்கு 1506411754 எண்ணில் அழையுங்கள்.",
+  "spoken": "எனக்கு ஒன்று ஐந்து பூஜ்ஜியம் ஆறு நான்கு ஒன்று ஒன்று ஏழு ஐந்து நான்கு எண்ணில் அழையுங்கள்.",
+  "category": "number",
+  "written_wav": "results\\bench\\parler_ta_smoke\\02_written.wav",
+  "spoken_wav": "results\\bench\\parler_ta_smoke\\02_spoken.wav"
+ }
+]

@@ -1,0 +1,474 @@
+[
+ {
+  "case": "stt real speech en",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 26.1
+ },
+ {
+  "case": "stt real speech hi",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 5.2
+ },
+ {
+  "case": "stt real speech ta",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 4.7
+ },
+ {
+  "case": "stt format mp3",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 1.5
+ },
+ {
+  "case": "stt format ogg",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 1.1
+ },
+ {
+  "case": "stt format flac",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 1.0
+ },
+ {
+  "case": "stt format m4a",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 1.3
+ },
+ {
+  "case": "stt format webm",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 1.3
+ },
+ {
+  "case": "stt format opus",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 1.3
+ },
+ {
+  "case": "stt 44.1kHz stereo wav",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 1.3
+ },
+ {
+  "case": "stt 44.1k",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 1.5
+ },
+ {
+  "case": "stt None",
+  "expect": "error",
+  "got": "error",
+  "detail": "'Record or upload audio first.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "stt silence 2s",
+  "expect": "error",
+  "got": "error",
+  "detail": "'No speech detected - the audio is silent. Check the microphone / file.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "stt 0.05s",
+  "expect": "error",
+  "got": "error",
+  "detail": "'Audio is too short / empty.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "stt NaN",
+  "expect": "error",
+  "got": "error",
+  "detail": "'No speech detected - the audio is silent. Check the microphone / file.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "stt corrupt file",
+  "expect": "error",
+  "got": "error",
+  "detail": "\"Cannot decode 'bad.wav': [in#0 @ 000001a2e76f7940] Error opening input: Invalid data found when processing input\\r\\nError opening input fil",
+  "pass": true,
+  "seconds": 0.1
+ },
+ {
+  "case": "stt unknown version",
+  "expect": "error",
+  "got": "error",
+  "detail": "\"Can't load stt version 'v999' (C:\\\\Users\\\\sndps\\\\Projects\\\\VaakSetu\\\\models\\\\stt\\\\v999\\\\adapter). Versions on disk: base, v005, v006\"",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "stt white noise 5s",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.3
+ },
+ {
+  "case": "stt wrong language (en audio, ta selected)",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 1.0
+ },
+ {
+  "case": "stt long 91s",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 3.9
+ },
+ {
+  "case": "stt long 273s",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 15.7
+ },
+ {
+  "case": "stt >5 minutes",
+  "expect": "error",
+  "got": "error",
+  "detail": "'Audio is longer than 5 minutes - please use a shorter clip.'",
+  "pass": true,
+  "seconds": 0.5
+ },
+ {
+  "case": "tts en active",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 4.1
+ },
+ {
+  "case": "tts en base",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 2.6
+ },
+ {
+  "case": "tts hi active",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 3.2
+ },
+ {
+  "case": "tts hi base",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 2.5
+ },
+ {
+  "case": "tts ta active",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 3.2
+ },
+ {
+  "case": "tts ta base",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 3.0
+ },
+ {
+  "case": "tts empty",
+  "expect": "error",
+  "got": "error",
+  "detail": "'Enter text.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "tts spaces",
+  "expect": "error",
+  "got": "error",
+  "detail": "'Enter text.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "tts unknown version",
+  "expect": "error",
+  "got": "error",
+  "detail": "\"Can't load tts-en version 'v999' (Repo id must use alphanumeric chars, '-', '_' or '.'. The name cannot start or end with '-' or '.' and th",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "tts emoji only",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "tts 1400 chars",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 10.9
+ },
+ {
+  "case": "tts 3000 chars (over the limit)",
+  "expect": "error",
+  "got": "error",
+  "detail": "'text is 3000 characters; the limit is 1500. Split it into shorter passages.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "tts digits+symbols",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.5
+ },
+ {
+  "case": "compare stt base vs active",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 8.7
+ },
+ {
+  "case": "compare stt bad version",
+  "expect": "error",
+  "got": "error",
+  "detail": "\"Can't load stt version 'v999' (C:\\\\Users\\\\sndps\\\\Projects\\\\VaakSetu\\\\models\\\\stt\\\\v999\\\\adapter). Versions on disk: base, v005, v006\"",
+  "pass": true,
+  "seconds": 3.2
+ },
+ {
+  "case": "compare tts",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.8
+ },
+ {
+  "case": "save stt correction",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.1
+ },
+ {
+  "case": "save stt duplicate",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "save stt re-correct same audio",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.1
+ },
+ {
+  "case": "save stt empty text",
+  "expect": "error",
+  "got": "error",
+  "detail": "'Type the correct transcript first.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "save stt silent audio",
+  "expect": "error",
+  "got": "error",
+  "detail": "\"The audio is silent - it can't be used as training data.\"",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "save tts spoken form",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.4
+ },
+ {
+  "case": "save tts nothing",
+  "expect": "error",
+  "got": "error",
+  "detail": "'Need the text and either a spoken form or a recording.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "save tts digits in spoken",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.6
+ },
+ {
+  "case": "tables render",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "retire unknown uid",
+  "expect": "error",
+  "got": "error",
+  "detail": "'Paste the uid of one of the corrections in the table above.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "retire + restore",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "rollback to missing version",
+  "expect": "error",
+  "got": "error",
+  "detail": "\"'v999' is not on disk for stt. Choose one of: base, v005, v006\"",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "8 concurrent mixed requests",
+  "expect": "ok",
+  "got": "ok",
+  "pass": true,
+  "detail": "",
+  "seconds": 8.1
+ },
+ {
+  "case": "request while training",
+  "expect": "error",
+  "got": "error",
+  "detail": "\"Training is running - speech models are unavailable until it finishes (watch the log on the 'Train & Versions' tab).\"",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "works again after training flag cleared",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 0.5
+ },
+ {
+  "case": "gemma tts en",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 23.5
+ },
+ {
+  "case": "gemma tts hi",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 12.1
+ },
+ {
+  "case": "gemma tts ta",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 6.3
+ },
+ {
+  "case": "gemma stt",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 9.6
+ },
+ {
+  "case": "gemma empty",
+  "expect": "error",
+  "got": "error",
+  "detail": "'Enter text first.'",
+  "pass": true,
+  "seconds": 0.0
+ },
+ {
+  "case": "gemma 4000 chars",
+  "expect": "ok",
+  "got": "ok",
+  "detail": "",
+  "pass": true,
+  "seconds": 246.4
+ }
+]
