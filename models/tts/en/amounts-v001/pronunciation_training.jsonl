@@ -1,0 +1,1200 @@
+{"written": "~R", "spoken": "rupees"}
+{"written": "~P", "spoken": "paise"}
+{"written": "~L0", "spoken": "zero"}
+{"written": "~L1", "spoken": "one"}
+{"written": "~L2", "spoken": "two"}
+{"written": "~L3", "spoken": "three"}
+{"written": "~L4", "spoken": "four"}
+{"written": "~L5", "spoken": "five"}
+{"written": "~L6", "spoken": "six"}
+{"written": "~L7", "spoken": "seven"}
+{"written": "~L8", "spoken": "eight"}
+{"written": "~L9", "spoken": "nine"}
+{"written": "~L10", "spoken": "ten"}
+{"written": "~L11", "spoken": "eleven"}
+{"written": "~L12", "spoken": "twelve"}
+{"written": "~L13", "spoken": "thirteen"}
+{"written": "~L14", "spoken": "fourteen"}
+{"written": "~L15", "spoken": "fifteen"}
+{"written": "~L16", "spoken": "sixteen"}
+{"written": "~L17", "spoken": "seventeen"}
+{"written": "~L18", "spoken": "eighteen"}
+{"written": "~L19", "spoken": "nineteen"}
+{"written": "~L20", "spoken": "twenty"}
+{"written": "~L21", "spoken": "twenty one"}
+{"written": "~L22", "spoken": "twenty two"}
+{"written": "~L23", "spoken": "twenty three"}
+{"written": "~L24", "spoken": "twenty four"}
+{"written": "~L25", "spoken": "twenty five"}
+{"written": "~L26", "spoken": "twenty six"}
+{"written": "~L27", "spoken": "twenty seven"}
+{"written": "~L28", "spoken": "twenty eight"}
+{"written": "~L29", "spoken": "twenty nine"}
+{"written": "~L30", "spoken": "thirty"}
+{"written": "~L31", "spoken": "thirty one"}
+{"written": "~L32", "spoken": "thirty two"}
+{"written": "~L33", "spoken": "thirty three"}
+{"written": "~L34", "spoken": "thirty four"}
+{"written": "~L35", "spoken": "thirty five"}
+{"written": "~L36", "spoken": "thirty six"}
+{"written": "~L37", "spoken": "thirty seven"}
+{"written": "~L38", "spoken": "thirty eight"}
+{"written": "~L39", "spoken": "thirty nine"}
+{"written": "~L40", "spoken": "forty"}
+{"written": "~L41", "spoken": "forty one"}
+{"written": "~L42", "spoken": "forty two"}
+{"written": "~L43", "spoken": "forty three"}
+{"written": "~L44", "spoken": "forty four"}
+{"written": "~L45", "spoken": "forty five"}
+{"written": "~L46", "spoken": "forty six"}
+{"written": "~L47", "spoken": "forty seven"}
+{"written": "~L48", "spoken": "forty eight"}
+{"written": "~L49", "spoken": "forty nine"}
+{"written": "~L50", "spoken": "fifty"}
+{"written": "~L51", "spoken": "fifty one"}
+{"written": "~L52", "spoken": "fifty two"}
+{"written": "~L53", "spoken": "fifty three"}
+{"written": "~L54", "spoken": "fifty four"}
+{"written": "~L55", "spoken": "fifty five"}
+{"written": "~L56", "spoken": "fifty six"}
+{"written": "~L57", "spoken": "fifty seven"}
+{"written": "~L58", "spoken": "fifty eight"}
+{"written": "~L59", "spoken": "fifty nine"}
+{"written": "~L60", "spoken": "sixty"}
+{"written": "~L61", "spoken": "sixty one"}
+{"written": "~L62", "spoken": "sixty two"}
+{"written": "~L63", "spoken": "sixty three"}
+{"written": "~L64", "spoken": "sixty four"}
+{"written": "~L65", "spoken": "sixty five"}
+{"written": "~L66", "spoken": "sixty six"}
+{"written": "~L67", "spoken": "sixty seven"}
+{"written": "~L68", "spoken": "sixty eight"}
+{"written": "~L69", "spoken": "sixty nine"}
+{"written": "~L70", "spoken": "seventy"}
+{"written": "~L71", "spoken": "seventy one"}
+{"written": "~L72", "spoken": "seventy two"}
+{"written": "~L73", "spoken": "seventy three"}
+{"written": "~L74", "spoken": "seventy four"}
+{"written": "~L75", "spoken": "seventy five"}
+{"written": "~L76", "spoken": "seventy six"}
+{"written": "~L77", "spoken": "seventy seven"}
+{"written": "~L78", "spoken": "seventy eight"}
+{"written": "~L79", "spoken": "seventy nine"}
+{"written": "~L80", "spoken": "eighty"}
+{"written": "~L81", "spoken": "eighty one"}
+{"written": "~L82", "spoken": "eighty two"}
+{"written": "~L83", "spoken": "eighty three"}
+{"written": "~L84", "spoken": "eighty four"}
+{"written": "~L85", "spoken": "eighty five"}
+{"written": "~L86", "spoken": "eighty six"}
+{"written": "~L87", "spoken": "eighty seven"}
+{"written": "~L88", "spoken": "eighty eight"}
+{"written": "~L89", "spoken": "eighty nine"}
+{"written": "~L90", "spoken": "ninety"}
+{"written": "~L91", "spoken": "ninety one"}
+{"written": "~L92", "spoken": "ninety two"}
+{"written": "~L93", "spoken": "ninety three"}
+{"written": "~L94", "spoken": "ninety four"}
+{"written": "~L95", "spoken": "ninety five"}
+{"written": "~L96", "spoken": "ninety six"}
+{"written": "~L97", "spoken": "ninety seven"}
+{"written": "~L98", "spoken": "ninety eight"}
+{"written": "~L99", "spoken": "ninety nine"}
+{"written": "~L100", "spoken": "one hundred"}
+{"written": "~L101", "spoken": "one hundred and one"}
+{"written": "~L102", "spoken": "one hundred and two"}
+{"written": "~L103", "spoken": "one hundred and three"}
+{"written": "~L104", "spoken": "one hundred and four"}
+{"written": "~L105", "spoken": "one hundred and five"}
+{"written": "~L106", "spoken": "one hundred and six"}
+{"written": "~L107", "spoken": "one hundred and seven"}
+{"written": "~L108", "spoken": "one hundred and eight"}
+{"written": "~L109", "spoken": "one hundred and nine"}
+{"written": "~L110", "spoken": "one hundred and ten"}
+{"written": "~L111", "spoken": "one hundred and eleven"}
+{"written": "~L112", "spoken": "one hundred and twelve"}
+{"written": "~L113", "spoken": "one hundred and thirteen"}
+{"written": "~L114", "spoken": "one hundred and fourteen"}
+{"written": "~L115", "spoken": "one hundred and fifteen"}
+{"written": "~L116", "spoken": "one hundred and sixteen"}
+{"written": "~L117", "spoken": "one hundred and seventeen"}
+{"written": "~L118", "spoken": "one hundred and eighteen"}
+{"written": "~L119", "spoken": "one hundred and nineteen"}
+{"written": "~L120", "spoken": "one hundred and twenty"}
+{"written": "~L121", "spoken": "one hundred and twenty one"}
+{"written": "~L122", "spoken": "one hundred and twenty two"}
+{"written": "~L123", "spoken": "one hundred and twenty three"}
+{"written": "~L124", "spoken": "one hundred and twenty four"}
+{"written": "~L125", "spoken": "one hundred and twenty five"}
+{"written": "~L126", "spoken": "one hundred and twenty six"}
+{"written": "~L127", "spoken": "one hundred and twenty seven"}
+{"written": "~L128", "spoken": "one hundred and twenty eight"}
+{"written": "~L129", "spoken": "one hundred and twenty nine"}
+{"written": "~L130", "spoken": "one hundred and thirty"}
+{"written": "~L131", "spoken": "one hundred and thirty one"}
+{"written": "~L132", "spoken": "one hundred and thirty two"}
+{"written": "~L133", "spoken": "one hundred and thirty three"}
+{"written": "~L134", "spoken": "one hundred and thirty four"}
+{"written": "~L135", "spoken": "one hundred and thirty five"}
+{"written": "~L136", "spoken": "one hundred and thirty six"}
+{"written": "~L137", "spoken": "one hundred and thirty seven"}
+{"written": "~L138", "spoken": "one hundred and thirty eight"}
+{"written": "~L139", "spoken": "one hundred and thirty nine"}
+{"written": "~L140", "spoken": "one hundred and forty"}
+{"written": "~L141", "spoken": "one hundred and forty one"}
+{"written": "~L142", "spoken": "one hundred and forty two"}
+{"written": "~L143", "spoken": "one hundred and forty three"}
+{"written": "~L144", "spoken": "one hundred and forty four"}
+{"written": "~L145", "spoken": "one hundred and forty five"}
+{"written": "~L146", "spoken": "one hundred and forty six"}
+{"written": "~L147", "spoken": "one hundred and forty seven"}
+{"written": "~L148", "spoken": "one hundred and forty eight"}
+{"written": "~L149", "spoken": "one hundred and forty nine"}
+{"written": "~L150", "spoken": "one hundred and fifty"}
+{"written": "~L151", "spoken": "one hundred and fifty one"}
+{"written": "~L152", "spoken": "one hundred and fifty two"}
+{"written": "~L153", "spoken": "one hundred and fifty three"}
+{"written": "~L154", "spoken": "one hundred and fifty four"}
+{"written": "~L155", "spoken": "one hundred and fifty five"}
+{"written": "~L156", "spoken": "one hundred and fifty six"}
+{"written": "~L157", "spoken": "one hundred and fifty seven"}
+{"written": "~L158", "spoken": "one hundred and fifty eight"}
+{"written": "~L159", "spoken": "one hundred and fifty nine"}
+{"written": "~L160", "spoken": "one hundred and sixty"}
+{"written": "~L161", "spoken": "one hundred and sixty one"}
+{"written": "~L162", "spoken": "one hundred and sixty two"}
+{"written": "~L163", "spoken": "one hundred and sixty three"}
+{"written": "~L164", "spoken": "one hundred and sixty four"}
+{"written": "~L165", "spoken": "one hundred and sixty five"}
+{"written": "~L166", "spoken": "one hundred and sixty six"}
+{"written": "~L167", "spoken": "one hundred and sixty seven"}
+{"written": "~L168", "spoken": "one hundred and sixty eight"}
+{"written": "~L169", "spoken": "one hundred and sixty nine"}
+{"written": "~L170", "spoken": "one hundred and seventy"}
+{"written": "~L171", "spoken": "one hundred and seventy one"}
+{"written": "~L172", "spoken": "one hundred and seventy two"}
+{"written": "~L173", "spoken": "one hundred and seventy three"}
+{"written": "~L174", "spoken": "one hundred and seventy four"}
+{"written": "~L175", "spoken": "one hundred and seventy five"}
+{"written": "~L176", "spoken": "one hundred and seventy six"}
+{"written": "~L177", "spoken": "one hundred and seventy seven"}
+{"written": "~L178", "spoken": "one hundred and seventy eight"}
+{"written": "~L179", "spoken": "one hundred and seventy nine"}
+{"written": "~L180", "spoken": "one hundred and eighty"}
+{"written": "~L181", "spoken": "one hundred and eighty one"}
+{"written": "~L182", "spoken": "one hundred and eighty two"}
+{"written": "~L183", "spoken": "one hundred and eighty three"}
+{"written": "~L184", "spoken": "one hundred and eighty four"}
+{"written": "~L185", "spoken": "one hundred and eighty five"}
+{"written": "~L186", "spoken": "one hundred and eighty six"}
+{"written": "~L187", "spoken": "one hundred and eighty seven"}
+{"written": "~L188", "spoken": "one hundred and eighty eight"}
+{"written": "~L189", "spoken": "one hundred and eighty nine"}
+{"written": "~L190", "spoken": "one hundred and ninety"}
+{"written": "~L191", "spoken": "one hundred and ninety one"}
+{"written": "~L192", "spoken": "one hundred and ninety two"}
+{"written": "~L193", "spoken": "one hundred and ninety three"}
+{"written": "~L194", "spoken": "one hundred and ninety four"}
+{"written": "~L195", "spoken": "one hundred and ninety five"}
+{"written": "~L196", "spoken": "one hundred and ninety six"}
+{"written": "~L197", "spoken": "one hundred and ninety seven"}
+{"written": "~L198", "spoken": "one hundred and ninety eight"}
+{"written": "~L199", "spoken": "one hundred and ninety nine"}
+{"written": "~L200", "spoken": "two hundred"}
+{"written": "~L201", "spoken": "two hundred and one"}
+{"written": "~L202", "spoken": "two hundred and two"}
+{"written": "~L203", "spoken": "two hundred and three"}
+{"written": "~L204", "spoken": "two hundred and four"}
+{"written": "~L205", "spoken": "two hundred and five"}
+{"written": "~L206", "spoken": "two hundred and six"}
+{"written": "~L207", "spoken": "two hundred and seven"}
+{"written": "~L208", "spoken": "two hundred and eight"}
+{"written": "~L209", "spoken": "two hundred and nine"}
+{"written": "~L210", "spoken": "two hundred and ten"}
+{"written": "~L211", "spoken": "two hundred and eleven"}
+{"written": "~L212", "spoken": "two hundred and twelve"}
+{"written": "~L213", "spoken": "two hundred and thirteen"}
+{"written": "~L214", "spoken": "two hundred and fourteen"}
+{"written": "~L215", "spoken": "two hundred and fifteen"}
+{"written": "~L216", "spoken": "two hundred and sixteen"}
+{"written": "~L217", "spoken": "two hundred and seventeen"}
+{"written": "~L218", "spoken": "two hundred and eighteen"}
+{"written": "~L219", "spoken": "two hundred and nineteen"}
+{"written": "~L220", "spoken": "two hundred and twenty"}
+{"written": "~L221", "spoken": "two hundred and twenty one"}
+{"written": "~L222", "spoken": "two hundred and twenty two"}
+{"written": "~L223", "spoken": "two hundred and twenty three"}
+{"written": "~L224", "spoken": "two hundred and twenty four"}
+{"written": "~L225", "spoken": "two hundred and twenty five"}
+{"written": "~L226", "spoken": "two hundred and twenty six"}
+{"written": "~L227", "spoken": "two hundred and twenty seven"}
+{"written": "~L228", "spoken": "two hundred and twenty eight"}
+{"written": "~L229", "spoken": "two hundred and twenty nine"}
+{"written": "~L230", "spoken": "two hundred and thirty"}
+{"written": "~L231", "spoken": "two hundred and thirty one"}
+{"written": "~L232", "spoken": "two hundred and thirty two"}
+{"written": "~L233", "spoken": "two hundred and thirty three"}
+{"written": "~L234", "spoken": "two hundred and thirty four"}
+{"written": "~L235", "spoken": "two hundred and thirty five"}
+{"written": "~L236", "spoken": "two hundred and thirty six"}
+{"written": "~L237", "spoken": "two hundred and thirty seven"}
+{"written": "~L238", "spoken": "two hundred and thirty eight"}
+{"written": "~L239", "spoken": "two hundred and thirty nine"}
+{"written": "~L240", "spoken": "two hundred and forty"}
+{"written": "~L241", "spoken": "two hundred and forty one"}
+{"written": "~L242", "spoken": "two hundred and forty two"}
+{"written": "~L243", "spoken": "two hundred and forty three"}
+{"written": "~L244", "spoken": "two hundred and forty four"}
+{"written": "~L245", "spoken": "two hundred and forty five"}
+{"written": "~L246", "spoken": "two hundred and forty six"}
+{"written": "~L247", "spoken": "two hundred and forty seven"}
+{"written": "~L248", "spoken": "two hundred and forty eight"}
+{"written": "~L249", "spoken": "two hundred and forty nine"}
+{"written": "~L250", "spoken": "two hundred and fifty"}
+{"written": "~L251", "spoken": "two hundred and fifty one"}
+{"written": "~L252", "spoken": "two hundred and fifty two"}
+{"written": "~L253", "spoken": "two hundred and fifty three"}
+{"written": "~L254", "spoken": "two hundred and fifty four"}
+{"written": "~L255", "spoken": "two hundred and fifty five"}
+{"written": "~L256", "spoken": "two hundred and fifty six"}
+{"written": "~L257", "spoken": "two hundred and fifty seven"}
+{"written": "~L258", "spoken": "two hundred and fifty eight"}
+{"written": "~L259", "spoken": "two hundred and fifty nine"}
+{"written": "~L260", "spoken": "two hundred and sixty"}
+{"written": "~L261", "spoken": "two hundred and sixty one"}
+{"written": "~L262", "spoken": "two hundred and sixty two"}
+{"written": "~L263", "spoken": "two hundred and sixty three"}
+{"written": "~L264", "spoken": "two hundred and sixty four"}
+{"written": "~L265", "spoken": "two hundred and sixty five"}
+{"written": "~L266", "spoken": "two hundred and sixty six"}
+{"written": "~L267", "spoken": "two hundred and sixty seven"}
+{"written": "~L268", "spoken": "two hundred and sixty eight"}
+{"written": "~L269", "spoken": "two hundred and sixty nine"}
+{"written": "~L270", "spoken": "two hundred and seventy"}
+{"written": "~L271", "spoken": "two hundred and seventy one"}
+{"written": "~L272", "spoken": "two hundred and seventy two"}
+{"written": "~L273", "spoken": "two hundred and seventy three"}
+{"written": "~L274", "spoken": "two hundred and seventy four"}
+{"written": "~L275", "spoken": "two hundred and seventy five"}
+{"written": "~L276", "spoken": "two hundred and seventy six"}
+{"written": "~L277", "spoken": "two hundred and seventy seven"}
+{"written": "~L278", "spoken": "two hundred and seventy eight"}
+{"written": "~L279", "spoken": "two hundred and seventy nine"}
+{"written": "~L280", "spoken": "two hundred and eighty"}
+{"written": "~L281", "spoken": "two hundred and eighty one"}
+{"written": "~L282", "spoken": "two hundred and eighty two"}
+{"written": "~L283", "spoken": "two hundred and eighty three"}
+{"written": "~L284", "spoken": "two hundred and eighty four"}
+{"written": "~L285", "spoken": "two hundred and eighty five"}
+{"written": "~L286", "spoken": "two hundred and eighty six"}
+{"written": "~L287", "spoken": "two hundred and eighty seven"}
+{"written": "~L288", "spoken": "two hundred and eighty eight"}
+{"written": "~L289", "spoken": "two hundred and eighty nine"}
+{"written": "~L290", "spoken": "two hundred and ninety"}
+{"written": "~L291", "spoken": "two hundred and ninety one"}
+{"written": "~L292", "spoken": "two hundred and ninety two"}
+{"written": "~L293", "spoken": "two hundred and ninety three"}
+{"written": "~L294", "spoken": "two hundred and ninety four"}
+{"written": "~L295", "spoken": "two hundred and ninety five"}
+{"written": "~L296", "spoken": "two hundred and ninety six"}
+{"written": "~L297", "spoken": "two hundred and ninety seven"}
+{"written": "~L298", "spoken": "two hundred and ninety eight"}
+{"written": "~L299", "spoken": "two hundred and ninety nine"}
+{"written": "~L300", "spoken": "three hundred"}
+{"written": "~L301", "spoken": "three hundred and one"}
+{"written": "~L302", "spoken": "three hundred and two"}
+{"written": "~L303", "spoken": "three hundred and three"}
+{"written": "~L304", "spoken": "three hundred and four"}
+{"written": "~L305", "spoken": "three hundred and five"}
+{"written": "~L306", "spoken": "three hundred and six"}
+{"written": "~L307", "spoken": "three hundred and seven"}
+{"written": "~L308", "spoken": "three hundred and eight"}
+{"written": "~L309", "spoken": "three hundred and nine"}
+{"written": "~L310", "spoken": "three hundred and ten"}
+{"written": "~L311", "spoken": "three hundred and eleven"}
+{"written": "~L312", "spoken": "three hundred and twelve"}
+{"written": "~L313", "spoken": "three hundred and thirteen"}
+{"written": "~L314", "spoken": "three hundred and fourteen"}
+{"written": "~L315", "spoken": "three hundred and fifteen"}
+{"written": "~L316", "spoken": "three hundred and sixteen"}
+{"written": "~L317", "spoken": "three hundred and seventeen"}
+{"written": "~L318", "spoken": "three hundred and eighteen"}
+{"written": "~L319", "spoken": "three hundred and nineteen"}
+{"written": "~L320", "spoken": "three hundred and twenty"}
+{"written": "~L321", "spoken": "three hundred and twenty one"}
+{"written": "~L322", "spoken": "three hundred and twenty two"}
+{"written": "~L323", "spoken": "three hundred and twenty three"}
+{"written": "~L324", "spoken": "three hundred and twenty four"}
+{"written": "~L325", "spoken": "three hundred and twenty five"}
+{"written": "~L326", "spoken": "three hundred and twenty six"}
+{"written": "~L327", "spoken": "three hundred and twenty seven"}
+{"written": "~L328", "spoken": "three hundred and twenty eight"}
+{"written": "~L329", "spoken": "three hundred and twenty nine"}
+{"written": "~L330", "spoken": "three hundred and thirty"}
+{"written": "~L331", "spoken": "three hundred and thirty one"}
+{"written": "~L332", "spoken": "three hundred and thirty two"}
+{"written": "~L333", "spoken": "three hundred and thirty three"}
+{"written": "~L334", "spoken": "three hundred and thirty four"}
+{"written": "~L335", "spoken": "three hundred and thirty five"}
+{"written": "~L336", "spoken": "three hundred and thirty six"}
+{"written": "~L337", "spoken": "three hundred and thirty seven"}
+{"written": "~L338", "spoken": "three hundred and thirty eight"}
+{"written": "~L339", "spoken": "three hundred and thirty nine"}
+{"written": "~L340", "spoken": "three hundred and forty"}
+{"written": "~L341", "spoken": "three hundred and forty one"}
+{"written": "~L342", "spoken": "three hundred and forty two"}
+{"written": "~L343", "spoken": "three hundred and forty three"}
+{"written": "~L344", "spoken": "three hundred and forty four"}
+{"written": "~L345", "spoken": "three hundred and forty five"}
+{"written": "~L346", "spoken": "three hundred and forty six"}
+{"written": "~L347", "spoken": "three hundred and forty seven"}
+{"written": "~L348", "spoken": "three hundred and forty eight"}
+{"written": "~L349", "spoken": "three hundred and forty nine"}
+{"written": "~L350", "spoken": "three hundred and fifty"}
+{"written": "~L351", "spoken": "three hundred and fifty one"}
+{"written": "~L352", "spoken": "three hundred and fifty two"}
+{"written": "~L353", "spoken": "three hundred and fifty three"}
+{"written": "~L354", "spoken": "three hundred and fifty four"}
+{"written": "~L355", "spoken": "three hundred and fifty five"}
+{"written": "~L356", "spoken": "three hundred and fifty six"}
+{"written": "~L357", "spoken": "three hundred and fifty seven"}
+{"written": "~L358", "spoken": "three hundred and fifty eight"}
+{"written": "~L359", "spoken": "three hundred and fifty nine"}
+{"written": "~L360", "spoken": "three hundred and sixty"}
+{"written": "~L361", "spoken": "three hundred and sixty one"}
+{"written": "~L362", "spoken": "three hundred and sixty two"}
+{"written": "~L363", "spoken": "three hundred and sixty three"}
+{"written": "~L364", "spoken": "three hundred and sixty four"}
+{"written": "~L365", "spoken": "three hundred and sixty five"}
+{"written": "~L366", "spoken": "three hundred and sixty six"}
+{"written": "~L367", "spoken": "three hundred and sixty seven"}
+{"written": "~L368", "spoken": "three hundred and sixty eight"}
+{"written": "~L369", "spoken": "three hundred and sixty nine"}
+{"written": "~L370", "spoken": "three hundred and seventy"}
+{"written": "~L371", "spoken": "three hundred and seventy one"}
+{"written": "~L372", "spoken": "three hundred and seventy two"}
+{"written": "~L373", "spoken": "three hundred and seventy three"}
+{"written": "~L374", "spoken": "three hundred and seventy four"}
+{"written": "~L375", "spoken": "three hundred and seventy five"}
+{"written": "~L376", "spoken": "three hundred and seventy six"}
+{"written": "~L377", "spoken": "three hundred and seventy seven"}
+{"written": "~L378", "spoken": "three hundred and seventy eight"}
+{"written": "~L379", "spoken": "three hundred and seventy nine"}
+{"written": "~L380", "spoken": "three hundred and eighty"}
+{"written": "~L381", "spoken": "three hundred and eighty one"}
+{"written": "~L382", "spoken": "three hundred and eighty two"}
+{"written": "~L383", "spoken": "three hundred and eighty three"}
+{"written": "~L384", "spoken": "three hundred and eighty four"}
+{"written": "~L385", "spoken": "three hundred and eighty five"}
+{"written": "~L386", "spoken": "three hundred and eighty six"}
+{"written": "~L387", "spoken": "three hundred and eighty seven"}
+{"written": "~L388", "spoken": "three hundred and eighty eight"}
+{"written": "~L389", "spoken": "three hundred and eighty nine"}
+{"written": "~L390", "spoken": "three hundred and ninety"}
+{"written": "~L391", "spoken": "three hundred and ninety one"}
+{"written": "~L392", "spoken": "three hundred and ninety two"}
+{"written": "~L393", "spoken": "three hundred and ninety three"}
+{"written": "~L394", "spoken": "three hundred and ninety four"}
+{"written": "~L395", "spoken": "three hundred and ninety five"}
+{"written": "~L396", "spoken": "three hundred and ninety six"}
+{"written": "~L397", "spoken": "three hundred and ninety seven"}
+{"written": "~L398", "spoken": "three hundred and ninety eight"}
+{"written": "~L399", "spoken": "three hundred and ninety nine"}
+{"written": "~L400", "spoken": "four hundred"}
+{"written": "~L401", "spoken": "four hundred and one"}
+{"written": "~L402", "spoken": "four hundred and two"}
+{"written": "~L403", "spoken": "four hundred and three"}
+{"written": "~L404", "spoken": "four hundred and four"}
+{"written": "~L405", "spoken": "four hundred and five"}
+{"written": "~L406", "spoken": "four hundred and six"}
+{"written": "~L407", "spoken": "four hundred and seven"}
+{"written": "~L408", "spoken": "four hundred and eight"}
+{"written": "~L409", "spoken": "four hundred and nine"}
+{"written": "~L410", "spoken": "four hundred and ten"}
+{"written": "~L411", "spoken": "four hundred and eleven"}
+{"written": "~L412", "spoken": "four hundred and twelve"}
+{"written": "~L413", "spoken": "four hundred and thirteen"}
+{"written": "~L414", "spoken": "four hundred and fourteen"}
+{"written": "~L415", "spoken": "four hundred and fifteen"}
+{"written": "~L416", "spoken": "four hundred and sixteen"}
+{"written": "~L417", "spoken": "four hundred and seventeen"}
+{"written": "~L418", "spoken": "four hundred and eighteen"}
+{"written": "~L419", "spoken": "four hundred and nineteen"}
+{"written": "~L420", "spoken": "four hundred and twenty"}
+{"written": "~L421", "spoken": "four hundred and twenty one"}
+{"written": "~L422", "spoken": "four hundred and twenty two"}
+{"written": "~L423", "spoken": "four hundred and twenty three"}
+{"written": "~L424", "spoken": "four hundred and twenty four"}
+{"written": "~L425", "spoken": "four hundred and twenty five"}
+{"written": "~L426", "spoken": "four hundred and twenty six"}
+{"written": "~L427", "spoken": "four hundred and twenty seven"}
+{"written": "~L428", "spoken": "four hundred and twenty eight"}
+{"written": "~L429", "spoken": "four hundred and twenty nine"}
+{"written": "~L430", "spoken": "four hundred and thirty"}
+{"written": "~L431", "spoken": "four hundred and thirty one"}
+{"written": "~L432", "spoken": "four hundred and thirty two"}
+{"written": "~L433", "spoken": "four hundred and thirty three"}
+{"written": "~L434", "spoken": "four hundred and thirty four"}
+{"written": "~L435", "spoken": "four hundred and thirty five"}
+{"written": "~L436", "spoken": "four hundred and thirty six"}
+{"written": "~L437", "spoken": "four hundred and thirty seven"}
+{"written": "~L438", "spoken": "four hundred and thirty eight"}
+{"written": "~L439", "spoken": "four hundred and thirty nine"}
+{"written": "~L440", "spoken": "four hundred and forty"}
+{"written": "~L441", "spoken": "four hundred and forty one"}
+{"written": "~L442", "spoken": "four hundred and forty two"}
+{"written": "~L443", "spoken": "four hundred and forty three"}
+{"written": "~L444", "spoken": "four hundred and forty four"}
+{"written": "~L445", "spoken": "four hundred and forty five"}
+{"written": "~L446", "spoken": "four hundred and forty six"}
+{"written": "~L447", "spoken": "four hundred and forty seven"}
+{"written": "~L448", "spoken": "four hundred and forty eight"}
+{"written": "~L449", "spoken": "four hundred and forty nine"}
+{"written": "~L450", "spoken": "four hundred and fifty"}
+{"written": "~L451", "spoken": "four hundred and fifty one"}
+{"written": "~L452", "spoken": "four hundred and fifty two"}
+{"written": "~L453", "spoken": "four hundred and fifty three"}
+{"written": "~L454", "spoken": "four hundred and fifty four"}
+{"written": "~L455", "spoken": "four hundred and fifty five"}
+{"written": "~L456", "spoken": "four hundred and fifty six"}
+{"written": "~L457", "spoken": "four hundred and fifty seven"}
+{"written": "~L458", "spoken": "four hundred and fifty eight"}
+{"written": "~L459", "spoken": "four hundred and fifty nine"}
+{"written": "~L460", "spoken": "four hundred and sixty"}
+{"written": "~L461", "spoken": "four hundred and sixty one"}
+{"written": "~L462", "spoken": "four hundred and sixty two"}
+{"written": "~L463", "spoken": "four hundred and sixty three"}
+{"written": "~L464", "spoken": "four hundred and sixty four"}
+{"written": "~L465", "spoken": "four hundred and sixty five"}
+{"written": "~L466", "spoken": "four hundred and sixty six"}
+{"written": "~L467", "spoken": "four hundred and sixty seven"}
+{"written": "~L468", "spoken": "four hundred and sixty eight"}
+{"written": "~L469", "spoken": "four hundred and sixty nine"}
+{"written": "~L470", "spoken": "four hundred and seventy"}
+{"written": "~L471", "spoken": "four hundred and seventy one"}
+{"written": "~L472", "spoken": "four hundred and seventy two"}
+{"written": "~L473", "spoken": "four hundred and seventy three"}
+{"written": "~L474", "spoken": "four hundred and seventy four"}
+{"written": "~L475", "spoken": "four hundred and seventy five"}
+{"written": "~L476", "spoken": "four hundred and seventy six"}
+{"written": "~L477", "spoken": "four hundred and seventy seven"}
+{"written": "~L478", "spoken": "four hundred and seventy eight"}
+{"written": "~L479", "spoken": "four hundred and seventy nine"}
+{"written": "~L480", "spoken": "four hundred and eighty"}
+{"written": "~L481", "spoken": "four hundred and eighty one"}
+{"written": "~L482", "spoken": "four hundred and eighty two"}
+{"written": "~L483", "spoken": "four hundred and eighty three"}
+{"written": "~L484", "spoken": "four hundred and eighty four"}
+{"written": "~L485", "spoken": "four hundred and eighty five"}
+{"written": "~L486", "spoken": "four hundred and eighty six"}
+{"written": "~L487", "spoken": "four hundred and eighty seven"}
+{"written": "~L488", "spoken": "four hundred and eighty eight"}
+{"written": "~L489", "spoken": "four hundred and eighty nine"}
+{"written": "~L490", "spoken": "four hundred and ninety"}
+{"written": "~L491", "spoken": "four hundred and ninety one"}
+{"written": "~L492", "spoken": "four hundred and ninety two"}
+{"written": "~L493", "spoken": "four hundred and ninety three"}
+{"written": "~L494", "spoken": "four hundred and ninety four"}
+{"written": "~L495", "spoken": "four hundred and ninety five"}
+{"written": "~L496", "spoken": "four hundred and ninety six"}
+{"written": "~L497", "spoken": "four hundred and ninety seven"}
+{"written": "~L498", "spoken": "four hundred and ninety eight"}
+{"written": "~L499", "spoken": "four hundred and ninety nine"}
+{"written": "~L500", "spoken": "five hundred"}
+{"written": "~L501", "spoken": "five hundred and one"}
+{"written": "~L502", "spoken": "five hundred and two"}
+{"written": "~L503", "spoken": "five hundred and three"}
+{"written": "~L504", "spoken": "five hundred and four"}
+{"written": "~L505", "spoken": "five hundred and five"}
+{"written": "~L506", "spoken": "five hundred and six"}
+{"written": "~L507", "spoken": "five hundred and seven"}
+{"written": "~L508", "spoken": "five hundred and eight"}
+{"written": "~L509", "spoken": "five hundred and nine"}
+{"written": "~L510", "spoken": "five hundred and ten"}
+{"written": "~L511", "spoken": "five hundred and eleven"}
+{"written": "~L512", "spoken": "five hundred and twelve"}
+{"written": "~L513", "spoken": "five hundred and thirteen"}
+{"written": "~L514", "spoken": "five hundred and fourteen"}
+{"written": "~L515", "spoken": "five hundred and fifteen"}
+{"written": "~L516", "spoken": "five hundred and sixteen"}
+{"written": "~L517", "spoken": "five hundred and seventeen"}
+{"written": "~L518", "spoken": "five hundred and eighteen"}
+{"written": "~L519", "spoken": "five hundred and nineteen"}
+{"written": "~L520", "spoken": "five hundred and twenty"}
+{"written": "~L521", "spoken": "five hundred and twenty one"}
+{"written": "~L522", "spoken": "five hundred and twenty two"}
+{"written": "~L523", "spoken": "five hundred and twenty three"}
+{"written": "~L524", "spoken": "five hundred and twenty four"}
+{"written": "~L525", "spoken": "five hundred and twenty five"}
+{"written": "~L526", "spoken": "five hundred and twenty six"}
+{"written": "~L527", "spoken": "five hundred and twenty seven"}
+{"written": "~L528", "spoken": "five hundred and twenty eight"}
+{"written": "~L529", "spoken": "five hundred and twenty nine"}
+{"written": "~L530", "spoken": "five hundred and thirty"}
+{"written": "~L531", "spoken": "five hundred and thirty one"}
+{"written": "~L532", "spoken": "five hundred and thirty two"}
+{"written": "~L533", "spoken": "five hundred and thirty three"}
+{"written": "~L534", "spoken": "five hundred and thirty four"}
+{"written": "~L535", "spoken": "five hundred and thirty five"}
+{"written": "~L536", "spoken": "five hundred and thirty six"}
+{"written": "~L537", "spoken": "five hundred and thirty seven"}
+{"written": "~L538", "spoken": "five hundred and thirty eight"}
+{"written": "~L539", "spoken": "five hundred and thirty nine"}
+{"written": "~L540", "spoken": "five hundred and forty"}
+{"written": "~L541", "spoken": "five hundred and forty one"}
+{"written": "~L542", "spoken": "five hundred and forty two"}
+{"written": "~L543", "spoken": "five hundred and forty three"}
+{"written": "~L544", "spoken": "five hundred and forty four"}
+{"written": "~L545", "spoken": "five hundred and forty five"}
+{"written": "~L546", "spoken": "five hundred and forty six"}
+{"written": "~L547", "spoken": "five hundred and forty seven"}
+{"written": "~L548", "spoken": "five hundred and forty eight"}
+{"written": "~L549", "spoken": "five hundred and forty nine"}
+{"written": "~L550", "spoken": "five hundred and fifty"}
+{"written": "~L551", "spoken": "five hundred and fifty one"}
+{"written": "~L552", "spoken": "five hundred and fifty two"}
+{"written": "~L553", "spoken": "five hundred and fifty three"}
+{"written": "~L554", "spoken": "five hundred and fifty four"}
+{"written": "~L555", "spoken": "five hundred and fifty five"}
+{"written": "~L556", "spoken": "five hundred and fifty six"}
+{"written": "~L557", "spoken": "five hundred and fifty seven"}
+{"written": "~L558", "spoken": "five hundred and fifty eight"}
+{"written": "~L559", "spoken": "five hundred and fifty nine"}
+{"written": "~L560", "spoken": "five hundred and sixty"}
+{"written": "~L561", "spoken": "five hundred and sixty one"}
+{"written": "~L562", "spoken": "five hundred and sixty two"}
+{"written": "~L563", "spoken": "five hundred and sixty three"}
+{"written": "~L564", "spoken": "five hundred and sixty four"}
+{"written": "~L565", "spoken": "five hundred and sixty five"}
+{"written": "~L566", "spoken": "five hundred and sixty six"}
+{"written": "~L567", "spoken": "five hundred and sixty seven"}
+{"written": "~L568", "spoken": "five hundred and sixty eight"}
+{"written": "~L569", "spoken": "five hundred and sixty nine"}
+{"written": "~L570", "spoken": "five hundred and seventy"}
+{"written": "~L571", "spoken": "five hundred and seventy one"}
+{"written": "~L572", "spoken": "five hundred and seventy two"}
+{"written": "~L573", "spoken": "five hundred and seventy three"}
+{"written": "~L574", "spoken": "five hundred and seventy four"}
+{"written": "~L575", "spoken": "five hundred and seventy five"}
+{"written": "~L576", "spoken": "five hundred and seventy six"}
+{"written": "~L577", "spoken": "five hundred and seventy seven"}
+{"written": "~L578", "spoken": "five hundred and seventy eight"}
+{"written": "~L579", "spoken": "five hundred and seventy nine"}
+{"written": "~L580", "spoken": "five hundred and eighty"}
+{"written": "~L581", "spoken": "five hundred and eighty one"}
+{"written": "~L582", "spoken": "five hundred and eighty two"}
+{"written": "~L583", "spoken": "five hundred and eighty three"}
+{"written": "~L584", "spoken": "five hundred and eighty four"}
+{"written": "~L585", "spoken": "five hundred and eighty five"}
+{"written": "~L586", "spoken": "five hundred and eighty six"}
+{"written": "~L587", "spoken": "five hundred and eighty seven"}
+{"written": "~L588", "spoken": "five hundred and eighty eight"}
+{"written": "~L589", "spoken": "five hundred and eighty nine"}
+{"written": "~L590", "spoken": "five hundred and ninety"}
+{"written": "~L591", "spoken": "five hundred and ninety one"}
+{"written": "~L592", "spoken": "five hundred and ninety two"}
+{"written": "~L593", "spoken": "five hundred and ninety three"}
+{"written": "~L594", "spoken": "five hundred and ninety four"}
+{"written": "~L595", "spoken": "five hundred and ninety five"}
+{"written": "~L596", "spoken": "five hundred and ninety six"}
+{"written": "~L597", "spoken": "five hundred and ninety seven"}
+{"written": "~L598", "spoken": "five hundred and ninety eight"}
+{"written": "~L599", "spoken": "five hundred and ninety nine"}
+{"written": "~L600", "spoken": "six hundred"}
+{"written": "~L601", "spoken": "six hundred and one"}
+{"written": "~L602", "spoken": "six hundred and two"}
+{"written": "~L603", "spoken": "six hundred and three"}
+{"written": "~L604", "spoken": "six hundred and four"}
+{"written": "~L605", "spoken": "six hundred and five"}
+{"written": "~L606", "spoken": "six hundred and six"}
+{"written": "~L607", "spoken": "six hundred and seven"}
+{"written": "~L608", "spoken": "six hundred and eight"}
+{"written": "~L609", "spoken": "six hundred and nine"}
+{"written": "~L610", "spoken": "six hundred and ten"}
+{"written": "~L611", "spoken": "six hundred and eleven"}
+{"written": "~L612", "spoken": "six hundred and twelve"}
+{"written": "~L613", "spoken": "six hundred and thirteen"}
+{"written": "~L614", "spoken": "six hundred and fourteen"}
+{"written": "~L615", "spoken": "six hundred and fifteen"}
+{"written": "~L616", "spoken": "six hundred and sixteen"}
+{"written": "~L617", "spoken": "six hundred and seventeen"}
+{"written": "~L618", "spoken": "six hundred and eighteen"}
+{"written": "~L619", "spoken": "six hundred and nineteen"}
+{"written": "~L620", "spoken": "six hundred and twenty"}
+{"written": "~L621", "spoken": "six hundred and twenty one"}
+{"written": "~L622", "spoken": "six hundred and twenty two"}
+{"written": "~L623", "spoken": "six hundred and twenty three"}
+{"written": "~L624", "spoken": "six hundred and twenty four"}
+{"written": "~L625", "spoken": "six hundred and twenty five"}
+{"written": "~L626", "spoken": "six hundred and twenty six"}
+{"written": "~L627", "spoken": "six hundred and twenty seven"}
+{"written": "~L628", "spoken": "six hundred and twenty eight"}
+{"written": "~L629", "spoken": "six hundred and twenty nine"}
+{"written": "~L630", "spoken": "six hundred and thirty"}
+{"written": "~L631", "spoken": "six hundred and thirty one"}
+{"written": "~L632", "spoken": "six hundred and thirty two"}
+{"written": "~L633", "spoken": "six hundred and thirty three"}
+{"written": "~L634", "spoken": "six hundred and thirty four"}
+{"written": "~L635", "spoken": "six hundred and thirty five"}
+{"written": "~L636", "spoken": "six hundred and thirty six"}
+{"written": "~L637", "spoken": "six hundred and thirty seven"}
+{"written": "~L638", "spoken": "six hundred and thirty eight"}
+{"written": "~L639", "spoken": "six hundred and thirty nine"}
+{"written": "~L640", "spoken": "six hundred and forty"}
+{"written": "~L641", "spoken": "six hundred and forty one"}
+{"written": "~L642", "spoken": "six hundred and forty two"}
+{"written": "~L643", "spoken": "six hundred and forty three"}
+{"written": "~L644", "spoken": "six hundred and forty four"}
+{"written": "~L645", "spoken": "six hundred and forty five"}
+{"written": "~L646", "spoken": "six hundred and forty six"}
+{"written": "~L647", "spoken": "six hundred and forty seven"}
+{"written": "~L648", "spoken": "six hundred and forty eight"}
+{"written": "~L649", "spoken": "six hundred and forty nine"}
+{"written": "~L650", "spoken": "six hundred and fifty"}
+{"written": "~L651", "spoken": "six hundred and fifty one"}
+{"written": "~L652", "spoken": "six hundred and fifty two"}
+{"written": "~L653", "spoken": "six hundred and fifty three"}
+{"written": "~L654", "spoken": "six hundred and fifty four"}
+{"written": "~L655", "spoken": "six hundred and fifty five"}
+{"written": "~L656", "spoken": "six hundred and fifty six"}
+{"written": "~L657", "spoken": "six hundred and fifty seven"}
+{"written": "~L658", "spoken": "six hundred and fifty eight"}
+{"written": "~L659", "spoken": "six hundred and fifty nine"}
+{"written": "~L660", "spoken": "six hundred and sixty"}
+{"written": "~L661", "spoken": "six hundred and sixty one"}
+{"written": "~L662", "spoken": "six hundred and sixty two"}
+{"written": "~L663", "spoken": "six hundred and sixty three"}
+{"written": "~L664", "spoken": "six hundred and sixty four"}
+{"written": "~L665", "spoken": "six hundred and sixty five"}
+{"written": "~L666", "spoken": "six hundred and sixty six"}
+{"written": "~L667", "spoken": "six hundred and sixty seven"}
+{"written": "~L668", "spoken": "six hundred and sixty eight"}
+{"written": "~L669", "spoken": "six hundred and sixty nine"}
+{"written": "~L670", "spoken": "six hundred and seventy"}
+{"written": "~L671", "spoken": "six hundred and seventy one"}
+{"written": "~L672", "spoken": "six hundred and seventy two"}
+{"written": "~L673", "spoken": "six hundred and seventy three"}
+{"written": "~L674", "spoken": "six hundred and seventy four"}
+{"written": "~L675", "spoken": "six hundred and seventy five"}
+{"written": "~L676", "spoken": "six hundred and seventy six"}
+{"written": "~L677", "spoken": "six hundred and seventy seven"}
+{"written": "~L678", "spoken": "six hundred and seventy eight"}
+{"written": "~L679", "spoken": "six hundred and seventy nine"}
+{"written": "~L680", "spoken": "six hundred and eighty"}
+{"written": "~L681", "spoken": "six hundred and eighty one"}
+{"written": "~L682", "spoken": "six hundred and eighty two"}
+{"written": "~L683", "spoken": "six hundred and eighty three"}
+{"written": "~L684", "spoken": "six hundred and eighty four"}
+{"written": "~L685", "spoken": "six hundred and eighty five"}
+{"written": "~L686", "spoken": "six hundred and eighty six"}
+{"written": "~L687", "spoken": "six hundred and eighty seven"}
+{"written": "~L688", "spoken": "six hundred and eighty eight"}
+{"written": "~L689", "spoken": "six hundred and eighty nine"}
+{"written": "~L690", "spoken": "six hundred and ninety"}
+{"written": "~L691", "spoken": "six hundred and ninety one"}
+{"written": "~L692", "spoken": "six hundred and ninety two"}
+{"written": "~L693", "spoken": "six hundred and ninety three"}
+{"written": "~L694", "spoken": "six hundred and ninety four"}
+{"written": "~L695", "spoken": "six hundred and ninety five"}
+{"written": "~L696", "spoken": "six hundred and ninety six"}
+{"written": "~L697", "spoken": "six hundred and ninety seven"}
+{"written": "~L698", "spoken": "six hundred and ninety eight"}
+{"written": "~L699", "spoken": "six hundred and ninety nine"}
+{"written": "~L700", "spoken": "seven hundred"}
+{"written": "~L701", "spoken": "seven hundred and one"}
+{"written": "~L702", "spoken": "seven hundred and two"}
+{"written": "~L703", "spoken": "seven hundred and three"}
+{"written": "~L704", "spoken": "seven hundred and four"}
+{"written": "~L705", "spoken": "seven hundred and five"}
+{"written": "~L706", "spoken": "seven hundred and six"}
+{"written": "~L707", "spoken": "seven hundred and seven"}
+{"written": "~L708", "spoken": "seven hundred and eight"}
+{"written": "~L709", "spoken": "seven hundred and nine"}
+{"written": "~L710", "spoken": "seven hundred and ten"}
+{"written": "~L711", "spoken": "seven hundred and eleven"}
+{"written": "~L712", "spoken": "seven hundred and twelve"}
+{"written": "~L713", "spoken": "seven hundred and thirteen"}
+{"written": "~L714", "spoken": "seven hundred and fourteen"}
+{"written": "~L715", "spoken": "seven hundred and fifteen"}
+{"written": "~L716", "spoken": "seven hundred and sixteen"}
+{"written": "~L717", "spoken": "seven hundred and seventeen"}
+{"written": "~L718", "spoken": "seven hundred and eighteen"}
+{"written": "~L719", "spoken": "seven hundred and nineteen"}
+{"written": "~L720", "spoken": "seven hundred and twenty"}
+{"written": "~L721", "spoken": "seven hundred and twenty one"}
+{"written": "~L722", "spoken": "seven hundred and twenty two"}
+{"written": "~L723", "spoken": "seven hundred and twenty three"}
+{"written": "~L724", "spoken": "seven hundred and twenty four"}
+{"written": "~L725", "spoken": "seven hundred and twenty five"}
+{"written": "~L726", "spoken": "seven hundred and twenty six"}
+{"written": "~L727", "spoken": "seven hundred and twenty seven"}
+{"written": "~L728", "spoken": "seven hundred and twenty eight"}
+{"written": "~L729", "spoken": "seven hundred and twenty nine"}
+{"written": "~L730", "spoken": "seven hundred and thirty"}
+{"written": "~L731", "spoken": "seven hundred and thirty one"}
+{"written": "~L732", "spoken": "seven hundred and thirty two"}
+{"written": "~L733", "spoken": "seven hundred and thirty three"}
+{"written": "~L734", "spoken": "seven hundred and thirty four"}
+{"written": "~L735", "spoken": "seven hundred and thirty five"}
+{"written": "~L736", "spoken": "seven hundred and thirty six"}
+{"written": "~L737", "spoken": "seven hundred and thirty seven"}
+{"written": "~L738", "spoken": "seven hundred and thirty eight"}
+{"written": "~L739", "spoken": "seven hundred and thirty nine"}
+{"written": "~L740", "spoken": "seven hundred and forty"}
+{"written": "~L741", "spoken": "seven hundred and forty one"}
+{"written": "~L742", "spoken": "seven hundred and forty two"}
+{"written": "~L743", "spoken": "seven hundred and forty three"}
+{"written": "~L744", "spoken": "seven hundred and forty four"}
+{"written": "~L745", "spoken": "seven hundred and forty five"}
+{"written": "~L746", "spoken": "seven hundred and forty six"}
+{"written": "~L747", "spoken": "seven hundred and forty seven"}
+{"written": "~L748", "spoken": "seven hundred and forty eight"}
+{"written": "~L749", "spoken": "seven hundred and forty nine"}
+{"written": "~L750", "spoken": "seven hundred and fifty"}
+{"written": "~L751", "spoken": "seven hundred and fifty one"}
+{"written": "~L752", "spoken": "seven hundred and fifty two"}
+{"written": "~L753", "spoken": "seven hundred and fifty three"}
+{"written": "~L754", "spoken": "seven hundred and fifty four"}
+{"written": "~L755", "spoken": "seven hundred and fifty five"}
+{"written": "~L756", "spoken": "seven hundred and fifty six"}
+{"written": "~L757", "spoken": "seven hundred and fifty seven"}
+{"written": "~L758", "spoken": "seven hundred and fifty eight"}
+{"written": "~L759", "spoken": "seven hundred and fifty nine"}
+{"written": "~L760", "spoken": "seven hundred and sixty"}
+{"written": "~L761", "spoken": "seven hundred and sixty one"}
+{"written": "~L762", "spoken": "seven hundred and sixty two"}
+{"written": "~L763", "spoken": "seven hundred and sixty three"}
+{"written": "~L764", "spoken": "seven hundred and sixty four"}
+{"written": "~L765", "spoken": "seven hundred and sixty five"}
+{"written": "~L766", "spoken": "seven hundred and sixty six"}
+{"written": "~L767", "spoken": "seven hundred and sixty seven"}
+{"written": "~L768", "spoken": "seven hundred and sixty eight"}
+{"written": "~L769", "spoken": "seven hundred and sixty nine"}
+{"written": "~L770", "spoken": "seven hundred and seventy"}
+{"written": "~L771", "spoken": "seven hundred and seventy one"}
+{"written": "~L772", "spoken": "seven hundred and seventy two"}
+{"written": "~L773", "spoken": "seven hundred and seventy three"}
+{"written": "~L774", "spoken": "seven hundred and seventy four"}
+{"written": "~L775", "spoken": "seven hundred and seventy five"}
+{"written": "~L776", "spoken": "seven hundred and seventy six"}
+{"written": "~L777", "spoken": "seven hundred and seventy seven"}
+{"written": "~L778", "spoken": "seven hundred and seventy eight"}
+{"written": "~L779", "spoken": "seven hundred and seventy nine"}
+{"written": "~L780", "spoken": "seven hundred and eighty"}
+{"written": "~L781", "spoken": "seven hundred and eighty one"}
+{"written": "~L782", "spoken": "seven hundred and eighty two"}
+{"written": "~L783", "spoken": "seven hundred and eighty three"}
+{"written": "~L784", "spoken": "seven hundred and eighty four"}
+{"written": "~L785", "spoken": "seven hundred and eighty five"}
+{"written": "~L786", "spoken": "seven hundred and eighty six"}
+{"written": "~L787", "spoken": "seven hundred and eighty seven"}
+{"written": "~L788", "spoken": "seven hundred and eighty eight"}
+{"written": "~L789", "spoken": "seven hundred and eighty nine"}
+{"written": "~L790", "spoken": "seven hundred and ninety"}
+{"written": "~L791", "spoken": "seven hundred and ninety one"}
+{"written": "~L792", "spoken": "seven hundred and ninety two"}
+{"written": "~L793", "spoken": "seven hundred and ninety three"}
+{"written": "~L794", "spoken": "seven hundred and ninety four"}
+{"written": "~L795", "spoken": "seven hundred and ninety five"}
+{"written": "~L796", "spoken": "seven hundred and ninety six"}
+{"written": "~L797", "spoken": "seven hundred and ninety seven"}
+{"written": "~L798", "spoken": "seven hundred and ninety eight"}
+{"written": "~L799", "spoken": "seven hundred and ninety nine"}
+{"written": "~L800", "spoken": "eight hundred"}
+{"written": "~L801", "spoken": "eight hundred and one"}
+{"written": "~L802", "spoken": "eight hundred and two"}
+{"written": "~L803", "spoken": "eight hundred and three"}
+{"written": "~L804", "spoken": "eight hundred and four"}
+{"written": "~L805", "spoken": "eight hundred and five"}
+{"written": "~L806", "spoken": "eight hundred and six"}
+{"written": "~L807", "spoken": "eight hundred and seven"}
+{"written": "~L808", "spoken": "eight hundred and eight"}
+{"written": "~L809", "spoken": "eight hundred and nine"}
+{"written": "~L810", "spoken": "eight hundred and ten"}
+{"written": "~L811", "spoken": "eight hundred and eleven"}
+{"written": "~L812", "spoken": "eight hundred and twelve"}
+{"written": "~L813", "spoken": "eight hundred and thirteen"}
+{"written": "~L814", "spoken": "eight hundred and fourteen"}
+{"written": "~L815", "spoken": "eight hundred and fifteen"}
+{"written": "~L816", "spoken": "eight hundred and sixteen"}
+{"written": "~L817", "spoken": "eight hundred and seventeen"}
+{"written": "~L818", "spoken": "eight hundred and eighteen"}
+{"written": "~L819", "spoken": "eight hundred and nineteen"}
+{"written": "~L820", "spoken": "eight hundred and twenty"}
+{"written": "~L821", "spoken": "eight hundred and twenty one"}
+{"written": "~L822", "spoken": "eight hundred and twenty two"}
+{"written": "~L823", "spoken": "eight hundred and twenty three"}
+{"written": "~L824", "spoken": "eight hundred and twenty four"}
+{"written": "~L825", "spoken": "eight hundred and twenty five"}
+{"written": "~L826", "spoken": "eight hundred and twenty six"}
+{"written": "~L827", "spoken": "eight hundred and twenty seven"}
+{"written": "~L828", "spoken": "eight hundred and twenty eight"}
+{"written": "~L829", "spoken": "eight hundred and twenty nine"}
+{"written": "~L830", "spoken": "eight hundred and thirty"}
+{"written": "~L831", "spoken": "eight hundred and thirty one"}
+{"written": "~L832", "spoken": "eight hundred and thirty two"}
+{"written": "~L833", "spoken": "eight hundred and thirty three"}
+{"written": "~L834", "spoken": "eight hundred and thirty four"}
+{"written": "~L835", "spoken": "eight hundred and thirty five"}
+{"written": "~L836", "spoken": "eight hundred and thirty six"}
+{"written": "~L837", "spoken": "eight hundred and thirty seven"}
+{"written": "~L838", "spoken": "eight hundred and thirty eight"}
+{"written": "~L839", "spoken": "eight hundred and thirty nine"}
+{"written": "~L840", "spoken": "eight hundred and forty"}
+{"written": "~L841", "spoken": "eight hundred and forty one"}
+{"written": "~L842", "spoken": "eight hundred and forty two"}
+{"written": "~L843", "spoken": "eight hundred and forty three"}
+{"written": "~L844", "spoken": "eight hundred and forty four"}
+{"written": "~L845", "spoken": "eight hundred and forty five"}
+{"written": "~L846", "spoken": "eight hundred and forty six"}
+{"written": "~L847", "spoken": "eight hundred and forty seven"}
+{"written": "~L848", "spoken": "eight hundred and forty eight"}
+{"written": "~L849", "spoken": "eight hundred and forty nine"}
+{"written": "~L850", "spoken": "eight hundred and fifty"}
+{"written": "~L851", "spoken": "eight hundred and fifty one"}
+{"written": "~L852", "spoken": "eight hundred and fifty two"}
+{"written": "~L853", "spoken": "eight hundred and fifty three"}
+{"written": "~L854", "spoken": "eight hundred and fifty four"}
+{"written": "~L855", "spoken": "eight hundred and fifty five"}
+{"written": "~L856", "spoken": "eight hundred and fifty six"}
+{"written": "~L857", "spoken": "eight hundred and fifty seven"}
+{"written": "~L858", "spoken": "eight hundred and fifty eight"}
+{"written": "~L859", "spoken": "eight hundred and fifty nine"}
+{"written": "~L860", "spoken": "eight hundred and sixty"}
+{"written": "~L861", "spoken": "eight hundred and sixty one"}
+{"written": "~L862", "spoken": "eight hundred and sixty two"}
+{"written": "~L863", "spoken": "eight hundred and sixty three"}
+{"written": "~L864", "spoken": "eight hundred and sixty four"}
+{"written": "~L865", "spoken": "eight hundred and sixty five"}
+{"written": "~L866", "spoken": "eight hundred and sixty six"}
+{"written": "~L867", "spoken": "eight hundred and sixty seven"}
+{"written": "~L868", "spoken": "eight hundred and sixty eight"}
+{"written": "~L869", "spoken": "eight hundred and sixty nine"}
+{"written": "~L870", "spoken": "eight hundred and seventy"}
+{"written": "~L871", "spoken": "eight hundred and seventy one"}
+{"written": "~L872", "spoken": "eight hundred and seventy two"}
+{"written": "~L873", "spoken": "eight hundred and seventy three"}
+{"written": "~L874", "spoken": "eight hundred and seventy four"}
+{"written": "~L875", "spoken": "eight hundred and seventy five"}
+{"written": "~L876", "spoken": "eight hundred and seventy six"}
+{"written": "~L877", "spoken": "eight hundred and seventy seven"}
+{"written": "~L878", "spoken": "eight hundred and seventy eight"}
+{"written": "~L879", "spoken": "eight hundred and seventy nine"}
+{"written": "~L880", "spoken": "eight hundred and eighty"}
+{"written": "~L881", "spoken": "eight hundred and eighty one"}
+{"written": "~L882", "spoken": "eight hundred and eighty two"}
+{"written": "~L883", "spoken": "eight hundred and eighty three"}
+{"written": "~L884", "spoken": "eight hundred and eighty four"}
+{"written": "~L885", "spoken": "eight hundred and eighty five"}
+{"written": "~L886", "spoken": "eight hundred and eighty six"}
+{"written": "~L887", "spoken": "eight hundred and eighty seven"}
+{"written": "~L888", "spoken": "eight hundred and eighty eight"}
+{"written": "~L889", "spoken": "eight hundred and eighty nine"}
+{"written": "~L890", "spoken": "eight hundred and ninety"}
+{"written": "~L891", "spoken": "eight hundred and ninety one"}
+{"written": "~L892", "spoken": "eight hundred and ninety two"}
+{"written": "~L893", "spoken": "eight hundred and ninety three"}
+{"written": "~L894", "spoken": "eight hundred and ninety four"}
+{"written": "~L895", "spoken": "eight hundred and ninety five"}
+{"written": "~L896", "spoken": "eight hundred and ninety six"}
+{"written": "~L897", "spoken": "eight hundred and ninety seven"}
+{"written": "~L898", "spoken": "eight hundred and ninety eight"}
+{"written": "~L899", "spoken": "eight hundred and ninety nine"}
+{"written": "~L900", "spoken": "nine hundred"}
+{"written": "~L901", "spoken": "nine hundred and one"}
+{"written": "~L902", "spoken": "nine hundred and two"}
+{"written": "~L903", "spoken": "nine hundred and three"}
+{"written": "~L904", "spoken": "nine hundred and four"}
+{"written": "~L905", "spoken": "nine hundred and five"}
+{"written": "~L906", "spoken": "nine hundred and six"}
+{"written": "~L907", "spoken": "nine hundred and seven"}
+{"written": "~L908", "spoken": "nine hundred and eight"}
+{"written": "~L909", "spoken": "nine hundred and nine"}
+{"written": "~L910", "spoken": "nine hundred and ten"}
+{"written": "~L911", "spoken": "nine hundred and eleven"}
+{"written": "~L912", "spoken": "nine hundred and twelve"}
+{"written": "~L913", "spoken": "nine hundred and thirteen"}
+{"written": "~L914", "spoken": "nine hundred and fourteen"}
+{"written": "~L915", "spoken": "nine hundred and fifteen"}
+{"written": "~L916", "spoken": "nine hundred and sixteen"}
+{"written": "~L917", "spoken": "nine hundred and seventeen"}
+{"written": "~L918", "spoken": "nine hundred and eighteen"}
+{"written": "~L919", "spoken": "nine hundred and nineteen"}
+{"written": "~L920", "spoken": "nine hundred and twenty"}
+{"written": "~L921", "spoken": "nine hundred and twenty one"}
+{"written": "~L922", "spoken": "nine hundred and twenty two"}
+{"written": "~L923", "spoken": "nine hundred and twenty three"}
+{"written": "~L924", "spoken": "nine hundred and twenty four"}
+{"written": "~L925", "spoken": "nine hundred and twenty five"}
+{"written": "~L926", "spoken": "nine hundred and twenty six"}
+{"written": "~L927", "spoken": "nine hundred and twenty seven"}
+{"written": "~L928", "spoken": "nine hundred and twenty eight"}
+{"written": "~L929", "spoken": "nine hundred and twenty nine"}
+{"written": "~L930", "spoken": "nine hundred and thirty"}
+{"written": "~L931", "spoken": "nine hundred and thirty one"}
+{"written": "~L932", "spoken": "nine hundred and thirty two"}
+{"written": "~L933", "spoken": "nine hundred and thirty three"}
+{"written": "~L934", "spoken": "nine hundred and thirty four"}
+{"written": "~L935", "spoken": "nine hundred and thirty five"}
+{"written": "~L936", "spoken": "nine hundred and thirty six"}
+{"written": "~L937", "spoken": "nine hundred and thirty seven"}
+{"written": "~L938", "spoken": "nine hundred and thirty eight"}
+{"written": "~L939", "spoken": "nine hundred and thirty nine"}
+{"written": "~L940", "spoken": "nine hundred and forty"}
+{"written": "~L941", "spoken": "nine hundred and forty one"}
+{"written": "~L942", "spoken": "nine hundred and forty two"}
+{"written": "~L943", "spoken": "nine hundred and forty three"}
+{"written": "~L944", "spoken": "nine hundred and forty four"}
+{"written": "~L945", "spoken": "nine hundred and forty five"}
+{"written": "~L946", "spoken": "nine hundred and forty six"}
+{"written": "~L947", "spoken": "nine hundred and forty seven"}
+{"written": "~L948", "spoken": "nine hundred and forty eight"}
+{"written": "~L949", "spoken": "nine hundred and forty nine"}
+{"written": "~L950", "spoken": "nine hundred and fifty"}
+{"written": "~L951", "spoken": "nine hundred and fifty one"}
+{"written": "~L952", "spoken": "nine hundred and fifty two"}
+{"written": "~L953", "spoken": "nine hundred and fifty three"}
+{"written": "~L954", "spoken": "nine hundred and fifty four"}
+{"written": "~L955", "spoken": "nine hundred and fifty five"}
+{"written": "~L956", "spoken": "nine hundred and fifty six"}
+{"written": "~L957", "spoken": "nine hundred and fifty seven"}
+{"written": "~L958", "spoken": "nine hundred and fifty eight"}
+{"written": "~L959", "spoken": "nine hundred and fifty nine"}
+{"written": "~L960", "spoken": "nine hundred and sixty"}
+{"written": "~L961", "spoken": "nine hundred and sixty one"}
+{"written": "~L962", "spoken": "nine hundred and sixty two"}
+{"written": "~L963", "spoken": "nine hundred and sixty three"}
+{"written": "~L964", "spoken": "nine hundred and sixty four"}
+{"written": "~L965", "spoken": "nine hundred and sixty five"}
+{"written": "~L966", "spoken": "nine hundred and sixty six"}
+{"written": "~L967", "spoken": "nine hundred and sixty seven"}
+{"written": "~L968", "spoken": "nine hundred and sixty eight"}
+{"written": "~L969", "spoken": "nine hundred and sixty nine"}
+{"written": "~L970", "spoken": "nine hundred and seventy"}
+{"written": "~L971", "spoken": "nine hundred and seventy one"}
+{"written": "~L972", "spoken": "nine hundred and seventy two"}
+{"written": "~L973", "spoken": "nine hundred and seventy three"}
+{"written": "~L974", "spoken": "nine hundred and seventy four"}
+{"written": "~L975", "spoken": "nine hundred and seventy five"}
+{"written": "~L976", "spoken": "nine hundred and seventy six"}
+{"written": "~L977", "spoken": "nine hundred and seventy seven"}
+{"written": "~L978", "spoken": "nine hundred and seventy eight"}
+{"written": "~L979", "spoken": "nine hundred and seventy nine"}
+{"written": "~L980", "spoken": "nine hundred and eighty"}
+{"written": "~L981", "spoken": "nine hundred and eighty one"}
+{"written": "~L982", "spoken": "nine hundred and eighty two"}
+{"written": "~L983", "spoken": "nine hundred and eighty three"}
+{"written": "~L984", "spoken": "nine hundred and eighty four"}
+{"written": "~L985", "spoken": "nine hundred and eighty five"}
+{"written": "~L986", "spoken": "nine hundred and eighty six"}
+{"written": "~L987", "spoken": "nine hundred and eighty seven"}
+{"written": "~L988", "spoken": "nine hundred and eighty eight"}
+{"written": "~L989", "spoken": "nine hundred and eighty nine"}
+{"written": "~L990", "spoken": "nine hundred and ninety"}
+{"written": "~L991", "spoken": "nine hundred and ninety one"}
+{"written": "~L992", "spoken": "nine hundred and ninety two"}
+{"written": "~L993", "spoken": "nine hundred and ninety three"}
+{"written": "~L994", "spoken": "nine hundred and ninety four"}
+{"written": "~L995", "spoken": "nine hundred and ninety five"}
+{"written": "~L996", "spoken": "nine hundred and ninety six"}
+{"written": "~L997", "spoken": "nine hundred and ninety seven"}
+{"written": "~L998", "spoken": "nine hundred and ninety eight"}
+{"written": "~L999", "spoken": "nine hundred and ninety nine"}
+{"written": "~k1", "spoken": "one thousand"}
+{"written": "~K1", "spoken": "one thousand"}
+{"written": "~k2", "spoken": "two thousand"}
+{"written": "~K2", "spoken": "two thousand"}
+{"written": "~k3", "spoken": "three thousand"}
+{"written": "~K3", "spoken": "three thousand"}
+{"written": "~k4", "spoken": "four thousand"}
+{"written": "~K4", "spoken": "four thousand"}
+{"written": "~k5", "spoken": "five thousand"}
+{"written": "~K5", "spoken": "five thousand"}
+{"written": "~k6", "spoken": "six thousand"}
+{"written": "~K6", "spoken": "six thousand"}
+{"written": "~k7", "spoken": "seven thousand"}
+{"written": "~K7", "spoken": "seven thousand"}
+{"written": "~k8", "spoken": "eight thousand"}
+{"written": "~K8", "spoken": "eight thousand"}
+{"written": "~k9", "spoken": "nine thousand"}
+{"written": "~K9", "spoken": "nine thousand"}
+{"written": "~k10", "spoken": "ten thousand"}
+{"written": "~K10", "spoken": "ten thousand"}
+{"written": "~k11", "spoken": "eleven thousand"}
+{"written": "~K11", "spoken": "eleven thousand"}
+{"written": "~k12", "spoken": "twelve thousand"}
+{"written": "~K12", "spoken": "twelve thousand"}
+{"written": "~k13", "spoken": "thirteen thousand"}
+{"written": "~K13", "spoken": "thirteen thousand"}
+{"written": "~k14", "spoken": "fourteen thousand"}
+{"written": "~K14", "spoken": "fourteen thousand"}
+{"written": "~k15", "spoken": "fifteen thousand"}
+{"written": "~K15", "spoken": "fifteen thousand"}
+{"written": "~k16", "spoken": "sixteen thousand"}
+{"written": "~K16", "spoken": "sixteen thousand"}
+{"written": "~k17", "spoken": "seventeen thousand"}
+{"written": "~K17", "spoken": "seventeen thousand"}
+{"written": "~k18", "spoken": "eighteen thousand"}
+{"written": "~K18", "spoken": "eighteen thousand"}
+{"written": "~k19", "spoken": "nineteen thousand"}
+{"written": "~K19", "spoken": "nineteen thousand"}
+{"written": "~k20", "spoken": "twenty thousand"}
+{"written": "~K20", "spoken": "twenty thousand"}
+{"written": "~k21", "spoken": "twenty one thousand"}
+{"written": "~K21", "spoken": "twenty one thousand"}
+{"written": "~k22", "spoken": "twenty two thousand"}
+{"written": "~K22", "spoken": "twenty two thousand"}
+{"written": "~k23", "spoken": "twenty three thousand"}
+{"written": "~K23", "spoken": "twenty three thousand"}
+{"written": "~k24", "spoken": "twenty four thousand"}
+{"written": "~K24", "spoken": "twenty four thousand"}
+{"written": "~k25", "spoken": "twenty five thousand"}
+{"written": "~K25", "spoken": "twenty five thousand"}
+{"written": "~k26", "spoken": "twenty six thousand"}
+{"written": "~K26", "spoken": "twenty six thousand"}
+{"written": "~k27", "spoken": "twenty seven thousand"}
+{"written": "~K27", "spoken": "twenty seven thousand"}
+{"written": "~k28", "spoken": "twenty eight thousand"}
+{"written": "~K28", "spoken": "twenty eight thousand"}
+{"written": "~k29", "spoken": "twenty nine thousand"}
+{"written": "~K29", "spoken": "twenty nine thousand"}
+{"written": "~k30", "spoken": "thirty thousand"}
+{"written": "~K30", "spoken": "thirty thousand"}
+{"written": "~k31", "spoken": "thirty one thousand"}
+{"written": "~K31", "spoken": "thirty one thousand"}
+{"written": "~k32", "spoken": "thirty two thousand"}
+{"written": "~K32", "spoken": "thirty two thousand"}
+{"written": "~k33", "spoken": "thirty three thousand"}
+{"written": "~K33", "spoken": "thirty three thousand"}
+{"written": "~k34", "spoken": "thirty four thousand"}
+{"written": "~K34", "spoken": "thirty four thousand"}
+{"written": "~k35", "spoken": "thirty five thousand"}
+{"written": "~K35", "spoken": "thirty five thousand"}
+{"written": "~k36", "spoken": "thirty six thousand"}
+{"written": "~K36", "spoken": "thirty six thousand"}
+{"written": "~k37", "spoken": "thirty seven thousand"}
+{"written": "~K37", "spoken": "thirty seven thousand"}
+{"written": "~k38", "spoken": "thirty eight thousand"}
+{"written": "~K38", "spoken": "thirty eight thousand"}
+{"written": "~k39", "spoken": "thirty nine thousand"}
+{"written": "~K39", "spoken": "thirty nine thousand"}
+{"written": "~k40", "spoken": "forty thousand"}
+{"written": "~K40", "spoken": "forty thousand"}
+{"written": "~k41", "spoken": "forty one thousand"}
+{"written": "~K41", "spoken": "forty one thousand"}
+{"written": "~k42", "spoken": "forty two thousand"}
+{"written": "~K42", "spoken": "forty two thousand"}
+{"written": "~k43", "spoken": "forty three thousand"}
+{"written": "~K43", "spoken": "forty three thousand"}
+{"written": "~k44", "spoken": "forty four thousand"}
+{"written": "~K44", "spoken": "forty four thousand"}
+{"written": "~k45", "spoken": "forty five thousand"}
+{"written": "~K45", "spoken": "forty five thousand"}
+{"written": "~k46", "spoken": "forty six thousand"}
+{"written": "~K46", "spoken": "forty six thousand"}
+{"written": "~k47", "spoken": "forty seven thousand"}
+{"written": "~K47", "spoken": "forty seven thousand"}
+{"written": "~k48", "spoken": "forty eight thousand"}
+{"written": "~K48", "spoken": "forty eight thousand"}
+{"written": "~k49", "spoken": "forty nine thousand"}
+{"written": "~K49", "spoken": "forty nine thousand"}
+{"written": "~k50", "spoken": "fifty thousand"}
+{"written": "~K50", "spoken": "fifty thousand"}
+{"written": "~k51", "spoken": "fifty one thousand"}
+{"written": "~K51", "spoken": "fifty one thousand"}
+{"written": "~k52", "spoken": "fifty two thousand"}
+{"written": "~K52", "spoken": "fifty two thousand"}
+{"written": "~k53", "spoken": "fifty three thousand"}
+{"written": "~K53", "spoken": "fifty three thousand"}
+{"written": "~k54", "spoken": "fifty four thousand"}
+{"written": "~K54", "spoken": "fifty four thousand"}
+{"written": "~k55", "spoken": "fifty five thousand"}
+{"written": "~K55", "spoken": "fifty five thousand"}
+{"written": "~k56", "spoken": "fifty six thousand"}
+{"written": "~K56", "spoken": "fifty six thousand"}
+{"written": "~k57", "spoken": "fifty seven thousand"}
+{"written": "~K57", "spoken": "fifty seven thousand"}
+{"written": "~k58", "spoken": "fifty eight thousand"}
+{"written": "~K58", "spoken": "fifty eight thousand"}
+{"written": "~k59", "spoken": "fifty nine thousand"}
+{"written": "~K59", "spoken": "fifty nine thousand"}
+{"written": "~k60", "spoken": "sixty thousand"}
+{"written": "~K60", "spoken": "sixty thousand"}
+{"written": "~k61", "spoken": "sixty one thousand"}
+{"written": "~K61", "spoken": "sixty one thousand"}
+{"written": "~k62", "spoken": "sixty two thousand"}
+{"written": "~K62", "spoken": "sixty two thousand"}
+{"written": "~k63", "spoken": "sixty three thousand"}
+{"written": "~K63", "spoken": "sixty three thousand"}
+{"written": "~k64", "spoken": "sixty four thousand"}
+{"written": "~K64", "spoken": "sixty four thousand"}
+{"written": "~k65", "spoken": "sixty five thousand"}
+{"written": "~K65", "spoken": "sixty five thousand"}
+{"written": "~k66", "spoken": "sixty six thousand"}
+{"written": "~K66", "spoken": "sixty six thousand"}
+{"written": "~k67", "spoken": "sixty seven thousand"}
+{"written": "~K67", "spoken": "sixty seven thousand"}
+{"written": "~k68", "spoken": "sixty eight thousand"}
+{"written": "~K68", "spoken": "sixty eight thousand"}
+{"written": "~k69", "spoken": "sixty nine thousand"}
+{"written": "~K69", "spoken": "sixty nine thousand"}
+{"written": "~k70", "spoken": "seventy thousand"}
+{"written": "~K70", "spoken": "seventy thousand"}
+{"written": "~k71", "spoken": "seventy one thousand"}
+{"written": "~K71", "spoken": "seventy one thousand"}
+{"written": "~k72", "spoken": "seventy two thousand"}
+{"written": "~K72", "spoken": "seventy two thousand"}
+{"written": "~k73", "spoken": "seventy three thousand"}
+{"written": "~K73", "spoken": "seventy three thousand"}
+{"written": "~k74", "spoken": "seventy four thousand"}
+{"written": "~K74", "spoken": "seventy four thousand"}
+{"written": "~k75", "spoken": "seventy five thousand"}
+{"written": "~K75", "spoken": "seventy five thousand"}
+{"written": "~k76", "spoken": "seventy six thousand"}
+{"written": "~K76", "spoken": "seventy six thousand"}
+{"written": "~k77", "spoken": "seventy seven thousand"}
+{"written": "~K77", "spoken": "seventy seven thousand"}
+{"written": "~k78", "spoken": "seventy eight thousand"}
+{"written": "~K78", "spoken": "seventy eight thousand"}
+{"written": "~k79", "spoken": "seventy nine thousand"}
+{"written": "~K79", "spoken": "seventy nine thousand"}
+{"written": "~k80", "spoken": "eighty thousand"}
+{"written": "~K80", "spoken": "eighty thousand"}
+{"written": "~k81", "spoken": "eighty one thousand"}
+{"written": "~K81", "spoken": "eighty one thousand"}
+{"written": "~k82", "spoken": "eighty two thousand"}
+{"written": "~K82", "spoken": "eighty two thousand"}
+{"written": "~k83", "spoken": "eighty three thousand"}
+{"written": "~K83", "spoken": "eighty three thousand"}
+{"written": "~k84", "spoken": "eighty four thousand"}
+{"written": "~K84", "spoken": "eighty four thousand"}
+{"written": "~k85", "spoken": "eighty five thousand"}
+{"written": "~K85", "spoken": "eighty five thousand"}
+{"written": "~k86", "spoken": "eighty six thousand"}
+{"written": "~K86", "spoken": "eighty six thousand"}
+{"written": "~k87", "spoken": "eighty seven thousand"}
+{"written": "~K87", "spoken": "eighty seven thousand"}
+{"written": "~k88", "spoken": "eighty eight thousand"}
+{"written": "~K88", "spoken": "eighty eight thousand"}
+{"written": "~k89", "spoken": "eighty nine thousand"}
+{"written": "~K89", "spoken": "eighty nine thousand"}
+{"written": "~k90", "spoken": "ninety thousand"}
+{"written": "~K90", "spoken": "ninety thousand"}
+{"written": "~k91", "spoken": "ninety one thousand"}
+{"written": "~K91", "spoken": "ninety one thousand"}
+{"written": "~k92", "spoken": "ninety two thousand"}
+{"written": "~K92", "spoken": "ninety two thousand"}
+{"written": "~k93", "spoken": "ninety three thousand"}
+{"written": "~K93", "spoken": "ninety three thousand"}
+{"written": "~k94", "spoken": "ninety four thousand"}
+{"written": "~K94", "spoken": "ninety four thousand"}
+{"written": "~k95", "spoken": "ninety five thousand"}
+{"written": "~K95", "spoken": "ninety five thousand"}
+{"written": "~k96", "spoken": "ninety six thousand"}
+{"written": "~K96", "spoken": "ninety six thousand"}
+{"written": "~k97", "spoken": "ninety seven thousand"}
+{"written": "~K97", "spoken": "ninety seven thousand"}
+{"written": "~k98", "spoken": "ninety eight thousand"}
+{"written": "~K98", "spoken": "ninety eight thousand"}
+{"written": "~k99", "spoken": "ninety nine thousand"}
+{"written": "~K99", "spoken": "ninety nine thousand"}

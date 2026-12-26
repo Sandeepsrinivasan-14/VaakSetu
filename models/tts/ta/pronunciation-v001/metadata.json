@@ -1,0 +1,16 @@
+{
+  "kind": "neural-tamil-pronunciation",
+  "parent": "results/exp/tiny-ta-fleet/pronunciation-demo",
+  "training_corrections": "data/hotel_pronunciation_corrections.jsonl",
+  "training_target_source": "assistant-drafted spoken forms for the Tamil hotel paragraph",
+  "training_steps": 1700,
+  "hotel_fields_exact": "42/42",
+  "acoustic_model": "tts-ta v005",
+  "hotel_roundtrip_cer_base_whisper_before": 0.4443,
+  "hotel_roundtrip_cer_base_whisper_after": 0.3174,
+  "hotel_roundtrip_cer_stt_v007_before": 0.4959,
+  "hotel_roundtrip_cer_stt_v007_after": 0.3185,
+  "fleet_roundtrip_cer_before": 0.385,
+  "fleet_roundtrip_cer_after": 0.385,
+  "caveat": "ASR round-trip CER is an intelligibility proxy. Native Tamil listening review is still needed."
+}

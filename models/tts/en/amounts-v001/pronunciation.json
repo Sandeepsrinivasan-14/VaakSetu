@@ -1,0 +1,8 @@
+{
+  "written": "0123456789KLPRk~",
+  "spoken": " adefghilnoprstuvwxyz",
+  "width": 128,
+  "steps": 3000,
+  "training_pairs": 1200,
+  "pieces_wrong": 0
+}

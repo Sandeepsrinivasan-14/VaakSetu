@@ -1,0 +1,32 @@
+{
+  "written": ",-.0123456789:ABCDEFGHJKLMNPRSTUVWXYZ₹@IOQ^#%+abcdefghiklmnoprstuvxy",
+  "spoken": " அஆஇஈஎஏஐஒகசஜடணதநனபமயரறலளழவஸஹாிீுூெேைொோ்ஓஃஙஷ",
+  "width": 96,
+  "steps": 500,
+  "training_pairs": 3892,
+  "seed": 42,
+  "learning_rate": 0.003,
+  "batch_size": 64,
+  "loss": [
+    {
+      "step": 100,
+      "loss": 0.0008533213986083865
+    },
+    {
+      "step": 200,
+      "loss": 0.0006250320584513247
+    },
+    {
+      "step": 300,
+      "loss": 0.0003264574916101992
+    },
+    {
+      "step": 400,
+      "loss": 0.0002184557233704254
+    },
+    {
+      "step": 500,
+      "loss": 0.00016701810818631202
+    }
+  ]
+}

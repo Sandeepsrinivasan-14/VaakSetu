@@ -1,0 +1,85 @@
+{
+  "base_model": "vasista22/whisper-tamil-medium",
+  "method": "LoRA (decoder)",
+  "lora": {
+    "r": 32,
+    "alpha": 64,
+    "dropout": 0.05,
+    "target_modules": "model\\.decoder\\.layers\\.\\d+\\.((self_attn|encoder_attn)\\.(q_proj|k_proj|v_proj|out_proj)|fc1|fc2)"
+  },
+  "hyperparameters": {
+    "learning_rate": 0.0003,
+    "epochs": 3,
+    "batch_size": 2,
+    "grad_accum": 4,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "seed": 42,
+    "augment": "strong",
+    "replay_ratio": 0.5,
+    "distill_weight": 1.0,
+    "continue_lr_scale": 0.5,
+    "ema_decay": 0.999,
+    "balance_batches": false,
+    "lang_loss_weight": {
+      "ta": 1.4,
+      "hi": 1.0,
+      "en": 1.0
+    }
+  },
+  "trainable_params": 20447232,
+  "total_params": 784305152,
+  "frozen_params": 763857920,
+  "n_corrections": 1231,
+  "n_replay_per_epoch": 80,
+  "effective_lr": 0.00015,
+  "distill_weight": 1.0,
+  "ema_decay": 0.999,
+  "lang_loss_weight": {
+    "ta": 1.4,
+    "hi": 1.0,
+    "en": 1.0
+  },
+  "balance_batches": false,
+  "batches": {
+    "round1": 72,
+    "round2": 72,
+    "import": 1,
+    "round3": 2,
+    "ui": 1,
+    "fleet-train": 128,
+    "real-tamil-train": 96,
+    "hotel-train": 150,
+    "hotel-vary": 405,
+    "real-tamil-train-2": 304
+  },
+  "steps": 492,
+  "loss_per_epoch": [
+    0.1405,
+    0.1011,
+    0.0833
+  ],
+  "train_seconds": 1572.3,
+  "parent_adapter": "results/exp/indic_ta_hotel/adapter",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "parent": "base",
+  "local_base": "C:/Users/sndps/hf_local/whisper-tamil-medium",
+  "languages": [
+    "ta"
+  ],
+  "lineage": "indic_ta_lora -> indic_ta_hotel -> indic_ta_hotel2",
+  "gate": [
+    "general wer -0.523 (tolerance +0.02, bootstrap 5th pct -0.631)",
+    "round1_train wer -0.049 (tolerance +0.02, bootstrap 5th pct -0.086)",
+    "round1_test wer -0.364 (tolerance +0.02, bootstrap 5th pct -0.453)",
+    "round2_train wer -0.018 (tolerance +0.02, bootstrap 5th pct -0.040)",
+    "round2_test wer +0.083 (tolerance +0.02, bootstrap 5th pct -0.123)",
+    "round3_train wer +0.000 (tolerance +0.02, bootstrap 5th pct +0.000)",
+    "round3_test wer +0.000 (tolerance +0.02, bootstrap 5th pct +0.000)",
+    "real_ta wer -0.444 (tolerance +0.03, bootstrap 5th pct -0.480)"
+  ],
+  "promoted": true,
+  "compared_with": "v008"
+}

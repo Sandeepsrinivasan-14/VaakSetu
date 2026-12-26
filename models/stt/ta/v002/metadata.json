@@ -1,0 +1,70 @@
+{
+  "base_model": "vasista22/whisper-tamil-medium",
+  "method": "LoRA (decoder)",
+  "lora": {
+    "r": 32,
+    "alpha": 64,
+    "dropout": 0.05,
+    "target_modules": "model\\.decoder\\.layers\\.\\d+\\.((self_attn|encoder_attn)\\.(q_proj|k_proj|v_proj|out_proj)|fc1|fc2)"
+  },
+  "hyperparameters": {
+    "learning_rate": 0.0003,
+    "epochs": 1,
+    "batch_size": 2,
+    "grad_accum": 4,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "seed": 42,
+    "augment": true,
+    "replay_ratio": 0.5,
+    "distill_weight": 1.0,
+    "continue_lr_scale": 0.5,
+    "ema_decay": 0.999,
+    "balance_batches": false,
+    "lang_loss_weight": {
+      "ta": 1.4,
+      "hi": 1.0,
+      "en": 1.0
+    }
+  },
+  "trainable_params": 20447232,
+  "total_params": 784305152,
+  "frozen_params": 763857920,
+  "n_corrections": 1238,
+  "n_replay_per_epoch": 80,
+  "effective_lr": 0.00015,
+  "distill_weight": 1.0,
+  "ema_decay": 0.999,
+  "lang_loss_weight": {
+    "ta": 1.4,
+    "hi": 1.0,
+    "en": 1.0
+  },
+  "balance_batches": false,
+  "batches": {
+    "round1": 72,
+    "round2": 72,
+    "import": 1,
+    "round3": 2,
+    "ui": 8,
+    "fleet-train": 128,
+    "real-tamil-train": 96,
+    "hotel-train": 150,
+    "hotel-vary": 405,
+    "real-tamil-train-2": 304
+  },
+  "steps": 164,
+  "loss_per_epoch": [
+    0.0571
+  ],
+  "train_seconds": 681.0,
+  "parent_adapter": "C:\\Users\\sndps\\Projects\\VaakSetu\\models\\stt\\ta\\v001\\adapter",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "parent": "v001",
+  "local_base": "C:/Users/sndps/hf_local/whisper-tamil-medium",
+  "languages": [
+    "ta"
+  ]
+}

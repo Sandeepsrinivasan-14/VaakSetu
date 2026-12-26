@@ -1,0 +1,1200 @@
+{"written": "~R", "spoken": "रुपये"}
+{"written": "~P", "spoken": "पैसे"}
+{"written": "~L0", "spoken": "शून्य"}
+{"written": "~L1", "spoken": "एक"}
+{"written": "~L2", "spoken": "दो"}
+{"written": "~L3", "spoken": "तीन"}
+{"written": "~L4", "spoken": "चार"}
+{"written": "~L5", "spoken": "पाँच"}
+{"written": "~L6", "spoken": "छह"}
+{"written": "~L7", "spoken": "सात"}
+{"written": "~L8", "spoken": "आठ"}
+{"written": "~L9", "spoken": "नौ"}
+{"written": "~L10", "spoken": "दस"}
+{"written": "~L11", "spoken": "ग्यारह"}
+{"written": "~L12", "spoken": "बारह"}
+{"written": "~L13", "spoken": "तेरह"}
+{"written": "~L14", "spoken": "चौदह"}
+{"written": "~L15", "spoken": "पंद्रह"}
+{"written": "~L16", "spoken": "सोलह"}
+{"written": "~L17", "spoken": "सत्रह"}
+{"written": "~L18", "spoken": "अठारह"}
+{"written": "~L19", "spoken": "उन्नीस"}
+{"written": "~L20", "spoken": "बीस"}
+{"written": "~L21", "spoken": "इक्कीस"}
+{"written": "~L22", "spoken": "बाईस"}
+{"written": "~L23", "spoken": "तेईस"}
+{"written": "~L24", "spoken": "चौबीस"}
+{"written": "~L25", "spoken": "पच्चीस"}
+{"written": "~L26", "spoken": "छब्बीस"}
+{"written": "~L27", "spoken": "सत्ताईस"}
+{"written": "~L28", "spoken": "अट्ठाईस"}
+{"written": "~L29", "spoken": "उनतीस"}
+{"written": "~L30", "spoken": "तीस"}
+{"written": "~L31", "spoken": "इकतीस"}
+{"written": "~L32", "spoken": "बत्तीस"}
+{"written": "~L33", "spoken": "तैंतीस"}
+{"written": "~L34", "spoken": "चौंतीस"}
+{"written": "~L35", "spoken": "पैंतीस"}
+{"written": "~L36", "spoken": "छत्तीस"}
+{"written": "~L37", "spoken": "सैंतीस"}
+{"written": "~L38", "spoken": "अड़तीस"}
+{"written": "~L39", "spoken": "उनतालीस"}
+{"written": "~L40", "spoken": "चालीस"}
+{"written": "~L41", "spoken": "इकतालीस"}
+{"written": "~L42", "spoken": "बयालीस"}
+{"written": "~L43", "spoken": "तैंतालीस"}
+{"written": "~L44", "spoken": "चवालीस"}
+{"written": "~L45", "spoken": "पैंतालीस"}
+{"written": "~L46", "spoken": "छियालीस"}
+{"written": "~L47", "spoken": "सैंतालीस"}
+{"written": "~L48", "spoken": "अड़तालीस"}
+{"written": "~L49", "spoken": "उनचास"}
+{"written": "~L50", "spoken": "पचास"}
+{"written": "~L51", "spoken": "इक्यावन"}
+{"written": "~L52", "spoken": "बावन"}
+{"written": "~L53", "spoken": "तिरपन"}
+{"written": "~L54", "spoken": "चौवन"}
+{"written": "~L55", "spoken": "पचपन"}
+{"written": "~L56", "spoken": "छप्पन"}
+{"written": "~L57", "spoken": "सत्तावन"}
+{"written": "~L58", "spoken": "अट्ठावन"}
+{"written": "~L59", "spoken": "उनसठ"}
+{"written": "~L60", "spoken": "साठ"}
+{"written": "~L61", "spoken": "इकसठ"}
+{"written": "~L62", "spoken": "बासठ"}
+{"written": "~L63", "spoken": "तिरसठ"}
+{"written": "~L64", "spoken": "चौंसठ"}
+{"written": "~L65", "spoken": "पैंसठ"}
+{"written": "~L66", "spoken": "छियासठ"}
+{"written": "~L67", "spoken": "सड़सठ"}
+{"written": "~L68", "spoken": "अड़सठ"}
+{"written": "~L69", "spoken": "उनहत्तर"}
+{"written": "~L70", "spoken": "सत्तर"}
+{"written": "~L71", "spoken": "इकहत्तर"}
+{"written": "~L72", "spoken": "बहत्तर"}
+{"written": "~L73", "spoken": "तिहत्तर"}
+{"written": "~L74", "spoken": "चौहत्तर"}
+{"written": "~L75", "spoken": "पचहत्तर"}
+{"written": "~L76", "spoken": "छिहत्तर"}
+{"written": "~L77", "spoken": "सतहत्तर"}
+{"written": "~L78", "spoken": "अठहत्तर"}
+{"written": "~L79", "spoken": "उन्यासी"}
+{"written": "~L80", "spoken": "अस्सी"}
+{"written": "~L81", "spoken": "इक्यासी"}
+{"written": "~L82", "spoken": "बयासी"}
+{"written": "~L83", "spoken": "तिरासी"}
+{"written": "~L84", "spoken": "चौरासी"}
+{"written": "~L85", "spoken": "पचासी"}
+{"written": "~L86", "spoken": "छियासी"}
+{"written": "~L87", "spoken": "सत्तासी"}
+{"written": "~L88", "spoken": "अट्ठासी"}
+{"written": "~L89", "spoken": "नवासी"}
+{"written": "~L90", "spoken": "नब्बे"}
+{"written": "~L91", "spoken": "इक्यानवे"}
+{"written": "~L92", "spoken": "बानवे"}
+{"written": "~L93", "spoken": "तिरानवे"}
+{"written": "~L94", "spoken": "चौरानवे"}
+{"written": "~L95", "spoken": "पंचानवे"}
+{"written": "~L96", "spoken": "छियानवे"}
+{"written": "~L97", "spoken": "सत्तानवे"}
+{"written": "~L98", "spoken": "अट्ठानवे"}
+{"written": "~L99", "spoken": "निन्यानवे"}
+{"written": "~L100", "spoken": "एक सौ"}
+{"written": "~L101", "spoken": "एक सौ एक"}
+{"written": "~L102", "spoken": "एक सौ दो"}
+{"written": "~L103", "spoken": "एक सौ तीन"}
+{"written": "~L104", "spoken": "एक सौ चार"}
+{"written": "~L105", "spoken": "एक सौ पाँच"}
+{"written": "~L106", "spoken": "एक सौ छह"}
+{"written": "~L107", "spoken": "एक सौ सात"}
+{"written": "~L108", "spoken": "एक सौ आठ"}
+{"written": "~L109", "spoken": "एक सौ नौ"}
+{"written": "~L110", "spoken": "एक सौ दस"}
+{"written": "~L111", "spoken": "एक सौ ग्यारह"}
+{"written": "~L112", "spoken": "एक सौ बारह"}
+{"written": "~L113", "spoken": "एक सौ तेरह"}
+{"written": "~L114", "spoken": "एक सौ चौदह"}
+{"written": "~L115", "spoken": "एक सौ पंद्रह"}
+{"written": "~L116", "spoken": "एक सौ सोलह"}
+{"written": "~L117", "spoken": "एक सौ सत्रह"}
+{"written": "~L118", "spoken": "एक सौ अठारह"}
+{"written": "~L119", "spoken": "एक सौ उन्नीस"}
+{"written": "~L120", "spoken": "एक सौ बीस"}
+{"written": "~L121", "spoken": "एक सौ इक्कीस"}
+{"written": "~L122", "spoken": "एक सौ बाईस"}
+{"written": "~L123", "spoken": "एक सौ तेईस"}
+{"written": "~L124", "spoken": "एक सौ चौबीस"}
+{"written": "~L125", "spoken": "एक सौ पच्चीस"}
+{"written": "~L126", "spoken": "एक सौ छब्बीस"}
+{"written": "~L127", "spoken": "एक सौ सत्ताईस"}
+{"written": "~L128", "spoken": "एक सौ अट्ठाईस"}
+{"written": "~L129", "spoken": "एक सौ उनतीस"}
+{"written": "~L130", "spoken": "एक सौ तीस"}
+{"written": "~L131", "spoken": "एक सौ इकतीस"}
+{"written": "~L132", "spoken": "एक सौ बत्तीस"}
+{"written": "~L133", "spoken": "एक सौ तैंतीस"}
+{"written": "~L134", "spoken": "एक सौ चौंतीस"}
+{"written": "~L135", "spoken": "एक सौ पैंतीस"}
+{"written": "~L136", "spoken": "एक सौ छत्तीस"}
+{"written": "~L137", "spoken": "एक सौ सैंतीस"}
+{"written": "~L138", "spoken": "एक सौ अड़तीस"}
+{"written": "~L139", "spoken": "एक सौ उनतालीस"}
+{"written": "~L140", "spoken": "एक सौ चालीस"}
+{"written": "~L141", "spoken": "एक सौ इकतालीस"}
+{"written": "~L142", "spoken": "एक सौ बयालीस"}
+{"written": "~L143", "spoken": "एक सौ तैंतालीस"}
+{"written": "~L144", "spoken": "एक सौ चवालीस"}
+{"written": "~L145", "spoken": "एक सौ पैंतालीस"}
+{"written": "~L146", "spoken": "एक सौ छियालीस"}
+{"written": "~L147", "spoken": "एक सौ सैंतालीस"}
+{"written": "~L148", "spoken": "एक सौ अड़तालीस"}
+{"written": "~L149", "spoken": "एक सौ उनचास"}
+{"written": "~L150", "spoken": "एक सौ पचास"}
+{"written": "~L151", "spoken": "एक सौ इक्यावन"}
+{"written": "~L152", "spoken": "एक सौ बावन"}
+{"written": "~L153", "spoken": "एक सौ तिरपन"}
+{"written": "~L154", "spoken": "एक सौ चौवन"}
+{"written": "~L155", "spoken": "एक सौ पचपन"}
+{"written": "~L156", "spoken": "एक सौ छप्पन"}
+{"written": "~L157", "spoken": "एक सौ सत्तावन"}
+{"written": "~L158", "spoken": "एक सौ अट्ठावन"}
+{"written": "~L159", "spoken": "एक सौ उनसठ"}
+{"written": "~L160", "spoken": "एक सौ साठ"}
+{"written": "~L161", "spoken": "एक सौ इकसठ"}
+{"written": "~L162", "spoken": "एक सौ बासठ"}
+{"written": "~L163", "spoken": "एक सौ तिरसठ"}
+{"written": "~L164", "spoken": "एक सौ चौंसठ"}
+{"written": "~L165", "spoken": "एक सौ पैंसठ"}
+{"written": "~L166", "spoken": "एक सौ छियासठ"}
+{"written": "~L167", "spoken": "एक सौ सड़सठ"}
+{"written": "~L168", "spoken": "एक सौ अड़सठ"}
+{"written": "~L169", "spoken": "एक सौ उनहत्तर"}
+{"written": "~L170", "spoken": "एक सौ सत्तर"}
+{"written": "~L171", "spoken": "एक सौ इकहत्तर"}
+{"written": "~L172", "spoken": "एक सौ बहत्तर"}
+{"written": "~L173", "spoken": "एक सौ तिहत्तर"}
+{"written": "~L174", "spoken": "एक सौ चौहत्तर"}
+{"written": "~L175", "spoken": "एक सौ पचहत्तर"}
+{"written": "~L176", "spoken": "एक सौ छिहत्तर"}
+{"written": "~L177", "spoken": "एक सौ सतहत्तर"}
+{"written": "~L178", "spoken": "एक सौ अठहत्तर"}
+{"written": "~L179", "spoken": "एक सौ उन्यासी"}
+{"written": "~L180", "spoken": "एक सौ अस्सी"}
+{"written": "~L181", "spoken": "एक सौ इक्यासी"}
+{"written": "~L182", "spoken": "एक सौ बयासी"}
+{"written": "~L183", "spoken": "एक सौ तिरासी"}
+{"written": "~L184", "spoken": "एक सौ चौरासी"}
+{"written": "~L185", "spoken": "एक सौ पचासी"}
+{"written": "~L186", "spoken": "एक सौ छियासी"}
+{"written": "~L187", "spoken": "एक सौ सत्तासी"}
+{"written": "~L188", "spoken": "एक सौ अट्ठासी"}
+{"written": "~L189", "spoken": "एक सौ नवासी"}
+{"written": "~L190", "spoken": "एक सौ नब्बे"}
+{"written": "~L191", "spoken": "एक सौ इक्यानवे"}
+{"written": "~L192", "spoken": "एक सौ बानवे"}
+{"written": "~L193", "spoken": "एक सौ तिरानवे"}
+{"written": "~L194", "spoken": "एक सौ चौरानवे"}
+{"written": "~L195", "spoken": "एक सौ पंचानवे"}
+{"written": "~L196", "spoken": "एक सौ छियानवे"}
+{"written": "~L197", "spoken": "एक सौ सत्तानवे"}
+{"written": "~L198", "spoken": "एक सौ अट्ठानवे"}
+{"written": "~L199", "spoken": "एक सौ निन्यानवे"}
+{"written": "~L200", "spoken": "दो सौ"}
+{"written": "~L201", "spoken": "दो सौ एक"}
+{"written": "~L202", "spoken": "दो सौ दो"}
+{"written": "~L203", "spoken": "दो सौ तीन"}
+{"written": "~L204", "spoken": "दो सौ चार"}
+{"written": "~L205", "spoken": "दो सौ पाँच"}
+{"written": "~L206", "spoken": "दो सौ छह"}
+{"written": "~L207", "spoken": "दो सौ सात"}
+{"written": "~L208", "spoken": "दो सौ आठ"}
+{"written": "~L209", "spoken": "दो सौ नौ"}
+{"written": "~L210", "spoken": "दो सौ दस"}
+{"written": "~L211", "spoken": "दो सौ ग्यारह"}
+{"written": "~L212", "spoken": "दो सौ बारह"}
+{"written": "~L213", "spoken": "दो सौ तेरह"}
+{"written": "~L214", "spoken": "दो सौ चौदह"}
+{"written": "~L215", "spoken": "दो सौ पंद्रह"}
+{"written": "~L216", "spoken": "दो सौ सोलह"}
+{"written": "~L217", "spoken": "दो सौ सत्रह"}
+{"written": "~L218", "spoken": "दो सौ अठारह"}
+{"written": "~L219", "spoken": "दो सौ उन्नीस"}
+{"written": "~L220", "spoken": "दो सौ बीस"}
+{"written": "~L221", "spoken": "दो सौ इक्कीस"}
+{"written": "~L222", "spoken": "दो सौ बाईस"}
+{"written": "~L223", "spoken": "दो सौ तेईस"}
+{"written": "~L224", "spoken": "दो सौ चौबीस"}
+{"written": "~L225", "spoken": "दो सौ पच्चीस"}
+{"written": "~L226", "spoken": "दो सौ छब्बीस"}
+{"written": "~L227", "spoken": "दो सौ सत्ताईस"}
+{"written": "~L228", "spoken": "दो सौ अट्ठाईस"}
+{"written": "~L229", "spoken": "दो सौ उनतीस"}
+{"written": "~L230", "spoken": "दो सौ तीस"}
+{"written": "~L231", "spoken": "दो सौ इकतीस"}
+{"written": "~L232", "spoken": "दो सौ बत्तीस"}
+{"written": "~L233", "spoken": "दो सौ तैंतीस"}
+{"written": "~L234", "spoken": "दो सौ चौंतीस"}
+{"written": "~L235", "spoken": "दो सौ पैंतीस"}
+{"written": "~L236", "spoken": "दो सौ छत्तीस"}
+{"written": "~L237", "spoken": "दो सौ सैंतीस"}
+{"written": "~L238", "spoken": "दो सौ अड़तीस"}
+{"written": "~L239", "spoken": "दो सौ उनतालीस"}
+{"written": "~L240", "spoken": "दो सौ चालीस"}
+{"written": "~L241", "spoken": "दो सौ इकतालीस"}
+{"written": "~L242", "spoken": "दो सौ बयालीस"}
+{"written": "~L243", "spoken": "दो सौ तैंतालीस"}
+{"written": "~L244", "spoken": "दो सौ चवालीस"}
+{"written": "~L245", "spoken": "दो सौ पैंतालीस"}
+{"written": "~L246", "spoken": "दो सौ छियालीस"}
+{"written": "~L247", "spoken": "दो सौ सैंतालीस"}
+{"written": "~L248", "spoken": "दो सौ अड़तालीस"}
+{"written": "~L249", "spoken": "दो सौ उनचास"}
+{"written": "~L250", "spoken": "दो सौ पचास"}
+{"written": "~L251", "spoken": "दो सौ इक्यावन"}
+{"written": "~L252", "spoken": "दो सौ बावन"}
+{"written": "~L253", "spoken": "दो सौ तिरपन"}
+{"written": "~L254", "spoken": "दो सौ चौवन"}
+{"written": "~L255", "spoken": "दो सौ पचपन"}
+{"written": "~L256", "spoken": "दो सौ छप्पन"}
+{"written": "~L257", "spoken": "दो सौ सत्तावन"}
+{"written": "~L258", "spoken": "दो सौ अट्ठावन"}
+{"written": "~L259", "spoken": "दो सौ उनसठ"}
+{"written": "~L260", "spoken": "दो सौ साठ"}
+{"written": "~L261", "spoken": "दो सौ इकसठ"}
+{"written": "~L262", "spoken": "दो सौ बासठ"}
+{"written": "~L263", "spoken": "दो सौ तिरसठ"}
+{"written": "~L264", "spoken": "दो सौ चौंसठ"}
+{"written": "~L265", "spoken": "दो सौ पैंसठ"}
+{"written": "~L266", "spoken": "दो सौ छियासठ"}
+{"written": "~L267", "spoken": "दो सौ सड़सठ"}
+{"written": "~L268", "spoken": "दो सौ अड़सठ"}
+{"written": "~L269", "spoken": "दो सौ उनहत्तर"}
+{"written": "~L270", "spoken": "दो सौ सत्तर"}
+{"written": "~L271", "spoken": "दो सौ इकहत्तर"}
+{"written": "~L272", "spoken": "दो सौ बहत्तर"}
+{"written": "~L273", "spoken": "दो सौ तिहत्तर"}
+{"written": "~L274", "spoken": "दो सौ चौहत्तर"}
+{"written": "~L275", "spoken": "दो सौ पचहत्तर"}
+{"written": "~L276", "spoken": "दो सौ छिहत्तर"}
+{"written": "~L277", "spoken": "दो सौ सतहत्तर"}
+{"written": "~L278", "spoken": "दो सौ अठहत्तर"}
+{"written": "~L279", "spoken": "दो सौ उन्यासी"}
+{"written": "~L280", "spoken": "दो सौ अस्सी"}
+{"written": "~L281", "spoken": "दो सौ इक्यासी"}
+{"written": "~L282", "spoken": "दो सौ बयासी"}
+{"written": "~L283", "spoken": "दो सौ तिरासी"}
+{"written": "~L284", "spoken": "दो सौ चौरासी"}
+{"written": "~L285", "spoken": "दो सौ पचासी"}
+{"written": "~L286", "spoken": "दो सौ छियासी"}
+{"written": "~L287", "spoken": "दो सौ सत्तासी"}
+{"written": "~L288", "spoken": "दो सौ अट्ठासी"}
+{"written": "~L289", "spoken": "दो सौ नवासी"}
+{"written": "~L290", "spoken": "दो सौ नब्बे"}
+{"written": "~L291", "spoken": "दो सौ इक्यानवे"}
+{"written": "~L292", "spoken": "दो सौ बानवे"}
+{"written": "~L293", "spoken": "दो सौ तिरानवे"}
+{"written": "~L294", "spoken": "दो सौ चौरानवे"}
+{"written": "~L295", "spoken": "दो सौ पंचानवे"}
+{"written": "~L296", "spoken": "दो सौ छियानवे"}
+{"written": "~L297", "spoken": "दो सौ सत्तानवे"}
+{"written": "~L298", "spoken": "दो सौ अट्ठानवे"}
+{"written": "~L299", "spoken": "दो सौ निन्यानवे"}
+{"written": "~L300", "spoken": "तीन सौ"}
+{"written": "~L301", "spoken": "तीन सौ एक"}
+{"written": "~L302", "spoken": "तीन सौ दो"}
+{"written": "~L303", "spoken": "तीन सौ तीन"}
+{"written": "~L304", "spoken": "तीन सौ चार"}
+{"written": "~L305", "spoken": "तीन सौ पाँच"}
+{"written": "~L306", "spoken": "तीन सौ छह"}
+{"written": "~L307", "spoken": "तीन सौ सात"}
+{"written": "~L308", "spoken": "तीन सौ आठ"}
+{"written": "~L309", "spoken": "तीन सौ नौ"}
+{"written": "~L310", "spoken": "तीन सौ दस"}
+{"written": "~L311", "spoken": "तीन सौ ग्यारह"}
+{"written": "~L312", "spoken": "तीन सौ बारह"}
+{"written": "~L313", "spoken": "तीन सौ तेरह"}
+{"written": "~L314", "spoken": "तीन सौ चौदह"}
+{"written": "~L315", "spoken": "तीन सौ पंद्रह"}
+{"written": "~L316", "spoken": "तीन सौ सोलह"}
+{"written": "~L317", "spoken": "तीन सौ सत्रह"}
+{"written": "~L318", "spoken": "तीन सौ अठारह"}
+{"written": "~L319", "spoken": "तीन सौ उन्नीस"}
+{"written": "~L320", "spoken": "तीन सौ बीस"}
+{"written": "~L321", "spoken": "तीन सौ इक्कीस"}
+{"written": "~L322", "spoken": "तीन सौ बाईस"}
+{"written": "~L323", "spoken": "तीन सौ तेईस"}
+{"written": "~L324", "spoken": "तीन सौ चौबीस"}
+{"written": "~L325", "spoken": "तीन सौ पच्चीस"}
+{"written": "~L326", "spoken": "तीन सौ छब्बीस"}
+{"written": "~L327", "spoken": "तीन सौ सत्ताईस"}
+{"written": "~L328", "spoken": "तीन सौ अट्ठाईस"}
+{"written": "~L329", "spoken": "तीन सौ उनतीस"}
+{"written": "~L330", "spoken": "तीन सौ तीस"}
+{"written": "~L331", "spoken": "तीन सौ इकतीस"}
+{"written": "~L332", "spoken": "तीन सौ बत्तीस"}
+{"written": "~L333", "spoken": "तीन सौ तैंतीस"}
+{"written": "~L334", "spoken": "तीन सौ चौंतीस"}
+{"written": "~L335", "spoken": "तीन सौ पैंतीस"}
+{"written": "~L336", "spoken": "तीन सौ छत्तीस"}
+{"written": "~L337", "spoken": "तीन सौ सैंतीस"}
+{"written": "~L338", "spoken": "तीन सौ अड़तीस"}
+{"written": "~L339", "spoken": "तीन सौ उनतालीस"}
+{"written": "~L340", "spoken": "तीन सौ चालीस"}
+{"written": "~L341", "spoken": "तीन सौ इकतालीस"}
+{"written": "~L342", "spoken": "तीन सौ बयालीस"}
+{"written": "~L343", "spoken": "तीन सौ तैंतालीस"}
+{"written": "~L344", "spoken": "तीन सौ चवालीस"}
+{"written": "~L345", "spoken": "तीन सौ पैंतालीस"}
+{"written": "~L346", "spoken": "तीन सौ छियालीस"}
+{"written": "~L347", "spoken": "तीन सौ सैंतालीस"}
+{"written": "~L348", "spoken": "तीन सौ अड़तालीस"}
+{"written": "~L349", "spoken": "तीन सौ उनचास"}
+{"written": "~L350", "spoken": "तीन सौ पचास"}
+{"written": "~L351", "spoken": "तीन सौ इक्यावन"}
+{"written": "~L352", "spoken": "तीन सौ बावन"}
+{"written": "~L353", "spoken": "तीन सौ तिरपन"}
+{"written": "~L354", "spoken": "तीन सौ चौवन"}
+{"written": "~L355", "spoken": "तीन सौ पचपन"}
+{"written": "~L356", "spoken": "तीन सौ छप्पन"}
+{"written": "~L357", "spoken": "तीन सौ सत्तावन"}
+{"written": "~L358", "spoken": "तीन सौ अट्ठावन"}
+{"written": "~L359", "spoken": "तीन सौ उनसठ"}
+{"written": "~L360", "spoken": "तीन सौ साठ"}
+{"written": "~L361", "spoken": "तीन सौ इकसठ"}
+{"written": "~L362", "spoken": "तीन सौ बासठ"}
+{"written": "~L363", "spoken": "तीन सौ तिरसठ"}
+{"written": "~L364", "spoken": "तीन सौ चौंसठ"}
+{"written": "~L365", "spoken": "तीन सौ पैंसठ"}
+{"written": "~L366", "spoken": "तीन सौ छियासठ"}
+{"written": "~L367", "spoken": "तीन सौ सड़सठ"}
+{"written": "~L368", "spoken": "तीन सौ अड़सठ"}
+{"written": "~L369", "spoken": "तीन सौ उनहत्तर"}
+{"written": "~L370", "spoken": "तीन सौ सत्तर"}
+{"written": "~L371", "spoken": "तीन सौ इकहत्तर"}
+{"written": "~L372", "spoken": "तीन सौ बहत्तर"}
+{"written": "~L373", "spoken": "तीन सौ तिहत्तर"}
+{"written": "~L374", "spoken": "तीन सौ चौहत्तर"}
+{"written": "~L375", "spoken": "तीन सौ पचहत्तर"}
+{"written": "~L376", "spoken": "तीन सौ छिहत्तर"}
+{"written": "~L377", "spoken": "तीन सौ सतहत्तर"}
+{"written": "~L378", "spoken": "तीन सौ अठहत्तर"}
+{"written": "~L379", "spoken": "तीन सौ उन्यासी"}
+{"written": "~L380", "spoken": "तीन सौ अस्सी"}
+{"written": "~L381", "spoken": "तीन सौ इक्यासी"}
+{"written": "~L382", "spoken": "तीन सौ बयासी"}
+{"written": "~L383", "spoken": "तीन सौ तिरासी"}
+{"written": "~L384", "spoken": "तीन सौ चौरासी"}
+{"written": "~L385", "spoken": "तीन सौ पचासी"}
+{"written": "~L386", "spoken": "तीन सौ छियासी"}
+{"written": "~L387", "spoken": "तीन सौ सत्तासी"}
+{"written": "~L388", "spoken": "तीन सौ अट्ठासी"}
+{"written": "~L389", "spoken": "तीन सौ नवासी"}
+{"written": "~L390", "spoken": "तीन सौ नब्बे"}
+{"written": "~L391", "spoken": "तीन सौ इक्यानवे"}
+{"written": "~L392", "spoken": "तीन सौ बानवे"}
+{"written": "~L393", "spoken": "तीन सौ तिरानवे"}
+{"written": "~L394", "spoken": "तीन सौ चौरानवे"}
+{"written": "~L395", "spoken": "तीन सौ पंचानवे"}
+{"written": "~L396", "spoken": "तीन सौ छियानवे"}
+{"written": "~L397", "spoken": "तीन सौ सत्तानवे"}
+{"written": "~L398", "spoken": "तीन सौ अट्ठानवे"}
+{"written": "~L399", "spoken": "तीन सौ निन्यानवे"}
+{"written": "~L400", "spoken": "चार सौ"}
+{"written": "~L401", "spoken": "चार सौ एक"}
+{"written": "~L402", "spoken": "चार सौ दो"}
+{"written": "~L403", "spoken": "चार सौ तीन"}
+{"written": "~L404", "spoken": "चार सौ चार"}
+{"written": "~L405", "spoken": "चार सौ पाँच"}
+{"written": "~L406", "spoken": "चार सौ छह"}
+{"written": "~L407", "spoken": "चार सौ सात"}
+{"written": "~L408", "spoken": "चार सौ आठ"}
+{"written": "~L409", "spoken": "चार सौ नौ"}
+{"written": "~L410", "spoken": "चार सौ दस"}
+{"written": "~L411", "spoken": "चार सौ ग्यारह"}
+{"written": "~L412", "spoken": "चार सौ बारह"}
+{"written": "~L413", "spoken": "चार सौ तेरह"}
+{"written": "~L414", "spoken": "चार सौ चौदह"}
+{"written": "~L415", "spoken": "चार सौ पंद्रह"}
+{"written": "~L416", "spoken": "चार सौ सोलह"}
+{"written": "~L417", "spoken": "चार सौ सत्रह"}
+{"written": "~L418", "spoken": "चार सौ अठारह"}
+{"written": "~L419", "spoken": "चार सौ उन्नीस"}
+{"written": "~L420", "spoken": "चार सौ बीस"}
+{"written": "~L421", "spoken": "चार सौ इक्कीस"}
+{"written": "~L422", "spoken": "चार सौ बाईस"}
+{"written": "~L423", "spoken": "चार सौ तेईस"}
+{"written": "~L424", "spoken": "चार सौ चौबीस"}
+{"written": "~L425", "spoken": "चार सौ पच्चीस"}
+{"written": "~L426", "spoken": "चार सौ छब्बीस"}
+{"written": "~L427", "spoken": "चार सौ सत्ताईस"}
+{"written": "~L428", "spoken": "चार सौ अट्ठाईस"}
+{"written": "~L429", "spoken": "चार सौ उनतीस"}
+{"written": "~L430", "spoken": "चार सौ तीस"}
+{"written": "~L431", "spoken": "चार सौ इकतीस"}
+{"written": "~L432", "spoken": "चार सौ बत्तीस"}
+{"written": "~L433", "spoken": "चार सौ तैंतीस"}
+{"written": "~L434", "spoken": "चार सौ चौंतीस"}
+{"written": "~L435", "spoken": "चार सौ पैंतीस"}
+{"written": "~L436", "spoken": "चार सौ छत्तीस"}
+{"written": "~L437", "spoken": "चार सौ सैंतीस"}
+{"written": "~L438", "spoken": "चार सौ अड़तीस"}
+{"written": "~L439", "spoken": "चार सौ उनतालीस"}
+{"written": "~L440", "spoken": "चार सौ चालीस"}
+{"written": "~L441", "spoken": "चार सौ इकतालीस"}
+{"written": "~L442", "spoken": "चार सौ बयालीस"}
+{"written": "~L443", "spoken": "चार सौ तैंतालीस"}
+{"written": "~L444", "spoken": "चार सौ चवालीस"}
+{"written": "~L445", "spoken": "चार सौ पैंतालीस"}
+{"written": "~L446", "spoken": "चार सौ छियालीस"}
+{"written": "~L447", "spoken": "चार सौ सैंतालीस"}
+{"written": "~L448", "spoken": "चार सौ अड़तालीस"}
+{"written": "~L449", "spoken": "चार सौ उनचास"}
+{"written": "~L450", "spoken": "चार सौ पचास"}
+{"written": "~L451", "spoken": "चार सौ इक्यावन"}
+{"written": "~L452", "spoken": "चार सौ बावन"}
+{"written": "~L453", "spoken": "चार सौ तिरपन"}
+{"written": "~L454", "spoken": "चार सौ चौवन"}
+{"written": "~L455", "spoken": "चार सौ पचपन"}
+{"written": "~L456", "spoken": "चार सौ छप्पन"}
+{"written": "~L457", "spoken": "चार सौ सत्तावन"}
+{"written": "~L458", "spoken": "चार सौ अट्ठावन"}
+{"written": "~L459", "spoken": "चार सौ उनसठ"}
+{"written": "~L460", "spoken": "चार सौ साठ"}
+{"written": "~L461", "spoken": "चार सौ इकसठ"}
+{"written": "~L462", "spoken": "चार सौ बासठ"}
+{"written": "~L463", "spoken": "चार सौ तिरसठ"}
+{"written": "~L464", "spoken": "चार सौ चौंसठ"}
+{"written": "~L465", "spoken": "चार सौ पैंसठ"}
+{"written": "~L466", "spoken": "चार सौ छियासठ"}
+{"written": "~L467", "spoken": "चार सौ सड़सठ"}
+{"written": "~L468", "spoken": "चार सौ अड़सठ"}
+{"written": "~L469", "spoken": "चार सौ उनहत्तर"}
+{"written": "~L470", "spoken": "चार सौ सत्तर"}
+{"written": "~L471", "spoken": "चार सौ इकहत्तर"}
+{"written": "~L472", "spoken": "चार सौ बहत्तर"}
+{"written": "~L473", "spoken": "चार सौ तिहत्तर"}
+{"written": "~L474", "spoken": "चार सौ चौहत्तर"}
+{"written": "~L475", "spoken": "चार सौ पचहत्तर"}
+{"written": "~L476", "spoken": "चार सौ छिहत्तर"}
+{"written": "~L477", "spoken": "चार सौ सतहत्तर"}
+{"written": "~L478", "spoken": "चार सौ अठहत्तर"}
+{"written": "~L479", "spoken": "चार सौ उन्यासी"}
+{"written": "~L480", "spoken": "चार सौ अस्सी"}
+{"written": "~L481", "spoken": "चार सौ इक्यासी"}
+{"written": "~L482", "spoken": "चार सौ बयासी"}
+{"written": "~L483", "spoken": "चार सौ तिरासी"}
+{"written": "~L484", "spoken": "चार सौ चौरासी"}
+{"written": "~L485", "spoken": "चार सौ पचासी"}
+{"written": "~L486", "spoken": "चार सौ छियासी"}
+{"written": "~L487", "spoken": "चार सौ सत्तासी"}
+{"written": "~L488", "spoken": "चार सौ अट्ठासी"}
+{"written": "~L489", "spoken": "चार सौ नवासी"}
+{"written": "~L490", "spoken": "चार सौ नब्बे"}
+{"written": "~L491", "spoken": "चार सौ इक्यानवे"}
+{"written": "~L492", "spoken": "चार सौ बानवे"}
+{"written": "~L493", "spoken": "चार सौ तिरानवे"}
+{"written": "~L494", "spoken": "चार सौ चौरानवे"}
+{"written": "~L495", "spoken": "चार सौ पंचानवे"}
+{"written": "~L496", "spoken": "चार सौ छियानवे"}
+{"written": "~L497", "spoken": "चार सौ सत्तानवे"}
+{"written": "~L498", "spoken": "चार सौ अट्ठानवे"}
+{"written": "~L499", "spoken": "चार सौ निन्यानवे"}
+{"written": "~L500", "spoken": "पाँच सौ"}
+{"written": "~L501", "spoken": "पाँच सौ एक"}
+{"written": "~L502", "spoken": "पाँच सौ दो"}
+{"written": "~L503", "spoken": "पाँच सौ तीन"}
+{"written": "~L504", "spoken": "पाँच सौ चार"}
+{"written": "~L505", "spoken": "पाँच सौ पाँच"}
+{"written": "~L506", "spoken": "पाँच सौ छह"}
+{"written": "~L507", "spoken": "पाँच सौ सात"}
+{"written": "~L508", "spoken": "पाँच सौ आठ"}
+{"written": "~L509", "spoken": "पाँच सौ नौ"}
+{"written": "~L510", "spoken": "पाँच सौ दस"}
+{"written": "~L511", "spoken": "पाँच सौ ग्यारह"}
+{"written": "~L512", "spoken": "पाँच सौ बारह"}
+{"written": "~L513", "spoken": "पाँच सौ तेरह"}
+{"written": "~L514", "spoken": "पाँच सौ चौदह"}
+{"written": "~L515", "spoken": "पाँच सौ पंद्रह"}
+{"written": "~L516", "spoken": "पाँच सौ सोलह"}
+{"written": "~L517", "spoken": "पाँच सौ सत्रह"}
+{"written": "~L518", "spoken": "पाँच सौ अठारह"}
+{"written": "~L519", "spoken": "पाँच सौ उन्नीस"}
+{"written": "~L520", "spoken": "पाँच सौ बीस"}
+{"written": "~L521", "spoken": "पाँच सौ इक्कीस"}
+{"written": "~L522", "spoken": "पाँच सौ बाईस"}
+{"written": "~L523", "spoken": "पाँच सौ तेईस"}
+{"written": "~L524", "spoken": "पाँच सौ चौबीस"}
+{"written": "~L525", "spoken": "पाँच सौ पच्चीस"}
+{"written": "~L526", "spoken": "पाँच सौ छब्बीस"}
+{"written": "~L527", "spoken": "पाँच सौ सत्ताईस"}
+{"written": "~L528", "spoken": "पाँच सौ अट्ठाईस"}
+{"written": "~L529", "spoken": "पाँच सौ उनतीस"}
+{"written": "~L530", "spoken": "पाँच सौ तीस"}
+{"written": "~L531", "spoken": "पाँच सौ इकतीस"}
+{"written": "~L532", "spoken": "पाँच सौ बत्तीस"}
+{"written": "~L533", "spoken": "पाँच सौ तैंतीस"}
+{"written": "~L534", "spoken": "पाँच सौ चौंतीस"}
+{"written": "~L535", "spoken": "पाँच सौ पैंतीस"}
+{"written": "~L536", "spoken": "पाँच सौ छत्तीस"}
+{"written": "~L537", "spoken": "पाँच सौ सैंतीस"}
+{"written": "~L538", "spoken": "पाँच सौ अड़तीस"}
+{"written": "~L539", "spoken": "पाँच सौ उनतालीस"}
+{"written": "~L540", "spoken": "पाँच सौ चालीस"}
+{"written": "~L541", "spoken": "पाँच सौ इकतालीस"}
+{"written": "~L542", "spoken": "पाँच सौ बयालीस"}
+{"written": "~L543", "spoken": "पाँच सौ तैंतालीस"}
+{"written": "~L544", "spoken": "पाँच सौ चवालीस"}
+{"written": "~L545", "spoken": "पाँच सौ पैंतालीस"}
+{"written": "~L546", "spoken": "पाँच सौ छियालीस"}
+{"written": "~L547", "spoken": "पाँच सौ सैंतालीस"}
+{"written": "~L548", "spoken": "पाँच सौ अड़तालीस"}
+{"written": "~L549", "spoken": "पाँच सौ उनचास"}
+{"written": "~L550", "spoken": "पाँच सौ पचास"}
+{"written": "~L551", "spoken": "पाँच सौ इक्यावन"}
+{"written": "~L552", "spoken": "पाँच सौ बावन"}
+{"written": "~L553", "spoken": "पाँच सौ तिरपन"}
+{"written": "~L554", "spoken": "पाँच सौ चौवन"}
+{"written": "~L555", "spoken": "पाँच सौ पचपन"}
+{"written": "~L556", "spoken": "पाँच सौ छप्पन"}
+{"written": "~L557", "spoken": "पाँच सौ सत्तावन"}
+{"written": "~L558", "spoken": "पाँच सौ अट्ठावन"}
+{"written": "~L559", "spoken": "पाँच सौ उनसठ"}
+{"written": "~L560", "spoken": "पाँच सौ साठ"}
+{"written": "~L561", "spoken": "पाँच सौ इकसठ"}
+{"written": "~L562", "spoken": "पाँच सौ बासठ"}
+{"written": "~L563", "spoken": "पाँच सौ तिरसठ"}
+{"written": "~L564", "spoken": "पाँच सौ चौंसठ"}
+{"written": "~L565", "spoken": "पाँच सौ पैंसठ"}
+{"written": "~L566", "spoken": "पाँच सौ छियासठ"}
+{"written": "~L567", "spoken": "पाँच सौ सड़सठ"}
+{"written": "~L568", "spoken": "पाँच सौ अड़सठ"}
+{"written": "~L569", "spoken": "पाँच सौ उनहत्तर"}
+{"written": "~L570", "spoken": "पाँच सौ सत्तर"}
+{"written": "~L571", "spoken": "पाँच सौ इकहत्तर"}
+{"written": "~L572", "spoken": "पाँच सौ बहत्तर"}
+{"written": "~L573", "spoken": "पाँच सौ तिहत्तर"}
+{"written": "~L574", "spoken": "पाँच सौ चौहत्तर"}
+{"written": "~L575", "spoken": "पाँच सौ पचहत्तर"}
+{"written": "~L576", "spoken": "पाँच सौ छिहत्तर"}
+{"written": "~L577", "spoken": "पाँच सौ सतहत्तर"}
+{"written": "~L578", "spoken": "पाँच सौ अठहत्तर"}
+{"written": "~L579", "spoken": "पाँच सौ उन्यासी"}
+{"written": "~L580", "spoken": "पाँच सौ अस्सी"}
+{"written": "~L581", "spoken": "पाँच सौ इक्यासी"}
+{"written": "~L582", "spoken": "पाँच सौ बयासी"}
+{"written": "~L583", "spoken": "पाँच सौ तिरासी"}
+{"written": "~L584", "spoken": "पाँच सौ चौरासी"}
+{"written": "~L585", "spoken": "पाँच सौ पचासी"}
+{"written": "~L586", "spoken": "पाँच सौ छियासी"}
+{"written": "~L587", "spoken": "पाँच सौ सत्तासी"}
+{"written": "~L588", "spoken": "पाँच सौ अट्ठासी"}
+{"written": "~L589", "spoken": "पाँच सौ नवासी"}
+{"written": "~L590", "spoken": "पाँच सौ नब्बे"}
+{"written": "~L591", "spoken": "पाँच सौ इक्यानवे"}
+{"written": "~L592", "spoken": "पाँच सौ बानवे"}
+{"written": "~L593", "spoken": "पाँच सौ तिरानवे"}
+{"written": "~L594", "spoken": "पाँच सौ चौरानवे"}
+{"written": "~L595", "spoken": "पाँच सौ पंचानवे"}
+{"written": "~L596", "spoken": "पाँच सौ छियानवे"}
+{"written": "~L597", "spoken": "पाँच सौ सत्तानवे"}
+{"written": "~L598", "spoken": "पाँच सौ अट्ठानवे"}
+{"written": "~L599", "spoken": "पाँच सौ निन्यानवे"}
+{"written": "~L600", "spoken": "छह सौ"}
+{"written": "~L601", "spoken": "छह सौ एक"}
+{"written": "~L602", "spoken": "छह सौ दो"}
+{"written": "~L603", "spoken": "छह सौ तीन"}
+{"written": "~L604", "spoken": "छह सौ चार"}
+{"written": "~L605", "spoken": "छह सौ पाँच"}
+{"written": "~L606", "spoken": "छह सौ छह"}
+{"written": "~L607", "spoken": "छह सौ सात"}
+{"written": "~L608", "spoken": "छह सौ आठ"}
+{"written": "~L609", "spoken": "छह सौ नौ"}
+{"written": "~L610", "spoken": "छह सौ दस"}
+{"written": "~L611", "spoken": "छह सौ ग्यारह"}
+{"written": "~L612", "spoken": "छह सौ बारह"}
+{"written": "~L613", "spoken": "छह सौ तेरह"}
+{"written": "~L614", "spoken": "छह सौ चौदह"}
+{"written": "~L615", "spoken": "छह सौ पंद्रह"}
+{"written": "~L616", "spoken": "छह सौ सोलह"}
+{"written": "~L617", "spoken": "छह सौ सत्रह"}
+{"written": "~L618", "spoken": "छह सौ अठारह"}
+{"written": "~L619", "spoken": "छह सौ उन्नीस"}
+{"written": "~L620", "spoken": "छह सौ बीस"}
+{"written": "~L621", "spoken": "छह सौ इक्कीस"}
+{"written": "~L622", "spoken": "छह सौ बाईस"}
+{"written": "~L623", "spoken": "छह सौ तेईस"}
+{"written": "~L624", "spoken": "छह सौ चौबीस"}
+{"written": "~L625", "spoken": "छह सौ पच्चीस"}
+{"written": "~L626", "spoken": "छह सौ छब्बीस"}
+{"written": "~L627", "spoken": "छह सौ सत्ताईस"}
+{"written": "~L628", "spoken": "छह सौ अट्ठाईस"}
+{"written": "~L629", "spoken": "छह सौ उनतीस"}
+{"written": "~L630", "spoken": "छह सौ तीस"}
+{"written": "~L631", "spoken": "छह सौ इकतीस"}
+{"written": "~L632", "spoken": "छह सौ बत्तीस"}
+{"written": "~L633", "spoken": "छह सौ तैंतीस"}
+{"written": "~L634", "spoken": "छह सौ चौंतीस"}
+{"written": "~L635", "spoken": "छह सौ पैंतीस"}
+{"written": "~L636", "spoken": "छह सौ छत्तीस"}
+{"written": "~L637", "spoken": "छह सौ सैंतीस"}
+{"written": "~L638", "spoken": "छह सौ अड़तीस"}
+{"written": "~L639", "spoken": "छह सौ उनतालीस"}
+{"written": "~L640", "spoken": "छह सौ चालीस"}
+{"written": "~L641", "spoken": "छह सौ इकतालीस"}
+{"written": "~L642", "spoken": "छह सौ बयालीस"}
+{"written": "~L643", "spoken": "छह सौ तैंतालीस"}
+{"written": "~L644", "spoken": "छह सौ चवालीस"}
+{"written": "~L645", "spoken": "छह सौ पैंतालीस"}
+{"written": "~L646", "spoken": "छह सौ छियालीस"}
+{"written": "~L647", "spoken": "छह सौ सैंतालीस"}
+{"written": "~L648", "spoken": "छह सौ अड़तालीस"}
+{"written": "~L649", "spoken": "छह सौ उनचास"}
+{"written": "~L650", "spoken": "छह सौ पचास"}
+{"written": "~L651", "spoken": "छह सौ इक्यावन"}
+{"written": "~L652", "spoken": "छह सौ बावन"}
+{"written": "~L653", "spoken": "छह सौ तिरपन"}
+{"written": "~L654", "spoken": "छह सौ चौवन"}
+{"written": "~L655", "spoken": "छह सौ पचपन"}
+{"written": "~L656", "spoken": "छह सौ छप्पन"}
+{"written": "~L657", "spoken": "छह सौ सत्तावन"}
+{"written": "~L658", "spoken": "छह सौ अट्ठावन"}
+{"written": "~L659", "spoken": "छह सौ उनसठ"}
+{"written": "~L660", "spoken": "छह सौ साठ"}
+{"written": "~L661", "spoken": "छह सौ इकसठ"}
+{"written": "~L662", "spoken": "छह सौ बासठ"}
+{"written": "~L663", "spoken": "छह सौ तिरसठ"}
+{"written": "~L664", "spoken": "छह सौ चौंसठ"}
+{"written": "~L665", "spoken": "छह सौ पैंसठ"}
+{"written": "~L666", "spoken": "छह सौ छियासठ"}
+{"written": "~L667", "spoken": "छह सौ सड़सठ"}
+{"written": "~L668", "spoken": "छह सौ अड़सठ"}
+{"written": "~L669", "spoken": "छह सौ उनहत्तर"}
+{"written": "~L670", "spoken": "छह सौ सत्तर"}
+{"written": "~L671", "spoken": "छह सौ इकहत्तर"}
+{"written": "~L672", "spoken": "छह सौ बहत्तर"}
+{"written": "~L673", "spoken": "छह सौ तिहत्तर"}
+{"written": "~L674", "spoken": "छह सौ चौहत्तर"}
+{"written": "~L675", "spoken": "छह सौ पचहत्तर"}
+{"written": "~L676", "spoken": "छह सौ छिहत्तर"}
+{"written": "~L677", "spoken": "छह सौ सतहत्तर"}
+{"written": "~L678", "spoken": "छह सौ अठहत्तर"}
+{"written": "~L679", "spoken": "छह सौ उन्यासी"}
+{"written": "~L680", "spoken": "छह सौ अस्सी"}
+{"written": "~L681", "spoken": "छह सौ इक्यासी"}
+{"written": "~L682", "spoken": "छह सौ बयासी"}
+{"written": "~L683", "spoken": "छह सौ तिरासी"}
+{"written": "~L684", "spoken": "छह सौ चौरासी"}
+{"written": "~L685", "spoken": "छह सौ पचासी"}
+{"written": "~L686", "spoken": "छह सौ छियासी"}
+{"written": "~L687", "spoken": "छह सौ सत्तासी"}
+{"written": "~L688", "spoken": "छह सौ अट्ठासी"}
+{"written": "~L689", "spoken": "छह सौ नवासी"}
+{"written": "~L690", "spoken": "छह सौ नब्बे"}
+{"written": "~L691", "spoken": "छह सौ इक्यानवे"}
+{"written": "~L692", "spoken": "छह सौ बानवे"}
+{"written": "~L693", "spoken": "छह सौ तिरानवे"}
+{"written": "~L694", "spoken": "छह सौ चौरानवे"}
+{"written": "~L695", "spoken": "छह सौ पंचानवे"}
+{"written": "~L696", "spoken": "छह सौ छियानवे"}
+{"written": "~L697", "spoken": "छह सौ सत्तानवे"}
+{"written": "~L698", "spoken": "छह सौ अट्ठानवे"}
+{"written": "~L699", "spoken": "छह सौ निन्यानवे"}
+{"written": "~L700", "spoken": "सात सौ"}
+{"written": "~L701", "spoken": "सात सौ एक"}
+{"written": "~L702", "spoken": "सात सौ दो"}
+{"written": "~L703", "spoken": "सात सौ तीन"}
+{"written": "~L704", "spoken": "सात सौ चार"}
+{"written": "~L705", "spoken": "सात सौ पाँच"}
+{"written": "~L706", "spoken": "सात सौ छह"}
+{"written": "~L707", "spoken": "सात सौ सात"}
+{"written": "~L708", "spoken": "सात सौ आठ"}
+{"written": "~L709", "spoken": "सात सौ नौ"}
+{"written": "~L710", "spoken": "सात सौ दस"}
+{"written": "~L711", "spoken": "सात सौ ग्यारह"}
+{"written": "~L712", "spoken": "सात सौ बारह"}
+{"written": "~L713", "spoken": "सात सौ तेरह"}
+{"written": "~L714", "spoken": "सात सौ चौदह"}
+{"written": "~L715", "spoken": "सात सौ पंद्रह"}
+{"written": "~L716", "spoken": "सात सौ सोलह"}
+{"written": "~L717", "spoken": "सात सौ सत्रह"}
+{"written": "~L718", "spoken": "सात सौ अठारह"}
+{"written": "~L719", "spoken": "सात सौ उन्नीस"}
+{"written": "~L720", "spoken": "सात सौ बीस"}
+{"written": "~L721", "spoken": "सात सौ इक्कीस"}
+{"written": "~L722", "spoken": "सात सौ बाईस"}
+{"written": "~L723", "spoken": "सात सौ तेईस"}
+{"written": "~L724", "spoken": "सात सौ चौबीस"}
+{"written": "~L725", "spoken": "सात सौ पच्चीस"}
+{"written": "~L726", "spoken": "सात सौ छब्बीस"}
+{"written": "~L727", "spoken": "सात सौ सत्ताईस"}
+{"written": "~L728", "spoken": "सात सौ अट्ठाईस"}
+{"written": "~L729", "spoken": "सात सौ उनतीस"}
+{"written": "~L730", "spoken": "सात सौ तीस"}
+{"written": "~L731", "spoken": "सात सौ इकतीस"}
+{"written": "~L732", "spoken": "सात सौ बत्तीस"}
+{"written": "~L733", "spoken": "सात सौ तैंतीस"}
+{"written": "~L734", "spoken": "सात सौ चौंतीस"}
+{"written": "~L735", "spoken": "सात सौ पैंतीस"}
+{"written": "~L736", "spoken": "सात सौ छत्तीस"}
+{"written": "~L737", "spoken": "सात सौ सैंतीस"}
+{"written": "~L738", "spoken": "सात सौ अड़तीस"}
+{"written": "~L739", "spoken": "सात सौ उनतालीस"}
+{"written": "~L740", "spoken": "सात सौ चालीस"}
+{"written": "~L741", "spoken": "सात सौ इकतालीस"}
+{"written": "~L742", "spoken": "सात सौ बयालीस"}
+{"written": "~L743", "spoken": "सात सौ तैंतालीस"}
+{"written": "~L744", "spoken": "सात सौ चवालीस"}
+{"written": "~L745", "spoken": "सात सौ पैंतालीस"}
+{"written": "~L746", "spoken": "सात सौ छियालीस"}
+{"written": "~L747", "spoken": "सात सौ सैंतालीस"}
+{"written": "~L748", "spoken": "सात सौ अड़तालीस"}
+{"written": "~L749", "spoken": "सात सौ उनचास"}
+{"written": "~L750", "spoken": "सात सौ पचास"}
+{"written": "~L751", "spoken": "सात सौ इक्यावन"}
+{"written": "~L752", "spoken": "सात सौ बावन"}
+{"written": "~L753", "spoken": "सात सौ तिरपन"}
+{"written": "~L754", "spoken": "सात सौ चौवन"}
+{"written": "~L755", "spoken": "सात सौ पचपन"}
+{"written": "~L756", "spoken": "सात सौ छप्पन"}
+{"written": "~L757", "spoken": "सात सौ सत्तावन"}
+{"written": "~L758", "spoken": "सात सौ अट्ठावन"}
+{"written": "~L759", "spoken": "सात सौ उनसठ"}
+{"written": "~L760", "spoken": "सात सौ साठ"}
+{"written": "~L761", "spoken": "सात सौ इकसठ"}
+{"written": "~L762", "spoken": "सात सौ बासठ"}
+{"written": "~L763", "spoken": "सात सौ तिरसठ"}
+{"written": "~L764", "spoken": "सात सौ चौंसठ"}
+{"written": "~L765", "spoken": "सात सौ पैंसठ"}
+{"written": "~L766", "spoken": "सात सौ छियासठ"}
+{"written": "~L767", "spoken": "सात सौ सड़सठ"}
+{"written": "~L768", "spoken": "सात सौ अड़सठ"}
+{"written": "~L769", "spoken": "सात सौ उनहत्तर"}
+{"written": "~L770", "spoken": "सात सौ सत्तर"}
+{"written": "~L771", "spoken": "सात सौ इकहत्तर"}
+{"written": "~L772", "spoken": "सात सौ बहत्तर"}
+{"written": "~L773", "spoken": "सात सौ तिहत्तर"}
+{"written": "~L774", "spoken": "सात सौ चौहत्तर"}
+{"written": "~L775", "spoken": "सात सौ पचहत्तर"}
+{"written": "~L776", "spoken": "सात सौ छिहत्तर"}
+{"written": "~L777", "spoken": "सात सौ सतहत्तर"}
+{"written": "~L778", "spoken": "सात सौ अठहत्तर"}
+{"written": "~L779", "spoken": "सात सौ उन्यासी"}
+{"written": "~L780", "spoken": "सात सौ अस्सी"}
+{"written": "~L781", "spoken": "सात सौ इक्यासी"}
+{"written": "~L782", "spoken": "सात सौ बयासी"}
+{"written": "~L783", "spoken": "सात सौ तिरासी"}
+{"written": "~L784", "spoken": "सात सौ चौरासी"}
+{"written": "~L785", "spoken": "सात सौ पचासी"}
+{"written": "~L786", "spoken": "सात सौ छियासी"}
+{"written": "~L787", "spoken": "सात सौ सत्तासी"}
+{"written": "~L788", "spoken": "सात सौ अट्ठासी"}
+{"written": "~L789", "spoken": "सात सौ नवासी"}
+{"written": "~L790", "spoken": "सात सौ नब्बे"}
+{"written": "~L791", "spoken": "सात सौ इक्यानवे"}
+{"written": "~L792", "spoken": "सात सौ बानवे"}
+{"written": "~L793", "spoken": "सात सौ तिरानवे"}
+{"written": "~L794", "spoken": "सात सौ चौरानवे"}
+{"written": "~L795", "spoken": "सात सौ पंचानवे"}
+{"written": "~L796", "spoken": "सात सौ छियानवे"}
+{"written": "~L797", "spoken": "सात सौ सत्तानवे"}
+{"written": "~L798", "spoken": "सात सौ अट्ठानवे"}
+{"written": "~L799", "spoken": "सात सौ निन्यानवे"}
+{"written": "~L800", "spoken": "आठ सौ"}
+{"written": "~L801", "spoken": "आठ सौ एक"}
+{"written": "~L802", "spoken": "आठ सौ दो"}
+{"written": "~L803", "spoken": "आठ सौ तीन"}
+{"written": "~L804", "spoken": "आठ सौ चार"}
+{"written": "~L805", "spoken": "आठ सौ पाँच"}
+{"written": "~L806", "spoken": "आठ सौ छह"}
+{"written": "~L807", "spoken": "आठ सौ सात"}
+{"written": "~L808", "spoken": "आठ सौ आठ"}
+{"written": "~L809", "spoken": "आठ सौ नौ"}
+{"written": "~L810", "spoken": "आठ सौ दस"}
+{"written": "~L811", "spoken": "आठ सौ ग्यारह"}
+{"written": "~L812", "spoken": "आठ सौ बारह"}
+{"written": "~L813", "spoken": "आठ सौ तेरह"}
+{"written": "~L814", "spoken": "आठ सौ चौदह"}
+{"written": "~L815", "spoken": "आठ सौ पंद्रह"}
+{"written": "~L816", "spoken": "आठ सौ सोलह"}
+{"written": "~L817", "spoken": "आठ सौ सत्रह"}
+{"written": "~L818", "spoken": "आठ सौ अठारह"}
+{"written": "~L819", "spoken": "आठ सौ उन्नीस"}
+{"written": "~L820", "spoken": "आठ सौ बीस"}
+{"written": "~L821", "spoken": "आठ सौ इक्कीस"}
+{"written": "~L822", "spoken": "आठ सौ बाईस"}
+{"written": "~L823", "spoken": "आठ सौ तेईस"}
+{"written": "~L824", "spoken": "आठ सौ चौबीस"}
+{"written": "~L825", "spoken": "आठ सौ पच्चीस"}
+{"written": "~L826", "spoken": "आठ सौ छब्बीस"}
+{"written": "~L827", "spoken": "आठ सौ सत्ताईस"}
+{"written": "~L828", "spoken": "आठ सौ अट्ठाईस"}
+{"written": "~L829", "spoken": "आठ सौ उनतीस"}
+{"written": "~L830", "spoken": "आठ सौ तीस"}
+{"written": "~L831", "spoken": "आठ सौ इकतीस"}
+{"written": "~L832", "spoken": "आठ सौ बत्तीस"}
+{"written": "~L833", "spoken": "आठ सौ तैंतीस"}
+{"written": "~L834", "spoken": "आठ सौ चौंतीस"}
+{"written": "~L835", "spoken": "आठ सौ पैंतीस"}
+{"written": "~L836", "spoken": "आठ सौ छत्तीस"}
+{"written": "~L837", "spoken": "आठ सौ सैंतीस"}
+{"written": "~L838", "spoken": "आठ सौ अड़तीस"}
+{"written": "~L839", "spoken": "आठ सौ उनतालीस"}
+{"written": "~L840", "spoken": "आठ सौ चालीस"}
+{"written": "~L841", "spoken": "आठ सौ इकतालीस"}
+{"written": "~L842", "spoken": "आठ सौ बयालीस"}
+{"written": "~L843", "spoken": "आठ सौ तैंतालीस"}
+{"written": "~L844", "spoken": "आठ सौ चवालीस"}
+{"written": "~L845", "spoken": "आठ सौ पैंतालीस"}
+{"written": "~L846", "spoken": "आठ सौ छियालीस"}
+{"written": "~L847", "spoken": "आठ सौ सैंतालीस"}
+{"written": "~L848", "spoken": "आठ सौ अड़तालीस"}
+{"written": "~L849", "spoken": "आठ सौ उनचास"}
+{"written": "~L850", "spoken": "आठ सौ पचास"}
+{"written": "~L851", "spoken": "आठ सौ इक्यावन"}
+{"written": "~L852", "spoken": "आठ सौ बावन"}
+{"written": "~L853", "spoken": "आठ सौ तिरपन"}
+{"written": "~L854", "spoken": "आठ सौ चौवन"}
+{"written": "~L855", "spoken": "आठ सौ पचपन"}
+{"written": "~L856", "spoken": "आठ सौ छप्पन"}
+{"written": "~L857", "spoken": "आठ सौ सत्तावन"}
+{"written": "~L858", "spoken": "आठ सौ अट्ठावन"}
+{"written": "~L859", "spoken": "आठ सौ उनसठ"}
+{"written": "~L860", "spoken": "आठ सौ साठ"}
+{"written": "~L861", "spoken": "आठ सौ इकसठ"}
+{"written": "~L862", "spoken": "आठ सौ बासठ"}
+{"written": "~L863", "spoken": "आठ सौ तिरसठ"}
+{"written": "~L864", "spoken": "आठ सौ चौंसठ"}
+{"written": "~L865", "spoken": "आठ सौ पैंसठ"}
+{"written": "~L866", "spoken": "आठ सौ छियासठ"}
+{"written": "~L867", "spoken": "आठ सौ सड़सठ"}
+{"written": "~L868", "spoken": "आठ सौ अड़सठ"}
+{"written": "~L869", "spoken": "आठ सौ उनहत्तर"}
+{"written": "~L870", "spoken": "आठ सौ सत्तर"}
+{"written": "~L871", "spoken": "आठ सौ इकहत्तर"}
+{"written": "~L872", "spoken": "आठ सौ बहत्तर"}
+{"written": "~L873", "spoken": "आठ सौ तिहत्तर"}
+{"written": "~L874", "spoken": "आठ सौ चौहत्तर"}
+{"written": "~L875", "spoken": "आठ सौ पचहत्तर"}
+{"written": "~L876", "spoken": "आठ सौ छिहत्तर"}
+{"written": "~L877", "spoken": "आठ सौ सतहत्तर"}
+{"written": "~L878", "spoken": "आठ सौ अठहत्तर"}
+{"written": "~L879", "spoken": "आठ सौ उन्यासी"}
+{"written": "~L880", "spoken": "आठ सौ अस्सी"}
+{"written": "~L881", "spoken": "आठ सौ इक्यासी"}
+{"written": "~L882", "spoken": "आठ सौ बयासी"}
+{"written": "~L883", "spoken": "आठ सौ तिरासी"}
+{"written": "~L884", "spoken": "आठ सौ चौरासी"}
+{"written": "~L885", "spoken": "आठ सौ पचासी"}
+{"written": "~L886", "spoken": "आठ सौ छियासी"}
+{"written": "~L887", "spoken": "आठ सौ सत्तासी"}
+{"written": "~L888", "spoken": "आठ सौ अट्ठासी"}
+{"written": "~L889", "spoken": "आठ सौ नवासी"}
+{"written": "~L890", "spoken": "आठ सौ नब्बे"}
+{"written": "~L891", "spoken": "आठ सौ इक्यानवे"}
+{"written": "~L892", "spoken": "आठ सौ बानवे"}
+{"written": "~L893", "spoken": "आठ सौ तिरानवे"}
+{"written": "~L894", "spoken": "आठ सौ चौरानवे"}
+{"written": "~L895", "spoken": "आठ सौ पंचानवे"}
+{"written": "~L896", "spoken": "आठ सौ छियानवे"}
+{"written": "~L897", "spoken": "आठ सौ सत्तानवे"}
+{"written": "~L898", "spoken": "आठ सौ अट्ठानवे"}
+{"written": "~L899", "spoken": "आठ सौ निन्यानवे"}
+{"written": "~L900", "spoken": "नौ सौ"}
+{"written": "~L901", "spoken": "नौ सौ एक"}
+{"written": "~L902", "spoken": "नौ सौ दो"}
+{"written": "~L903", "spoken": "नौ सौ तीन"}
+{"written": "~L904", "spoken": "नौ सौ चार"}
+{"written": "~L905", "spoken": "नौ सौ पाँच"}
+{"written": "~L906", "spoken": "नौ सौ छह"}
+{"written": "~L907", "spoken": "नौ सौ सात"}
+{"written": "~L908", "spoken": "नौ सौ आठ"}
+{"written": "~L909", "spoken": "नौ सौ नौ"}
+{"written": "~L910", "spoken": "नौ सौ दस"}
+{"written": "~L911", "spoken": "नौ सौ ग्यारह"}
+{"written": "~L912", "spoken": "नौ सौ बारह"}
+{"written": "~L913", "spoken": "नौ सौ तेरह"}
+{"written": "~L914", "spoken": "नौ सौ चौदह"}
+{"written": "~L915", "spoken": "नौ सौ पंद्रह"}
+{"written": "~L916", "spoken": "नौ सौ सोलह"}
+{"written": "~L917", "spoken": "नौ सौ सत्रह"}
+{"written": "~L918", "spoken": "नौ सौ अठारह"}
+{"written": "~L919", "spoken": "नौ सौ उन्नीस"}
+{"written": "~L920", "spoken": "नौ सौ बीस"}
+{"written": "~L921", "spoken": "नौ सौ इक्कीस"}
+{"written": "~L922", "spoken": "नौ सौ बाईस"}
+{"written": "~L923", "spoken": "नौ सौ तेईस"}
+{"written": "~L924", "spoken": "नौ सौ चौबीस"}
+{"written": "~L925", "spoken": "नौ सौ पच्चीस"}
+{"written": "~L926", "spoken": "नौ सौ छब्बीस"}
+{"written": "~L927", "spoken": "नौ सौ सत्ताईस"}
+{"written": "~L928", "spoken": "नौ सौ अट्ठाईस"}
+{"written": "~L929", "spoken": "नौ सौ उनतीस"}
+{"written": "~L930", "spoken": "नौ सौ तीस"}
+{"written": "~L931", "spoken": "नौ सौ इकतीस"}
+{"written": "~L932", "spoken": "नौ सौ बत्तीस"}
+{"written": "~L933", "spoken": "नौ सौ तैंतीस"}
+{"written": "~L934", "spoken": "नौ सौ चौंतीस"}
+{"written": "~L935", "spoken": "नौ सौ पैंतीस"}
+{"written": "~L936", "spoken": "नौ सौ छत्तीस"}
+{"written": "~L937", "spoken": "नौ सौ सैंतीस"}
+{"written": "~L938", "spoken": "नौ सौ अड़तीस"}
+{"written": "~L939", "spoken": "नौ सौ उनतालीस"}
+{"written": "~L940", "spoken": "नौ सौ चालीस"}
+{"written": "~L941", "spoken": "नौ सौ इकतालीस"}
+{"written": "~L942", "spoken": "नौ सौ बयालीस"}
+{"written": "~L943", "spoken": "नौ सौ तैंतालीस"}
+{"written": "~L944", "spoken": "नौ सौ चवालीस"}
+{"written": "~L945", "spoken": "नौ सौ पैंतालीस"}
+{"written": "~L946", "spoken": "नौ सौ छियालीस"}
+{"written": "~L947", "spoken": "नौ सौ सैंतालीस"}
+{"written": "~L948", "spoken": "नौ सौ अड़तालीस"}
+{"written": "~L949", "spoken": "नौ सौ उनचास"}
+{"written": "~L950", "spoken": "नौ सौ पचास"}
+{"written": "~L951", "spoken": "नौ सौ इक्यावन"}
+{"written": "~L952", "spoken": "नौ सौ बावन"}
+{"written": "~L953", "spoken": "नौ सौ तिरपन"}
+{"written": "~L954", "spoken": "नौ सौ चौवन"}
+{"written": "~L955", "spoken": "नौ सौ पचपन"}
+{"written": "~L956", "spoken": "नौ सौ छप्पन"}
+{"written": "~L957", "spoken": "नौ सौ सत्तावन"}
+{"written": "~L958", "spoken": "नौ सौ अट्ठावन"}
+{"written": "~L959", "spoken": "नौ सौ उनसठ"}
+{"written": "~L960", "spoken": "नौ सौ साठ"}
+{"written": "~L961", "spoken": "नौ सौ इकसठ"}
+{"written": "~L962", "spoken": "नौ सौ बासठ"}
+{"written": "~L963", "spoken": "नौ सौ तिरसठ"}
+{"written": "~L964", "spoken": "नौ सौ चौंसठ"}
+{"written": "~L965", "spoken": "नौ सौ पैंसठ"}
+{"written": "~L966", "spoken": "नौ सौ छियासठ"}
+{"written": "~L967", "spoken": "नौ सौ सड़सठ"}
+{"written": "~L968", "spoken": "नौ सौ अड़सठ"}
+{"written": "~L969", "spoken": "नौ सौ उनहत्तर"}
+{"written": "~L970", "spoken": "नौ सौ सत्तर"}
+{"written": "~L971", "spoken": "नौ सौ इकहत्तर"}
+{"written": "~L972", "spoken": "नौ सौ बहत्तर"}
+{"written": "~L973", "spoken": "नौ सौ तिहत्तर"}
+{"written": "~L974", "spoken": "नौ सौ चौहत्तर"}
+{"written": "~L975", "spoken": "नौ सौ पचहत्तर"}
+{"written": "~L976", "spoken": "नौ सौ छिहत्तर"}
+{"written": "~L977", "spoken": "नौ सौ सतहत्तर"}
+{"written": "~L978", "spoken": "नौ सौ अठहत्तर"}
+{"written": "~L979", "spoken": "नौ सौ उन्यासी"}
+{"written": "~L980", "spoken": "नौ सौ अस्सी"}
+{"written": "~L981", "spoken": "नौ सौ इक्यासी"}
+{"written": "~L982", "spoken": "नौ सौ बयासी"}
+{"written": "~L983", "spoken": "नौ सौ तिरासी"}
+{"written": "~L984", "spoken": "नौ सौ चौरासी"}
+{"written": "~L985", "spoken": "नौ सौ पचासी"}
+{"written": "~L986", "spoken": "नौ सौ छियासी"}
+{"written": "~L987", "spoken": "नौ सौ सत्तासी"}
+{"written": "~L988", "spoken": "नौ सौ अट्ठासी"}
+{"written": "~L989", "spoken": "नौ सौ नवासी"}
+{"written": "~L990", "spoken": "नौ सौ नब्बे"}
+{"written": "~L991", "spoken": "नौ सौ इक्यानवे"}
+{"written": "~L992", "spoken": "नौ सौ बानवे"}
+{"written": "~L993", "spoken": "नौ सौ तिरानवे"}
+{"written": "~L994", "spoken": "नौ सौ चौरानवे"}
+{"written": "~L995", "spoken": "नौ सौ पंचानवे"}
+{"written": "~L996", "spoken": "नौ सौ छियानवे"}
+{"written": "~L997", "spoken": "नौ सौ सत्तानवे"}
+{"written": "~L998", "spoken": "नौ सौ अट्ठानवे"}
+{"written": "~L999", "spoken": "नौ सौ निन्यानवे"}
+{"written": "~k1", "spoken": "एक हज़ार"}
+{"written": "~K1", "spoken": "एक हज़ार"}
+{"written": "~k2", "spoken": "दो हज़ार"}
+{"written": "~K2", "spoken": "दो हज़ार"}
+{"written": "~k3", "spoken": "तीन हज़ार"}
+{"written": "~K3", "spoken": "तीन हज़ार"}
+{"written": "~k4", "spoken": "चार हज़ार"}
+{"written": "~K4", "spoken": "चार हज़ार"}
+{"written": "~k5", "spoken": "पाँच हज़ार"}
+{"written": "~K5", "spoken": "पाँच हज़ार"}
+{"written": "~k6", "spoken": "छह हज़ार"}
+{"written": "~K6", "spoken": "छह हज़ार"}
+{"written": "~k7", "spoken": "सात हज़ार"}
+{"written": "~K7", "spoken": "सात हज़ार"}
+{"written": "~k8", "spoken": "आठ हज़ार"}
+{"written": "~K8", "spoken": "आठ हज़ार"}
+{"written": "~k9", "spoken": "नौ हज़ार"}
+{"written": "~K9", "spoken": "नौ हज़ार"}
+{"written": "~k10", "spoken": "दस हज़ार"}
+{"written": "~K10", "spoken": "दस हज़ार"}
+{"written": "~k11", "spoken": "ग्यारह हज़ार"}
+{"written": "~K11", "spoken": "ग्यारह हज़ार"}
+{"written": "~k12", "spoken": "बारह हज़ार"}
+{"written": "~K12", "spoken": "बारह हज़ार"}
+{"written": "~k13", "spoken": "तेरह हज़ार"}
+{"written": "~K13", "spoken": "तेरह हज़ार"}
+{"written": "~k14", "spoken": "चौदह हज़ार"}
+{"written": "~K14", "spoken": "चौदह हज़ार"}
+{"written": "~k15", "spoken": "पंद्रह हज़ार"}
+{"written": "~K15", "spoken": "पंद्रह हज़ार"}
+{"written": "~k16", "spoken": "सोलह हज़ार"}
+{"written": "~K16", "spoken": "सोलह हज़ार"}
+{"written": "~k17", "spoken": "सत्रह हज़ार"}
+{"written": "~K17", "spoken": "सत्रह हज़ार"}
+{"written": "~k18", "spoken": "अठारह हज़ार"}
+{"written": "~K18", "spoken": "अठारह हज़ार"}
+{"written": "~k19", "spoken": "उन्नीस हज़ार"}
+{"written": "~K19", "spoken": "उन्नीस हज़ार"}
+{"written": "~k20", "spoken": "बीस हज़ार"}
+{"written": "~K20", "spoken": "बीस हज़ार"}
+{"written": "~k21", "spoken": "इक्कीस हज़ार"}
+{"written": "~K21", "spoken": "इक्कीस हज़ार"}
+{"written": "~k22", "spoken": "बाईस हज़ार"}
+{"written": "~K22", "spoken": "बाईस हज़ार"}
+{"written": "~k23", "spoken": "तेईस हज़ार"}
+{"written": "~K23", "spoken": "तेईस हज़ार"}
+{"written": "~k24", "spoken": "चौबीस हज़ार"}
+{"written": "~K24", "spoken": "चौबीस हज़ार"}
+{"written": "~k25", "spoken": "पच्चीस हज़ार"}
+{"written": "~K25", "spoken": "पच्चीस हज़ार"}
+{"written": "~k26", "spoken": "छब्बीस हज़ार"}
+{"written": "~K26", "spoken": "छब्बीस हज़ार"}
+{"written": "~k27", "spoken": "सत्ताईस हज़ार"}
+{"written": "~K27", "spoken": "सत्ताईस हज़ार"}
+{"written": "~k28", "spoken": "अट्ठाईस हज़ार"}
+{"written": "~K28", "spoken": "अट्ठाईस हज़ार"}
+{"written": "~k29", "spoken": "उनतीस हज़ार"}
+{"written": "~K29", "spoken": "उनतीस हज़ार"}
+{"written": "~k30", "spoken": "तीस हज़ार"}
+{"written": "~K30", "spoken": "तीस हज़ार"}
+{"written": "~k31", "spoken": "इकतीस हज़ार"}
+{"written": "~K31", "spoken": "इकतीस हज़ार"}
+{"written": "~k32", "spoken": "बत्तीस हज़ार"}
+{"written": "~K32", "spoken": "बत्तीस हज़ार"}
+{"written": "~k33", "spoken": "तैंतीस हज़ार"}
+{"written": "~K33", "spoken": "तैंतीस हज़ार"}
+{"written": "~k34", "spoken": "चौंतीस हज़ार"}
+{"written": "~K34", "spoken": "चौंतीस हज़ार"}
+{"written": "~k35", "spoken": "पैंतीस हज़ार"}
+{"written": "~K35", "spoken": "पैंतीस हज़ार"}
+{"written": "~k36", "spoken": "छत्तीस हज़ार"}
+{"written": "~K36", "spoken": "छत्तीस हज़ार"}
+{"written": "~k37", "spoken": "सैंतीस हज़ार"}
+{"written": "~K37", "spoken": "सैंतीस हज़ार"}
+{"written": "~k38", "spoken": "अड़तीस हज़ार"}
+{"written": "~K38", "spoken": "अड़तीस हज़ार"}
+{"written": "~k39", "spoken": "उनतालीस हज़ार"}
+{"written": "~K39", "spoken": "उनतालीस हज़ार"}
+{"written": "~k40", "spoken": "चालीस हज़ार"}
+{"written": "~K40", "spoken": "चालीस हज़ार"}
+{"written": "~k41", "spoken": "इकतालीस हज़ार"}
+{"written": "~K41", "spoken": "इकतालीस हज़ार"}
+{"written": "~k42", "spoken": "बयालीस हज़ार"}
+{"written": "~K42", "spoken": "बयालीस हज़ार"}
+{"written": "~k43", "spoken": "तैंतालीस हज़ार"}
+{"written": "~K43", "spoken": "तैंतालीस हज़ार"}
+{"written": "~k44", "spoken": "चवालीस हज़ार"}
+{"written": "~K44", "spoken": "चवालीस हज़ार"}
+{"written": "~k45", "spoken": "पैंतालीस हज़ार"}
+{"written": "~K45", "spoken": "पैंतालीस हज़ार"}
+{"written": "~k46", "spoken": "छियालीस हज़ार"}
+{"written": "~K46", "spoken": "छियालीस हज़ार"}
+{"written": "~k47", "spoken": "सैंतालीस हज़ार"}
+{"written": "~K47", "spoken": "सैंतालीस हज़ार"}
+{"written": "~k48", "spoken": "अड़तालीस हज़ार"}
+{"written": "~K48", "spoken": "अड़तालीस हज़ार"}
+{"written": "~k49", "spoken": "उनचास हज़ार"}
+{"written": "~K49", "spoken": "उनचास हज़ार"}
+{"written": "~k50", "spoken": "पचास हज़ार"}
+{"written": "~K50", "spoken": "पचास हज़ार"}
+{"written": "~k51", "spoken": "इक्यावन हज़ार"}
+{"written": "~K51", "spoken": "इक्यावन हज़ार"}
+{"written": "~k52", "spoken": "बावन हज़ार"}
+{"written": "~K52", "spoken": "बावन हज़ार"}
+{"written": "~k53", "spoken": "तिरपन हज़ार"}
+{"written": "~K53", "spoken": "तिरपन हज़ार"}
+{"written": "~k54", "spoken": "चौवन हज़ार"}
+{"written": "~K54", "spoken": "चौवन हज़ार"}
+{"written": "~k55", "spoken": "पचपन हज़ार"}
+{"written": "~K55", "spoken": "पचपन हज़ार"}
+{"written": "~k56", "spoken": "छप्पन हज़ार"}
+{"written": "~K56", "spoken": "छप्पन हज़ार"}
+{"written": "~k57", "spoken": "सत्तावन हज़ार"}
+{"written": "~K57", "spoken": "सत्तावन हज़ार"}
+{"written": "~k58", "spoken": "अट्ठावन हज़ार"}
+{"written": "~K58", "spoken": "अट्ठावन हज़ार"}
+{"written": "~k59", "spoken": "उनसठ हज़ार"}
+{"written": "~K59", "spoken": "उनसठ हज़ार"}
+{"written": "~k60", "spoken": "साठ हज़ार"}
+{"written": "~K60", "spoken": "साठ हज़ार"}
+{"written": "~k61", "spoken": "इकसठ हज़ार"}
+{"written": "~K61", "spoken": "इकसठ हज़ार"}
+{"written": "~k62", "spoken": "बासठ हज़ार"}
+{"written": "~K62", "spoken": "बासठ हज़ार"}
+{"written": "~k63", "spoken": "तिरसठ हज़ार"}
+{"written": "~K63", "spoken": "तिरसठ हज़ार"}
+{"written": "~k64", "spoken": "चौंसठ हज़ार"}
+{"written": "~K64", "spoken": "चौंसठ हज़ार"}
+{"written": "~k65", "spoken": "पैंसठ हज़ार"}
+{"written": "~K65", "spoken": "पैंसठ हज़ार"}
+{"written": "~k66", "spoken": "छियासठ हज़ार"}
+{"written": "~K66", "spoken": "छियासठ हज़ार"}
+{"written": "~k67", "spoken": "सड़सठ हज़ार"}
+{"written": "~K67", "spoken": "सड़सठ हज़ार"}
+{"written": "~k68", "spoken": "अड़सठ हज़ार"}
+{"written": "~K68", "spoken": "अड़सठ हज़ार"}
+{"written": "~k69", "spoken": "उनहत्तर हज़ार"}
+{"written": "~K69", "spoken": "उनहत्तर हज़ार"}
+{"written": "~k70", "spoken": "सत्तर हज़ार"}
+{"written": "~K70", "spoken": "सत्तर हज़ार"}
+{"written": "~k71", "spoken": "इकहत्तर हज़ार"}
+{"written": "~K71", "spoken": "इकहत्तर हज़ार"}
+{"written": "~k72", "spoken": "बहत्तर हज़ार"}
+{"written": "~K72", "spoken": "बहत्तर हज़ार"}
+{"written": "~k73", "spoken": "तिहत्तर हज़ार"}
+{"written": "~K73", "spoken": "तिहत्तर हज़ार"}
+{"written": "~k74", "spoken": "चौहत्तर हज़ार"}
+{"written": "~K74", "spoken": "चौहत्तर हज़ार"}
+{"written": "~k75", "spoken": "पचहत्तर हज़ार"}
+{"written": "~K75", "spoken": "पचहत्तर हज़ार"}
+{"written": "~k76", "spoken": "छिहत्तर हज़ार"}
+{"written": "~K76", "spoken": "छिहत्तर हज़ार"}
+{"written": "~k77", "spoken": "सतहत्तर हज़ार"}
+{"written": "~K77", "spoken": "सतहत्तर हज़ार"}
+{"written": "~k78", "spoken": "अठहत्तर हज़ार"}
+{"written": "~K78", "spoken": "अठहत्तर हज़ार"}
+{"written": "~k79", "spoken": "उन्यासी हज़ार"}
+{"written": "~K79", "spoken": "उन्यासी हज़ार"}
+{"written": "~k80", "spoken": "अस्सी हज़ार"}
+{"written": "~K80", "spoken": "अस्सी हज़ार"}
+{"written": "~k81", "spoken": "इक्यासी हज़ार"}
+{"written": "~K81", "spoken": "इक्यासी हज़ार"}
+{"written": "~k82", "spoken": "बयासी हज़ार"}
+{"written": "~K82", "spoken": "बयासी हज़ार"}
+{"written": "~k83", "spoken": "तिरासी हज़ार"}
+{"written": "~K83", "spoken": "तिरासी हज़ार"}
+{"written": "~k84", "spoken": "चौरासी हज़ार"}
+{"written": "~K84", "spoken": "चौरासी हज़ार"}
+{"written": "~k85", "spoken": "पचासी हज़ार"}
+{"written": "~K85", "spoken": "पचासी हज़ार"}
+{"written": "~k86", "spoken": "छियासी हज़ार"}
+{"written": "~K86", "spoken": "छियासी हज़ार"}
+{"written": "~k87", "spoken": "सत्तासी हज़ार"}
+{"written": "~K87", "spoken": "सत्तासी हज़ार"}
+{"written": "~k88", "spoken": "अट्ठासी हज़ार"}
+{"written": "~K88", "spoken": "अट्ठासी हज़ार"}
+{"written": "~k89", "spoken": "नवासी हज़ार"}
+{"written": "~K89", "spoken": "नवासी हज़ार"}
+{"written": "~k90", "spoken": "नब्बे हज़ार"}
+{"written": "~K90", "spoken": "नब्बे हज़ार"}
+{"written": "~k91", "spoken": "इक्यानवे हज़ार"}
+{"written": "~K91", "spoken": "इक्यानवे हज़ार"}
+{"written": "~k92", "spoken": "बानवे हज़ार"}
+{"written": "~K92", "spoken": "बानवे हज़ार"}
+{"written": "~k93", "spoken": "तिरानवे हज़ार"}
+{"written": "~K93", "spoken": "तिरानवे हज़ार"}
+{"written": "~k94", "spoken": "चौरानवे हज़ार"}
+{"written": "~K94", "spoken": "चौरानवे हज़ार"}
+{"written": "~k95", "spoken": "पंचानवे हज़ार"}
+{"written": "~K95", "spoken": "पंचानवे हज़ार"}
+{"written": "~k96", "spoken": "छियानवे हज़ार"}
+{"written": "~K96", "spoken": "छियानवे हज़ार"}
+{"written": "~k97", "spoken": "सत्तानवे हज़ार"}
+{"written": "~K97", "spoken": "सत्तानवे हज़ार"}
+{"written": "~k98", "spoken": "अट्ठानवे हज़ार"}
+{"written": "~K98", "spoken": "अट्ठानवे हज़ार"}
+{"written": "~k99", "spoken": "निन्यानवे हज़ार"}
+{"written": "~K99", "spoken": "निन्यानवे हज़ार"}
