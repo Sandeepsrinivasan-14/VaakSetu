@@ -14,7 +14,7 @@
 [Training](#train-from-corrections) ·
 [Documentation](#documentation)
 
-![VaakSetu comparing the base model with the trained model on the same Tamil clip](docs/images/05-compare.png)
+[See the base and trained Tamil models side by side](#compare-model-outputs).
 
 When a model gets something wrong (a name, a ₹ amount, a date, a vehicle number, a booking code), a person corrects it. The correction becomes training data and the next model version learns it, so the fix lives **in the model weights**. There are no dictionaries or find-and-replace rules at runtime.
 
@@ -25,35 +25,41 @@ model output → human correction → append-only database → train next versio
 
 ## The app
 
-A Gradio web app for listening, correcting, training and comparing.
+[Open the hosted demo](https://huggingface.co/spaces/Sandeep2005/VaakSetu) to try Tamil, Hindi, or English speech-to-text and text-to-speech in your browser. The hosted demo limits input length and uses a shared GPU quota. Run the [local app](#quick-start) to save corrections and train new versions.
 
-```bash
-python app/app.py        # http://127.0.0.1:7860
-```
+The screenshots below show the local Gradio app.
 
-| Tab | What it does |
-|---|---|
-| **About** | Live model versions, system status, documentation downloads |
-| **Speech → Text** | Upload or record, transcribe with any version, fix the transcript, save it as training data |
-| **Text → Speech** | Type or pick a test paragraph, listen, write how a word should be read, preview and save |
-| **Train & Versions** | Training data, recent corrections (retire or restore), version history with gate results, train and roll back |
-| **Compare** | The same audio or text through two versions side by side |
+### Speech to text
 
-The optional **Suggest with Gemma** button proposes a correction through a local [Ollama](https://ollama.com) model. A person always confirms it.
+Upload a recording or use your microphone, select a language and model version, then transcribe. In the local app, you can edit the transcript and save it as a training example.
 
-### Speech → Text
-![Speech to Text tab](docs/images/02-speech-to-text.png)
+![Speech-to-text tab with audio input, model selection and transcript correction controls](docs/images/02-speech-to-text.png)
 
-### Text → Speech
-![Text to Speech tab](docs/images/03-text-to-speech.png)
+### Text to speech
 
-### Train & Versions
-![Train and Versions tab](docs/images/04-train-versions.png)
+Enter text or select a sample paragraph and listen to the generated speech. In the local app, you can preview a pronunciation correction and save it for training. The Tamil hotel-booking sample includes dates, prices, booking codes, and contact details.
 
-### About
-![About tab](docs/images/01-about.png)
+![Text-to-speech tab with text input, audio playback and pronunciation correction controls](docs/images/03-text-to-speech.png)
 
-The [hosted demo](https://huggingface.co/spaces/Sandeep2005/VaakSetu) has the same interface. It does not save corrections or train, limits input length, and runs on a shared GPU with a daily quota.
+### Train and manage versions
+
+Review saved corrections and see which model version is active. You can retire or restore individual corrections, train a candidate, inspect its evaluation results, and roll back to an earlier version whose weights are available.
+
+![Train and Versions tab showing correction data and model version history](docs/images/04-train-versions.png)
+
+### Compare model outputs
+
+Run the same recording or text through two versions. The screenshot shows the base and active models transcribing the same Tamil fleet recording. The side-by-side outputs make it easy to inspect differences in dates, vehicle IDs, and rupee amounts.
+
+![Compare tab with one Tamil recording and side-by-side base and active transcripts](docs/images/05-compare.png)
+
+### Check project and model status
+
+The About tab shows the active versions and system status and links to the project documentation.
+
+![About tab with model versions and project documentation](docs/images/01-about.png)
+
+The local app also offers **Suggest with Gemma** through [Ollama](https://ollama.com). Suggestions require human confirmation before they can be saved.
 
 ## Models
 
